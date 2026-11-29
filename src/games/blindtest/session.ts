@@ -3,6 +3,7 @@ import { setActiveGame } from '../../lib/activeGame';
 import { navigate } from '../../lib/router';
 import { load, remove, save } from '../../lib/storage';
 import type { BlindtestState } from './logic/game';
+import { trackById } from './playlists';
 
 const KEY = 'blindtest:game';
 const historyKey = (playlistId: string) => `blindtest:history:${playlistId}`;
@@ -43,6 +44,9 @@ export function loadSavedBlindtest(): BlindtestState | null {
   if (!Array.isArray(s.queue) || !Array.isArray(s.teams) || !Array.isArray(s.winners) || !Array.isArray(s.spares)) return null;
   if (typeof s.current !== 'number' || s.current < 0 || s.current >= s.queue.length) return null;
   if (!s.settings || !s.playlistId) return null;
+  // un extrait retiré de sa playlist (playlist mise à jour) laisserait l'écran vide
+  const playlistId = s.playlistId;
+  if (![...s.queue, ...s.spares].every((id) => typeof id === 'string' && trackById(playlistId, id))) return null;
   return { skipped: [], ...s } as BlindtestState;
 }
 

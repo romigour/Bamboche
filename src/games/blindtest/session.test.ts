@@ -3,7 +3,10 @@ import { get } from 'svelte/store';
 import { getActiveGame } from '../../lib/activeGame';
 import { load, save } from '../../lib/storage';
 import { award, createBlindtest, type BlindtestState } from './logic/game';
+import { playlistById } from './playlists';
 import { abandonBlindtest, btGame, loadSavedBlindtest, readHistory, startBlindtest } from './session';
+
+const ids = playlistById('hits-de-toujours')!.tracks.slice(0, 4).map((t) => t.id);
 
 const base = (): BlindtestState =>
   createBlindtest(
@@ -15,7 +18,7 @@ const base = (): BlindtestState =>
       { id: 'a', name: 'Léa' },
       { id: 'b', name: 'Hugo' },
     ],
-    ['t0', 't1', 't2', 's0'],
+    ids,
     'hits-de-toujours',
     { tracks: 3, listenSeconds: 20 },
   );
@@ -27,7 +30,7 @@ test('startBlindtest enregistre, marque actif, navigue et met à jour l’histor
   startBlindtest(base());
   expect(getActiveGame()).toEqual({ gameId: 'blindtest' });
   expect(location.hash).toBe('#/blindtest/partie');
-  expect(readHistory('hits-de-toujours')).toEqual(['vieux', 't0', 't1', 't2']);
+  expect(readHistory('hits-de-toujours')).toEqual(['vieux', ...ids.slice(0, 3)]);
 });
 
 test('une partie en écoute est rechargée au même extrait', () => {
@@ -50,6 +53,13 @@ test('sauvegarde corrompue : pas de partie', () => {
   expect(loadSavedBlindtest()).toBeNull();
 });
 
+test('sauvegarde avec un extrait retiré de la playlist : pas de partie', () => {
+  save('blindtest:game', { ...base(), queue: [...ids.slice(0, 2), 'spotify:track:disparu'] });
+  expect(loadSavedBlindtest()).toBeNull();
+  save('blindtest:game', { ...base(), spares: ['spotify:track:disparu'] });
+  expect(loadSavedBlindtest()).toBeNull();
+});
+
 test('abandonBlindtest efface la partie et la partie active', () => {
   startBlindtest(base());
   abandonBlindtest();
@@ -60,6 +70,6 @@ test('abandonBlindtest efface la partie et la partie active', () => {
 
 test('startBlindtest enregistre l’historique fourni par le tirage (remise à zéro comprise)', () => {
   save('blindtest:history:hits-de-toujours', ['a', 'b', 'c']);
-  startBlindtest(base(), ['t0', 't1', 't2']);
-  expect(readHistory('hits-de-toujours')).toEqual(['t0', 't1', 't2']);
+  startBlindtest(base(), ids.slice(0, 3));
+  expect(readHistory('hits-de-toujours')).toEqual(ids.slice(0, 3));
 });
