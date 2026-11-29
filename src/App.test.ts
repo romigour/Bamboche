@@ -32,6 +32,8 @@ test('revenir à l’accueil pendant une partie propose de la reprendre, sans re
 test('une partie de Blindtest sauvegardée est proposée sur l’accueil', async () => {
   const { createBlindtest } = await import('./games/blindtest/logic/game');
   const { startBlindtest } = await import('./games/blindtest/session');
+  const { playlistById } = await import('./games/blindtest/playlists');
+  const ids = playlistById('hits-de-toujours')!.tracks.slice(0, 2).map((t) => t.id);
   navigate('/');
   render(App);
   startBlindtest(
@@ -44,7 +46,7 @@ test('une partie de Blindtest sauvegardée est proposée sur l’accueil', async
         { id: 'a', name: 'Léa' },
         { id: 'b', name: 'Hugo' },
       ],
-      ['t0', 't1'],
+      ids,
       'hits-de-toujours',
       { tracks: 2, listenSeconds: 20 },
     ),
