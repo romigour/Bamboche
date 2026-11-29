@@ -109,12 +109,13 @@
    "preview": "https://p.scdn.co/mp3-preview/8f263c5c682ecd379466187d75e1b3ee566d1ee8?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 239986,
    "isrc": "FR17T0000010",
-   "popularity": 51
+   "popularity": 51,
+   "annee_corrigee": 2000
   },
   {
    "id": "spotify:track:43am7J4BkLktsm4Oy0GWk8",
    "title": "L'impasse - feat.Béné",
-   "displayTitle": "L'impasse - feat.Béné",
+   "displayTitle": "L'impasse",
    "artists": [
     "Kery James"
    ],
@@ -217,22 +218,6 @@
    "popularity": 16
   },
   {
-   "id": "spotify:track:4zgYJevVdM0HMRN57aCoLE",
-   "title": "Brule",
-   "displayTitle": "Brule",
-   "artists": [
-    "SNIPER",
-    "JoeyStarr"
-   ],
-   "album": "Best Of - 1997 / 2009",
-   "year": 2011,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27341322931787d780b106111d7",
-   "preview": "https://p.scdn.co/mp3-preview/4fba855ab65607d338881087d8cf6ada82aebfe5?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 283573,
-   "isrc": "FR29U0600020",
-   "popularity": 26
-  },
-  {
    "id": "spotify:track:2dE3AXX2V8ceRiHJ4ykekk",
    "title": "Une époque formidable",
    "displayTitle": "Une époque formidable",
@@ -245,7 +230,8 @@
    "preview": "https://p.scdn.co/mp3-preview/de727305128c820390fd1658c530cb5c93add79c?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 282200,
    "isrc": "FR5U20400001",
-   "popularity": 26
+   "popularity": 26,
+   "annee_corrigee": 2005
   },
   {
    "id": "spotify:track:08zbcNV9ETHaEbGJENOcYf",
@@ -419,7 +405,7 @@
   {
    "id": "spotify:track:0z3uox86qHRRRiGyqaglNF",
    "title": "Les Portes Du Pénitencier - feat. Nemir, Keny Arkana, Nekfeu, Nor, REDK, Tekila, Lino, Bakar, Sat (FF), Medine, Orelsan, Gringe, Vincenzo, Soprano & Alonzo (Psy 4) [Version Longue]",
-   "displayTitle": "Les Portes Du Pénitencier - feat. Nemir, Keny Arkana, Nekfeu, Nor, REDK, Tekila, Lino, Bakar, Sat (FF), Medine, Orelsan, Gringe, Vincenzo, Soprano & Alonzo (Psy 4)",
+   "displayTitle": "Les Portes Du Pénitencier",
    "artists": [
     "Shtar Academy",
     "Alonzo",
@@ -582,7 +568,8 @@
    "preview": "https://p.scdn.co/mp3-preview/dea94d648f57702116b94b265eca63cd51eed6b7?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 229279,
    "isrc": "FRS630000006",
-   "popularity": 48
+   "popularity": 48,
+   "annee_corrigee": 1999
   },
   {
    "id": "spotify:track:4LfSIYmlZK2mVjqFlGh42K",
@@ -717,7 +704,7 @@
   {
    "id": "spotify:track:4CQ7pfkrjDnOIGtWbrED3V",
    "title": "Ferme les yeux et imagine (feat.Blacko)",
-   "displayTitle": "Ferme les yeux et imagine (feat.Blacko)",
+   "displayTitle": "Ferme les yeux et imagine",
    "artists": [
     "Soprano",
     "Blacko"
@@ -851,7 +838,8 @@
    "preview": "https://p.scdn.co/mp3-preview/237a68e6fab112ec83d39d5871dab1dba0995d19?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 200413,
    "isrc": "FRZ089801030",
-   "popularity": 10
+   "popularity": 10,
+   "annee_corrigee": 1998
   },
   {
    "id": "spotify:track:4C4tuRmDTMz875IFJiqIpy",
@@ -1232,7 +1220,8 @@
    "preview": "https://p.scdn.co/mp3-preview/9b5bdb15255ee9ecad7b7848fab3f27731fcc00c?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 222200,
    "isrc": "FR6V81314734",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 1997
   },
   {
    "id": "spotify:track:7H98YoIQk2cKWl2unmMpQ5",
@@ -2289,7 +2278,8 @@
    "preview": "https://p.scdn.co/mp3-preview/954c531451be7da692757feb67e7f8f30fce734d?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 198613,
    "isrc": "FRZ110100683",
-   "popularity": 9
+   "popularity": 9,
+   "annee_corrigee": 2002
   },
   {
    "id": "spotify:track:0hGFlXnSrKrfHFYCuqcPWY",

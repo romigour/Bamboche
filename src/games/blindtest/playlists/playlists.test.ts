@@ -58,3 +58,25 @@ test.each(playlists.map((p) => [p.id, p] as const))('« %s » : une année corri
     expect(t.annee_corrigee).toBeLessThan(t.year!);
   }
 });
+
+test.each(playlists.map((p) => [p.id, p] as const))('« %s » : pas deux fois le même enregistrement (ISRC)', (_id, p) => {
+  // même ISRC et même titre : Spotify partage parfois un ISRC entre deux morceaux différents
+  const isrcs = p.tracks.filter((t) => t.isrc).map((t) => `${t.isrc}|${t.displayTitle.toLowerCase()}`);
+  expect(isrcs.length - new Set(isrcs).size).toBe(0);
+});
+
+test.each(playlists.map((p) => [p.id, p] as const))('« %s » : pas de « feat. » dans le titre affiché', (_id, p) => {
+  expect(p.tracks.filter((t) => /\bfeat\./i.test(t.displayTitle)).map((t) => t.displayTitle)).toEqual([]);
+});
+
+test.each([
+  ['Seine Saint-Denis Style', 1998],
+  ["L'ombre sur la mesure", 2002],
+  ['Une époque formidable', 2005],
+  ['Belsunce Breakdown', 2000],
+  ['Dans la sono', 1997],
+  ['Angela', 1999],
+])('« rap-fr » : « %s » garde son année d’origine (%i)', (title, year) => {
+  const t = playlistById('rap-fr')!.tracks.find((x) => x.displayTitle.startsWith(title))!;
+  expect(shownYear(t)).toBe(year);
+});
