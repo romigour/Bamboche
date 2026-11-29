@@ -20,7 +20,7 @@ test('les playlists intégrées sont dans l’ordre d’affichage prévu', () =>
 test.each([
   ['hitster-francais', '100 % français', 'Les tubes français de toutes les époques'],
   ['annees-2000-fr', 'Années 2000 FR', 'La variété française des années 2000'],
-  ['rap-fr', 'Rap FR', 'Le rap français des années 90-2000'],
+  ['rap-fr', 'Rap FR', 'Le best-of du rap français, de 1990 à 2025'],
 ])('la playlist « %s » porte le bon nom et la bonne description', (id, name, description) => {
   const p = playlistById(id)!;
   expect(p.name).toBe(name);
@@ -44,7 +44,7 @@ const shownYear = (t: Track) => t.annee_corrigee ?? t.year;
 
 test.each([
   ['annees-2000-fr', 2000, 2009, [] as string[]],
-  ['rap-fr', 1990, 2009, ["Poussière d'empire", 'Quand je partirai', 'A chaque jour suffit sa peine']], // vraiment sortis en 2010-2013
+  ['rap-fr', 1990, 2025, ['Trouve l’arme']], // sorti en 2026, ajouté au best-of
 ])('les années affichées de « %s » restent dans la période annoncée', (id, from, to, exceptions) => {
   const outside = playlistById(id)!
     .tracks.filter((t) => !exceptions.some((e) => t.displayTitle.startsWith(e)))

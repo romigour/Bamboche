@@ -1,23 +1,23 @@
 {
  "id": "rap-fr",
  "name": "Rap FR",
- "description": "Le rap français des années 90-2000",
+ "description": "Le best-of du rap français, de 1990 à 2025",
  "color": "blindtest",
  "tracks": [
   {
-   "id": "spotify:track:19wTIVLYwubMX8XZppB6lH",
-   "title": "Laisse pas traîner ton fils",
-   "displayTitle": "Laisse pas traîner ton fils",
+   "id": "spotify:track:3jqBLwtTiUYismDiZgAgPE",
+   "title": "Petit frère",
+   "displayTitle": "Petit frère",
    "artists": [
-    "Suprême NTM"
+    "IAM"
    ],
-   "album": "Suprême NTM",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273b0af6c9d26487cf55ba0efd6",
-   "preview": "https://p.scdn.co/mp3-preview/19f297c564e36d615920d7ba8a654d8a9380a6b5?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 238040,
-   "isrc": "FRZ089801020",
-   "popularity": 59
+   "album": "L'école du micro d'argent",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27365716918209ccc6bac2af278",
+   "preview": "https://p.scdn.co/mp3-preview/9fc688296afacd165491693b9ce231fc3534ff18?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 285933,
+   "isrc": "FRY689700510",
+   "popularity": 63
   },
   {
    "id": "spotify:track:0LZ90308GB1Tp05STjabeC",
@@ -35,664 +35,19 @@
    "popularity": 67
   },
   {
-   "id": "spotify:track:18lEJ1SEujElAbdRGjNTZh",
-   "title": "Tonton du bled",
-   "displayTitle": "Tonton du bled",
-   "artists": [
-    "113",
-    "Rim'K"
-   ],
-   "album": "Tonton du bled",
-   "year": 1999,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2732c9546d1dd3c1c0e5649885f",
-   "preview": "https://p.scdn.co/mp3-preview/75d3b0178caf23afcbab20072a3dc719caad7b33?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 293613,
-   "isrc": "FR04Q9900075",
-   "popularity": 57
-  },
-  {
-   "id": "spotify:track:6uVR5AdnVtKkaaXn61CLKS",
-   "title": "L'amour du risque - Extrait de la bande originale du film \"Taxi\"",
-   "displayTitle": "L'amour du risque - Extrait de la bande originale du film \"Taxi\"",
-   "artists": [
-    "Fonky Family"
-   ],
-   "album": "L'amour du risque (Extrait de la bande originale du film \"Taxi\")",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273a74288aa33e65ddb0f9c5614",
-   "preview": "https://p.scdn.co/mp3-preview/837a5b30415b55ea8137d988f12b5e519cc597e8?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 365266,
-   "isrc": "FRQ298000040",
-   "popularity": 53
-  },
-  {
-   "id": "spotify:track:16etD0jjMNdKsHByc48tOY",
-   "title": "Samuraï",
-   "displayTitle": "Samuraï",
-   "artists": [
-    "Shurik'n"
-   ],
-   "album": "Où je vis",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27381cdd711ca547415ee31b94b",
-   "preview": "https://p.scdn.co/mp3-preview/04a2702e8e740ad1e2bac1ddee034d217f86905f?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 231373,
-   "isrc": "FRY689802660",
-   "popularity": 63
-  },
-  {
-   "id": "spotify:track:3jqBLwtTiUYismDiZgAgPE",
-   "title": "Petit frère",
-   "displayTitle": "Petit frère",
-   "artists": [
-    "IAM"
-   ],
-   "album": "L'école du micro d'argent",
-   "year": 1997,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27365716918209ccc6bac2af278",
-   "preview": "https://p.scdn.co/mp3-preview/9fc688296afacd165491693b9ce231fc3534ff18?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 285933,
-   "isrc": "FRY689700510",
-   "popularity": 62
-  },
-  {
-   "id": "spotify:track:4hElE1DmCfpoFVjczvfB5U",
-   "title": "Le bilan",
-   "displayTitle": "Le bilan",
-   "artists": [
-    "Nèg' Marrons"
-   ],
-   "album": "Le Bilan",
-   "year": 2000,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273f56ad11665130bfe13311329",
-   "preview": "https://p.scdn.co/mp3-preview/87b006af406f3ce4620a45b47ec5bf5b96b28aef?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 263533,
-   "isrc": "FRZ080000190",
-   "popularity": 65
-  },
-  {
-   "id": "spotify:track:4rt87mfQdJ9wKYkBrRggVF",
-   "title": "Le son des bandits",
-   "displayTitle": "Le son des bandits",
-   "artists": [
-    "Psy 4 De La Rime",
-    "Saleem"
-   ],
-   "album": "Block Party",
-   "year": 2002,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27304d4f7d0afdf4217a1bff5f4",
-   "preview": "https://p.scdn.co/mp3-preview/1a5d5d0949dfa3cea97803f48a12fa4bfdcda6e5?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 296386,
-   "isrc": "FR17T0200410",
-   "popularity": 56
-  },
-  {
-   "id": "spotify:track:3ee6eXqZqJo3DJEiBr1SHs",
-   "title": "Le son qui tue (avec Natty)",
-   "displayTitle": "Le son qui tue (avec Natty)",
-   "artists": [
-    "Rohff",
-    "Natty"
-   ],
-   "album": "la fierte des notres",
-   "year": 2004,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2733036510c958b08bd039912d2",
-   "preview": "https://p.scdn.co/mp3-preview/1bdf59abba0b6e14b65158470ff0ffc1fe9213ee?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 224200,
-   "isrc": "FRY680400077",
-   "popularity": 58
-  },
-  {
-   "id": "spotify:track:4qvBTiDDRmhz1et9g0zOkX",
-   "title": "Belsunce Breakdown",
-   "displayTitle": "Belsunce Breakdown",
-   "artists": [
-    "Bouga"
-   ],
-   "album": "Comme un aimant (Version 1) [Bande originale du film]",
-   "year": 2000,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273e757ce1e3f98ed86de925942",
-   "preview": "https://p.scdn.co/mp3-preview/1550fa4b98e5da7a2ecbb7c35f14c4c7426a6191?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 239986,
-   "isrc": "FR17T0000010",
-   "popularity": 41
-  },
-  {
-   "id": "spotify:track:4G01edX97eZlCmEbYewboU",
-   "title": "Ma Benz (feat. Lord Kossity)",
-   "displayTitle": "Ma Benz",
-   "artists": [
-    "Suprême NTM",
-    "Lord Kossity"
-   ],
-   "album": "Suprême NTM",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273b0af6c9d26487cf55ba0efd6",
-   "preview": "https://p.scdn.co/mp3-preview/71a12065b91bf47202aea9a9f6bb49c3f7eadd0d?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 247093,
-   "isrc": "FRZ089801090",
-   "popularity": 59
-  },
-  {
-   "id": "spotify:track:68VptzWEeq3mJZtxLZVxCo",
-   "title": "Mystère et suspense",
-   "displayTitle": "Mystère et suspense",
-   "artists": [
-    "Fonky Family"
-   ],
-   "album": "Art de rue",
-   "year": 2001,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273c22ae6f4279b03bd5a13d6ef",
-   "preview": "https://p.scdn.co/mp3-preview/e6156552a8f8441fa8ea96d6a1d63955edc81563?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 331066,
-   "isrc": "FRZ080100300",
-   "popularity": 56
-  },
-  {
-   "id": "spotify:track:1RWXFHOJ6XjK8a9pitucrX",
-   "title": "That's My People",
-   "displayTitle": "That's My People",
-   "artists": [
-    "Suprême NTM"
-   ],
-   "album": "Suprême NTM",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273b0af6c9d26487cf55ba0efd6",
-   "preview": "https://p.scdn.co/mp3-preview/92aaf660a069db9d1812eebea15e840c32abc5eb?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 251306,
-   "isrc": "FRZ089801110",
-   "popularity": 58
-  },
-  {
-   "id": "spotify:track:6k8ynYPD7SjWpDShcImkz1",
-   "title": "Du ferme",
-   "displayTitle": "Du ferme",
-   "artists": [
-    "La Fouine"
-   ],
-   "album": "Mes Repères",
-   "year": 2009,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27366258ab58e57f7565f52d56b",
-   "preview": "https://p.scdn.co/mp3-preview/d0be6ac953abfe0aae48ef093963aeaf49fa0484?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 232853,
-   "isrc": "FRZ080802271",
-   "popularity": 66
-  },
-  {
-   "id": "spotify:track:78ujFEl6ZHZF8wRy7dYo0T",
-   "title": "Bad Boys de Marseille, Pt. 2 (feat. Shurik'n)",
-   "displayTitle": "Bad Boys de Marseille, Pt. 2",
-   "artists": [
-    "Akhenaton",
-    "Fonky Family",
-    "Shurik'n"
-   ],
-   "album": "Métèque et mat",
-   "year": 1995,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27353c8de0c78ce0190baabad92",
-   "preview": "https://p.scdn.co/mp3-preview/954d87ccc105482eba4bcb000847fc328cd4c008?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 223133,
-   "isrc": "FRY689610004",
-   "popularity": 57
-  },
-  {
-   "id": "spotify:track:2I5S4UqzgMdooPBc31EmgX",
-   "title": "L'empire du côté obscur",
-   "displayTitle": "L'empire du côté obscur",
-   "artists": [
-    "IAM"
-   ],
-   "album": "L'école du micro d'argent",
-   "year": 1997,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27365716918209ccc6bac2af278",
-   "preview": "https://p.scdn.co/mp3-preview/57f1ba55fc6baeaa5bda97b461d2a3dd0f7869d6?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 261733,
-   "isrc": "FRY689700530",
-   "popularity": 59
-  },
-  {
-   "id": "spotify:track:6Xo7NrY0dDj6pQQ2XIph1Y",
-   "title": "Art de rue",
-   "displayTitle": "Art de rue",
-   "artists": [
-    "Fonky Family"
-   ],
-   "album": "Art de rue",
-   "year": 2001,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273c22ae6f4279b03bd5a13d6ef",
-   "preview": "https://p.scdn.co/mp3-preview/13108ada2c7ab6d14807b6a231d07902c716514e?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 313800,
-   "isrc": "FRZ080100270",
-   "popularity": 56
-  },
-  {
-   "id": "spotify:track:2dfahYnct5aULxIVSQ6sv7",
-   "title": "Au summum",
-   "displayTitle": "Au summum",
-   "artists": [
-    "113"
-   ],
-   "album": "113 Dans L'Urgence",
-   "year": 2003,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27370eef7ad91548eba0c458014",
-   "preview": "https://p.scdn.co/mp3-preview/7a3a928ec935cb28662370ede3eab957af1cdec0?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 291226,
-   "isrc": "FRZ080300035",
-   "popularity": 0
-  },
-  {
-   "id": "spotify:track:1Vf09Cxf2jqSkU6sfueYAq",
-   "title": "La Boulette (Génération Nan Nan)",
-   "displayTitle": "La Boulette (Génération Nan Nan)",
-   "artists": [
-    "Diam's"
-   ],
-   "album": "Dans Ma Bulle",
-   "year": 2006,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2730c945348847382dde8622c17",
-   "preview": "https://p.scdn.co/mp3-preview/cbb195b66e7ad8a322992ebfd2323db9576ba1b4?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 231440,
-   "isrc": "FRZ110500432",
-   "popularity": 64
-  },
-  {
-   "id": "spotify:track:63Mv2ORJ7QmKRuZ8bUWCiv",
-   "title": "Une époque formidable",
-   "displayTitle": "Une époque formidable",
-   "artists": [
-    "Sinik"
-   ],
-   "album": "La main sur le cœur",
-   "year": 2005,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27380f8e1fad516fdfb63b966ca",
-   "preview": "https://p.scdn.co/mp3-preview/de727305128c820390fd1658c530cb5c93add79c?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 282200,
-   "isrc": "FR5U20400001",
-   "popularity": 58
-  },
-  {
-   "id": "spotify:track:1NNAoUoADTegqQqbKOyIQv",
-   "title": "Seine Saint-Denis Style",
-   "displayTitle": "Seine Saint-Denis Style",
-   "artists": [
-    "Suprême NTM"
-   ],
-   "album": "Suprême NTM",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273b0af6c9d26487cf55ba0efd6",
-   "preview": "https://p.scdn.co/mp3-preview/9c7a0a793a7f265f013de91cf688878e5698dc24?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 200240,
-   "isrc": "FRZ089801030",
-   "popularity": 54
-  },
-  {
-   "id": "spotify:track:3JjnCqQwWlgIz5ty1ByAbO",
-   "title": "Pour ceux",
-   "displayTitle": "Pour ceux",
-   "artists": [
-    "Mafia K'1 Fry"
-   ],
-   "album": "La cerise sur le ghetto",
-   "year": 2003,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273aa538d54c20242fa2b91594c",
-   "preview": "https://p.scdn.co/mp3-preview/6b80925acb56cde0e7ac7559317bf099041f975c?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 367493,
-   "isrc": "FRZ080300090",
-   "popularity": 53
-  },
-  {
-   "id": "spotify:track:0b8eEO4zkuXD25rTPP7Uwp",
-   "title": "Les flammes du mal",
-   "displayTitle": "Les flammes du mal",
-   "artists": [
-    "Passi"
-   ],
-   "album": "Ma 6-t va crack-er (Edition spéciale 10 ans)",
-   "year": 1997,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2730919806c442bc43dd58fa64c",
-   "preview": "https://p.scdn.co/mp3-preview/8f0f9136e00ac637cc31dbf1c2758f20d90e67fb?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 249933,
-   "isrc": "FRW889700005",
-   "popularity": 43
-  },
-  {
-   "id": "spotify:track:76a47vlZKvdJeotrpMYuvQ",
-   "title": "Angela",
-   "displayTitle": "Angela",
-   "artists": [
-    "Saian Supa Crew"
-   ],
-   "album": "Klr",
-   "year": 1999,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273a771cd488bdecd284416451d",
-   "preview": "https://p.scdn.co/mp3-preview/ca13bf709351813d17bda7e51247dc7b8e4235af?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 226840,
-   "isrc": "FRS639900064",
-   "popularity": 59
-  },
-  {
-   "id": "spotify:track:3qZC3kSB1ZiM6MTkwJhtfI",
-   "title": "Qui peut me stopper ?",
-   "displayTitle": "Qui peut me stopper ?",
-   "artists": [
-    "La Fouine"
-   ],
-   "album": "Aller Retour",
-   "year": 2007,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2732f9acd477f2d3fc21bb13a4d",
-   "preview": "https://p.scdn.co/mp3-preview/49ce155c2b93130e02daea83ba1459f57be3f271?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 257026,
-   "isrc": "FRZ050700150",
-   "popularity": 53
-  },
-  {
-   "id": "spotify:track:1efBNlkIwBbccMBXHoJBZN",
-   "title": "Pitbull",
-   "displayTitle": "Pitbull",
-   "artists": [
-    "Booba"
-   ],
-   "album": "Ouest Side",
-   "year": 2006,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2730629318fc3855cd75c5664b2",
-   "preview": "https://p.scdn.co/mp3-preview/6ae7d4aeb0e598644ef0090676a4129a4451a415?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 229706,
-   "isrc": "FR8R60580080",
-   "popularity": 59
-  },
-  {
-   "id": "spotify:track:7y95KJIQzhg2HzFUAldqzp",
-   "title": "Jour de paix (feat. Black Rénégat)",
-   "displayTitle": "Jour de paix",
-   "artists": [
-    "113",
-    "Black Rénégat"
-   ],
-   "album": "113 Degrés",
-   "year": 2005,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2737024a738bca6791bee53e14b",
-   "preview": "https://p.scdn.co/mp3-preview/96265f93370884893ab240e85b5ee6267350f3c4?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 246520,
-   "isrc": "FRZ050500213",
-   "popularity": 53
-  },
-  {
-   "id": "spotify:track:7zMadnaXuQyDuhfrPkKfme",
-   "title": "C'est arrivé près d'chez toi (feat. Jaeyez)",
-   "displayTitle": "C'est arrivé près d'chez toi",
-   "artists": [
-    "Suprême NTM",
-    "Jaeyez"
-   ],
-   "album": "Suprême NTM",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273b0af6c9d26487cf55ba0efd6",
-   "preview": "https://p.scdn.co/mp3-preview/7f42e3fa663f689eaf65d8c52e190e15b8b7ce9c?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 242026,
-   "isrc": "FRZ089801070",
-   "popularity": 49
-  },
-  {
-   "id": "spotify:track:5DCxMQMmW3UFZUj1QtUvVc",
-   "title": "Tombé pour elle (feat. Amel Bent)",
-   "displayTitle": "Tombé pour elle",
-   "artists": [
-    "La Fouine",
-    "Amel Bent"
-   ],
-   "album": "Aller Retour",
-   "year": 2007,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2732f9acd477f2d3fc21bb13a4d",
-   "preview": "https://p.scdn.co/mp3-preview/69f8cffc13b1712a5c1509b11af20a70111ea655?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 278640,
-   "isrc": "FRZ050700152",
-   "popularity": 67
-  },
-  {
-   "id": "spotify:track:4c9Jr4uNgWBORZc5UUiwDz",
-   "title": "Quand je partirai",
-   "displayTitle": "Quand je partirai",
-   "artists": [
-    "La Fouine"
-   ],
-   "album": "Drôle de parcours",
-   "year": 2013,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273a5d675381d14229efd1f9615",
-   "preview": "https://p.scdn.co/mp3-preview/15a4bf2951ba6d9bfdffa6ac6d9bf8336db32b94?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 250400,
-   "isrc": "FRZ081200646",
-   "popularity": 55
-  },
-  {
-   "id": "spotify:track:0cYWbbg4wZoIq1iwnhytor",
-   "title": "Dr. Hannibal",
-   "displayTitle": "Dr. Hannibal",
-   "artists": [
-    "Don Choa"
-   ],
-   "album": "Vapeurs toxiques",
-   "year": 2002,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273a5ce1d50d7a73123825f512a",
-   "preview": "https://p.scdn.co/mp3-preview/a17e2e16cde5bfed3d398b9c07714fee5ce66102?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 284933,
-   "isrc": "FRZ080200387",
-   "popularity": 47
-  },
-  {
-   "id": "spotify:track:6HjJ7gNwslUqgfTiqfTP1C",
-   "title": "Je danse le Mia",
-   "displayTitle": "Je danse le Mia",
-   "artists": [
-    "IAM"
-   ],
-   "album": "Platinum",
-   "year": 2006,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273d47de68e2bc3f7abf897dc09",
-   "preview": "https://p.scdn.co/mp3-preview/492cd28ddda7d5ce91757116a63a054ae6a12d1f?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 267240,
-   "isrc": "FRY689310074",
-   "popularity": 37
-  },
-  {
-   "id": "spotify:track:0yFCrb2x6KTwZjY90Z7iIP",
+   "id": "spotify:track:461K9NwFNjnyZBtrn1EIlo",
    "title": "Banlieusards",
    "displayTitle": "Banlieusards",
    "artists": [
     "Kery James"
    ],
-   "album": "À l'ombre du show business",
+   "album": "Banlieusards",
    "year": 2008,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2738f75d650a005474ff701e8d5",
+   "cover": "https://i.scdn.co/image/ab67616d0000b273009b77607c2fe9a631d36d8b",
    "preview": "https://p.scdn.co/mp3-preview/f841d30d034da41a412619606b224c7f6ac6876d?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 469026,
    "isrc": "FR42W0800029",
-   "popularity": 55
-  },
-  {
-   "id": "spotify:track:6Ww5r82aRfiOHsCz7NMIAP",
-   "title": "Lune de miel (feat. Zaho)",
-   "displayTitle": "Lune de miel",
-   "artists": [
-    "Don Choa",
-    "Zaho"
-   ],
-   "album": "Jungle de béton",
-   "year": 2007,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2734beac591b50250f571f9695c",
-   "preview": "https://p.scdn.co/mp3-preview/2d5a2f0fe423d46c1013fb885a506e2584090a9d?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 236386,
-   "isrc": "FRZ050700874",
-   "popularity": 55
-  },
-  {
-   "id": "spotify:track:1HeO50DPnC1LSuonAYlu5j",
-   "title": "J'Pète Les Plombs - Intro",
-   "displayTitle": "J'Pète Les Plombs - Intro",
-   "artists": [
-    "disiz"
-   ],
-   "album": "Le Poisson Rouge",
-   "year": 2000,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2731f8eb733baad61deb622a83f",
-   "preview": "https://p.scdn.co/mp3-preview/fd0097ee7cc3263747d3f4068363fb180f4c150f?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 224346,
-   "isrc": "FRU210080810",
-   "popularity": 47
-  },
-  {
-   "id": "spotify:track:2F1Pqkb1eOltUBLgAB1NFa",
-   "title": "Un ange dans le ciel - Live à Paris-Bercy 2008",
-   "displayTitle": "Un ange dans le ciel",
-   "artists": [
-    "Suprême NTM"
-   ],
-   "album": "On est encore là - Bercy 2008 (Live)",
-   "year": 2009,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2737c6a0379e908a01b5eeea8bd",
-   "preview": "https://p.scdn.co/mp3-preview/c431cc59aab5e7b81bad186b36f51d67fa64fe2e?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 273240,
-   "isrc": "FRZ080901214",
-   "popularity": 46
-  },
-  {
-   "id": "spotify:track:0Cd53XO6vGuMCi3BhvVzeN",
-   "title": "Comme des fous ! (feat. JoeyStarr)",
-   "displayTitle": "Comme des fous !",
-   "artists": [
-    "Fat Cap",
-    "Jaeyez",
-    "JoeyStarr"
-   ],
-   "album": "Maxi Boss # 1",
-   "year": 2000,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2738ec4da1a5d5a8ff8d40330a1",
-   "preview": "https://p.scdn.co/mp3-preview/033259697a781bd4e6aa3f90e17b0e2794b0ba78?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 242800,
-   "isrc": "FR11R0000005",
-   "popularity": 42
-  },
-  {
-   "id": "spotify:track:2OSlE5PLO9L8ITDMQsXahG",
-   "title": "Tout le monde debout (feat. Mr. Vegas)",
-   "displayTitle": "Tout le monde debout",
-   "artists": [
-    "Nèg' Marrons",
-    "Mr. Vegas"
-   ],
-   "album": "Héritage",
-   "year": 2003,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273aa1c454ed67c160dd030bcdc",
-   "preview": "https://p.scdn.co/mp3-preview/c97be30eb63ca2068f6510d407edd9c0f7b4df16?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 215680,
-   "isrc": "FRZ080300265",
-   "popularity": 47
-  },
-  {
-   "id": "spotify:track:5NfigFlUBUEBgMFOq1rfkB",
-   "title": "Boulbi",
-   "displayTitle": "Boulbi",
-   "artists": [
-    "Booba"
-   ],
-   "album": "Ouest Side",
-   "year": 2006,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2730629318fc3855cd75c5664b2",
-   "preview": "https://p.scdn.co/mp3-preview/9da9a7512b45b691584ae87c0cf16741488decd4?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 243026,
-   "isrc": "FR8R60580120",
-   "popularity": 57
-  },
-  {
-   "id": "spotify:track:2uMb8n60MeFa6bjjjCzL49",
-   "title": "Respect (feat. Vinia Mojica)",
-   "displayTitle": "Respect",
-   "artists": [
-    "Alliance Ethnik",
-    "Vinia Mojica"
-   ],
-   "album": "Simple Et Funky",
-   "year": 1995,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273375684e4397bb8b01e933501",
-   "preview": "https://p.scdn.co/mp3-preview/2f109e0eab33fde38e65783fab5e58a6f689d27d?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 274533,
-   "isrc": "FRZ119511392",
    "popularity": 0
-  },
-  {
-   "id": "spotify:track:3Rf1L0UWxTHp4Vr5jGLGQS",
-   "title": "A chaque jour suffit sa peine",
-   "displayTitle": "A chaque jour suffit sa peine",
-   "artists": [
-    "Nessbeal"
-   ],
-   "album": "Ne2S",
-   "year": 2010,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273f01f92e210829a88e29736ae",
-   "preview": "https://p.scdn.co/mp3-preview/4b7b275612d5559f43922a87b5d3f4a1a4424fb5?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 215893,
-   "isrc": "FRZ081000202",
-   "popularity": 48
-  },
-  {
-   "id": "spotify:track:71YiZdoYawPjLbdWcbUEBk",
-   "title": "Sales gosses",
-   "displayTitle": "Sales gosses",
-   "artists": [
-    "Dadoo"
-   ],
-   "album": "France History X",
-   "year": 2003,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2733ed9687aade5daceb9ed3787",
-   "preview": "https://p.scdn.co/mp3-preview/f8eb2e203d85cabb54775fdda13168700b80e01b?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 229586,
-   "isrc": "FRZ080300048",
-   "popularity": 45
-  },
-  {
-   "id": "spotify:track:230WQfgxWrDowOttZT7Lhq",
-   "title": "Mon papa à moi est un gangster",
-   "displayTitle": "Mon papa à moi est un gangster",
-   "artists": [
-    "Stomy Bugsy"
-   ],
-   "album": "Le calibre qu'il te faut",
-   "year": 1996,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2737b28476ee66bf6d3b086ec03",
-   "preview": "https://p.scdn.co/mp3-preview/4dadc2db017fd67505da9ba5b54f7270e7590f6e?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 361240,
-   "isrc": "FRZ089602640",
-   "popularity": 47
-  },
-  {
-   "id": "spotify:track:0t4J6vsfIb5wtYcSdht9yy",
-   "title": "La fièvre",
-   "displayTitle": "La fièvre",
-   "artists": [
-    "Suprême NTM"
-   ],
-   "album": "Paris sous les bombes",
-   "year": 1995,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273b7529d768d924491b0695aa6",
-   "preview": "https://p.scdn.co/mp3-preview/022e80baaacffbd46dd9f3f4336e2f8f3bab3969?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 245560,
-   "isrc": "FRZ089500340",
-   "popularity": 52
-  },
-  {
-   "id": "spotify:track:0XZUo8Rds5wEp3UwyXER6J",
-   "title": "Molotov 4",
-   "displayTitle": "Molotov 4",
-   "artists": [
-    "Sefyu"
-   ],
-   "album": "Suis-Je Le Gardien de Mon Frere?",
-   "year": 2008,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273fa19e172d300aab9991f0206",
-   "preview": "https://p.scdn.co/mp3-preview/a1c026ec8ce6f6c345a1e9b583dc0c52c24085ec?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 240813,
-   "isrc": "FROPF0800030",
-   "popularity": 55,
-   "annee_corrigee": 2007
   },
   {
    "id": "spotify:track:4HNH7bIAIscir2rVqVi2eV",
@@ -711,505 +66,2430 @@
    "annee_corrigee": 1996
   },
   {
-   "id": "spotify:track:7njnsewQzFssYI6F1RGwhn",
-   "title": "Sans rémission",
-   "displayTitle": "Sans rémission",
+   "id": "spotify:track:761C8vHnLdqWkVuSdXCA6Q",
+   "title": "Raz de marée",
+   "displayTitle": "Raz de marée",
    "artists": [
-    "Fonky Family"
+    "Saian Supa Crew"
    ],
-   "album": "Si Dieu veut....",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273dc1128d7bb0a19bf940bd0b4",
-   "preview": "https://p.scdn.co/mp3-preview/5fa849fb26da60c715d6808d50f7507a24e68cdb?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 323160,
-   "isrc": "FRQ299700003",
-   "popularity": 48
+   "album": "Klr",
+   "year": 1999,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a771cd488bdecd284416451d",
+   "preview": "https://p.scdn.co/mp3-preview/74823f565a238a621de813dcf96e3d64aa4396ef?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 226373,
+   "isrc": "FRS639900052",
+   "popularity": 43
   },
   {
-   "id": "spotify:track:3DTl0VOkyprQN95ljYlHDj",
-   "title": "Dans ma rue - High for the Chronic !",
-   "displayTitle": "Dans ma rue - High for the Chronic !",
+   "id": "spotify:track:0VJ4JHw63XLEzKazohwRaJ",
+   "title": "Le même sang",
+   "displayTitle": "Le même sang",
    "artists": [
-    "Doc Gynéco"
+    "Sinik",
+    "Diam's"
    ],
-   "album": "Première consultation (Edition 20ème anniversaire)",
-   "year": 1996,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27323bdc54dc2acc8d0c2f99b3f",
-   "preview": "https://p.scdn.co/mp3-preview/ed396df76cb04bf18faacb8e074641ec18a03b0f?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 241080,
-   "isrc": "FRZ111600123",
+   "album": "La main sur le cœur",
+   "year": 2005,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27380f8e1fad516fdfb63b966ca",
+   "preview": "https://p.scdn.co/mp3-preview/de49c8b07c547f16823fabbed801b4860da7a563?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 245211,
+   "isrc": "FR5U20400008",
    "popularity": 51
   },
   {
-   "id": "spotify:track:1p3Xdm0lPy9EQ3OtISAkcE",
-   "title": "Les jeunes de l'univers",
-   "displayTitle": "Les jeunes de l'univers",
+   "id": "spotify:track:1HMH8ctdYfDrRac24jkQv0",
+   "title": "Belsunce Breakdown",
+   "displayTitle": "Belsunce Breakdown",
    "artists": [
-    "Rocca"
+    "Bouga"
    ],
-   "album": "Entre deux mondes",
-   "year": 1997,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27333032d53fdd85277ce15832c",
-   "preview": "https://p.scdn.co/mp3-preview/1537ab67ef897807d165968edc3e74002ce2c23f?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 264333,
-   "isrc": "FRR619780460",
-   "popularity": 47
+   "album": "Comme un aimant (Version 2) [Bande originale du film]",
+   "year": 2001,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273653fe1d38f39c21dbbb856c7",
+   "preview": "https://p.scdn.co/mp3-preview/8f263c5c682ecd379466187d75e1b3ee566d1ee8?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 239986,
+   "isrc": "FR17T0000010",
+   "popularity": 51
   },
   {
-   "id": "spotify:track:58Arr6iHateTNo56hEre3k",
-   "title": "C.B.R.",
-   "displayTitle": "C.B.R.",
+   "id": "spotify:track:43am7J4BkLktsm4Oy0GWk8",
+   "title": "L'impasse - feat.Béné",
+   "displayTitle": "L'impasse - feat.Béné",
    "artists": [
-    "Mafia K'1 Fry"
+    "Kery James"
    ],
-   "album": "La cerise sur le ghetto",
-   "year": 2003,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273aa538d54c20242fa2b91594c",
-   "preview": "https://p.scdn.co/mp3-preview/18e075b2972af5730b23f046c99c65e68b9ea7d9?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 343706,
-   "isrc": "FRZ080300098",
-   "popularity": 43
+   "album": "A L'ombre du Showbusiness",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27394abf8721f974a095c7a862e",
+   "preview": "https://p.scdn.co/mp3-preview/44dd6230d936bd5f96e7e0a20436af4849b55708?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 438760,
+   "isrc": "FR42W0800038",
+   "popularity": 0
   },
   {
-   "id": "spotify:track:3CWOfo577AauyqtupMX4XE",
-   "title": "La vie de rêve - Bande originale du film Taxi",
-   "displayTitle": "La vie de rêve - Bande originale du film Taxi",
+   "id": "spotify:track:69T71QJKxtIdmo511nVaXX",
+   "title": "Lettre à la république",
+   "displayTitle": "Lettre à la république",
    "artists": [
-    "Le 3ème Oeil"
+    "Kery James"
    ],
-   "album": "La vie de rêve (Bande originale du film Taxi)",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27372246e26f22346e7b95293b7",
-   "preview": "https://p.scdn.co/mp3-preview/af5b131bbefe9e4e9696a771cc5956b27422a890?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 260573,
-   "isrc": "FRQ298000010",
-   "popularity": 43
+   "album": "92.2012",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273dc2a112e041ffba1772ddfe0",
+   "preview": "https://p.scdn.co/mp3-preview/4ad80c318d3114719bb4317b90328f369a8e234f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 257733,
+   "isrc": "FR9W11200806",
+   "popularity": 51
   },
   {
-   "id": "spotify:track:2ngQWInvmJS2BieyK0l5Dg",
-   "title": "Civilisé",
-   "displayTitle": "Civilisé",
+   "id": "spotify:track:7q3Vlb9U9hF5UW480xoKdx",
+   "title": "Mouhammad Alix",
+   "displayTitle": "Mouhammad Alix",
    "artists": [
-    "Lunatic"
+    "Kery James"
    ],
-   "album": "Mauvais œil",
-   "year": 2000,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273ce41c9ba4adee1aec4a2b102",
-   "preview": "https://p.scdn.co/mp3-preview/6f5c94ba19d97181331a1045a547668162e09dba?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 286200,
-   "isrc": "FR0U91000344",
-   "popularity": 0,
-   "annee_corrigee": 1999
+   "album": "Mouhammad Alix",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27371e8e25a68deae1e6cff499f",
+   "preview": "https://p.scdn.co/mp3-preview/e088de78d2dd57075560c825695323892d9eff94?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 266172,
+   "isrc": "FRPJW1500630",
+   "popularity": 0
   },
   {
-   "id": "spotify:track:19IDhEC95smtBYVx7iXvPD",
-   "title": "Balance",
-   "displayTitle": "Balance",
+   "id": "spotify:track:452lQl2ZLqWe0B573PyMXn",
+   "title": "Solaar pleure",
+   "displayTitle": "Solaar pleure",
    "artists": [
-    "Mafia K'1 Fry"
+    "MC Solaar"
    ],
-   "album": "La cerise sur le ghetto",
-   "year": 2003,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273aa538d54c20242fa2b91594c",
-   "preview": "https://p.scdn.co/mp3-preview/c187979b3741beadde67bc36ee91b3b5d970b75b?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 291666,
-   "isrc": "FRZ080300097",
-   "popularity": 42
+   "album": "Magnum 567 (Pack contenant 3 albums de MC Solaar : Cinquième As, Mach 6 et Chapitre 7)",
+   "year": 2010,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e166acf6111472051b407228",
+   "preview": "https://p.scdn.co/mp3-preview/06108c447e27bea0c23e6be0c0121729f672dd58?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 294866,
+   "isrc": "FR6V80002262",
+   "popularity": 30
   },
   {
-   "id": "spotify:track:1QGduy28tqYqerWEdcgw1z",
-   "title": "Marginal",
-   "displayTitle": "Marginal",
-   "artists": [
-    "113"
-   ],
-   "album": "113 Degrés",
-   "year": 2005,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2737024a738bca6791bee53e14b",
-   "preview": "https://p.scdn.co/mp3-preview/2ca8a79fedd5860239ddad3ffa4aae696e01019f?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 202306,
-   "isrc": "FRZ050500194",
-   "popularity": 43
-  },
-  {
-   "id": "spotify:track:6uVzfibKnRIfDBByubw3bB",
-   "title": "Wati bon son (feat. Dry)",
-   "displayTitle": "Wati bon son",
-   "artists": [
-    "Sexion d'Assaut",
-    "Dry"
-   ],
-   "album": "Best of",
-   "year": 2013,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273599d7d7ee70c772d1255776f",
-   "preview": "https://p.scdn.co/mp3-preview/11a1b6383de2f8f57747be37995a687374c2ac2b?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 248853,
-   "isrc": "FR7U60900170",
-   "popularity": 0,
-   "annee_corrigee": 2009
-  },
-  {
-   "id": "spotify:track:2rKILkEJB20rf6RLLmtDQm",
-   "title": "Tout n'est pas si facile",
-   "displayTitle": "Tout n'est pas si facile",
+   "id": "spotify:track:0t4J6vsfIb5wtYcSdht9yy",
+   "title": "La fièvre",
+   "displayTitle": "La fièvre",
    "artists": [
     "Suprême NTM"
    ],
    "album": "Paris sous les bombes",
    "year": 1995,
    "cover": "https://i.scdn.co/image/ab67616d0000b273b7529d768d924491b0695aa6",
-   "preview": "https://p.scdn.co/mp3-preview/17e2c771f723fd2c5800048064d0ce6dcd88f9de?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 290866,
-   "isrc": "FRZ089500230",
-   "popularity": 43
+   "preview": "https://p.scdn.co/mp3-preview/022e80baaacffbd46dd9f3f4336e2f8f3bab3969?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 245560,
+   "isrc": "FRZ089500340",
+   "popularity": 52
   },
   {
-   "id": "spotify:track:1gE53zdBxM2IgzkUMacOLE",
-   "title": "Hymne à la racaille",
-   "displayTitle": "Hymne à la racaille",
+   "id": "spotify:track:3vTgQBHiLsJ40XpQlQxlhG",
+   "title": "Je danse le Mia",
+   "displayTitle": "Je danse le Mia",
    "artists": [
-    "Le 3ème Oeil"
+    "IAM"
    ],
-   "album": "Hier, aujourd'hui, demain",
-   "year": 1999,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273c668d4cac9b3ec2e0386cdeb",
-   "preview": "https://p.scdn.co/mp3-preview/c04c210e360a6d68537a34deefe3683fb2f6c8a4?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 253466,
-   "isrc": "FRQ299800337",
+   "album": "Anthologie IAM (1991-2004)",
+   "year": 2004,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ab4222cbaff2e1f1fefa8a31",
+   "preview": "https://p.scdn.co/mp3-preview/60ec6abd9c1c713e08f76104022b1f04cc9aaeb9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 267240,
+   "isrc": "FRY689310074",
    "popularity": 0
   },
   {
-   "id": "spotify:track:0cCi1Gf9lHNf6s17GwreLa",
-   "title": "La rage",
-   "displayTitle": "La rage",
+   "id": "spotify:track:0fISZf2T8OpQvKxveIydfK",
+   "title": "Pose ton Gun",
+   "displayTitle": "Pose ton Gun",
    "artists": [
-    "Keny Arkana"
+    "Suprême NTM"
    ],
-   "album": "Entre ciment et belle étoile",
-   "year": 2006,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27301481d03c32d8ef0f44eac7e",
-   "preview": "https://p.scdn.co/mp3-preview/c29b91bb6735a82c4b5627c6bf0805d91eeca66d?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 242266,
-   "isrc": "FR6P10601220",
-   "popularity": 49
+   "album": "Best Of",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739ebe6bb4469480566c1707ac",
+   "preview": "https://p.scdn.co/mp3-preview/5c34e50dfeb73ed93850e3f9fe97bb03d1c7e8a7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 220480,
+   "isrc": "FRZ089801010",
+   "popularity": 16
   },
   {
-   "id": "spotify:track:0v2cSbA4bBrY82wDYjk1Vt",
-   "title": "Undaground connexion",
-   "displayTitle": "Undaground connexion",
+   "id": "spotify:track:4zgYJevVdM0HMRN57aCoLE",
+   "title": "Brule",
+   "displayTitle": "Brule",
    "artists": [
-    "Assassin",
-    "Supernatural"
-   ],
-   "album": "Perles rares (1989 - 2002)",
-   "year": 2002,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2734d8251ed6dded2e9b884f4c8",
-   "preview": "https://p.scdn.co/mp3-preview/f7f15b653b08259871a24b0e4e91352ef2be250c?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 372773,
-   "isrc": "SR8W10500070",
-   "popularity": 48,
-   "annee_corrigee": 1996
-  },
-  {
-   "id": "spotify:track:71LR7mxKLDCaF3Se2erosU",
-   "title": "Métèque",
-   "displayTitle": "Métèque",
-   "artists": [
+    "SNIPER",
     "JoeyStarr"
    ],
-   "album": "Gare Au Jaguarr",
-   "year": 2006,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27324965ca9ee4430b88b44fbbc",
-   "preview": "https://p.scdn.co/mp3-preview/c37ca6d0400c824e7189652867a3c070c3621e82?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 189666,
-   "isrc": "FRZ050600400",
-   "popularity": 44
+   "album": "Best Of - 1997 / 2009",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27341322931787d780b106111d7",
+   "preview": "https://p.scdn.co/mp3-preview/4fba855ab65607d338881087d8cf6ada82aebfe5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 283573,
+   "isrc": "FR29U0600020",
+   "popularity": 26
   },
   {
-   "id": "spotify:track:5QSGPhlzVUIqYjmjEANDdm",
-   "title": "Boxe avec les mots",
-   "displayTitle": "Boxe avec les mots",
+   "id": "spotify:track:2dE3AXX2V8ceRiHJ4ykekk",
+   "title": "Une époque formidable",
+   "displayTitle": "Une époque formidable",
+   "artists": [
+    "Sinik"
+   ],
+   "album": "Immortel",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27363b63e8f2529e44296bf07fa",
+   "preview": "https://p.scdn.co/mp3-preview/de727305128c820390fd1658c530cb5c93add79c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 282200,
+   "isrc": "FR5U20400001",
+   "popularity": 26
+  },
+  {
+   "id": "spotify:track:08zbcNV9ETHaEbGJENOcYf",
+   "title": "Le temps des opprimés",
+   "displayTitle": "Le temps des opprimés",
+   "artists": [
+    "2 Neg",
+    "Mystik",
+    "White & Spirit"
+   ],
+   "album": "Ma 6-t va crack-er (Bande originale du film)",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273866802b4c0f6988186f5c82e",
+   "preview": "https://p.scdn.co/mp3-preview/b50a03240df9c38aa45dbce75d3f3e4381216f21?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 251200,
+   "isrc": "FRW889700010",
+   "popularity": 34
+  },
+  {
+   "id": "spotify:track:4IbbJ05auC778vu4aX0lFQ",
+   "title": "La sédition",
+   "displayTitle": "La sédition",
+   "artists": [
+    "2 Bal Niggets",
+    "Mystik",
+    "White & Spirit"
+   ],
+   "album": "Ma 6-t va crack-er (Bande originale du film)",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273866802b4c0f6988186f5c82e",
+   "preview": "https://p.scdn.co/mp3-preview/db8a9f3f5bcf3ec0842c27fae8a45d5996719251?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 226133,
+   "isrc": "FRW889700007",
+   "popularity": 38
+  },
+  {
+   "id": "spotify:track:4xybBIFheIB4DUe27XMJTL",
+   "title": "Téléphone Arabe (feat. Salif, Tunisiano, Mactyer, Ol' Kainry, La Fouine & Keny Arkana)",
+   "displayTitle": "Téléphone Arabe",
+   "artists": [
+    "Médine (feat. Salif\\",
+    "Tunisiano\\",
+    "Mactyer\\",
+    "Ol' Kainry\\",
+    "La Fouine & Keny Arkana)",
+    "Médine",
+    "Salif",
+    "Tunisiano",
+    "Mac Tyer",
+    "Ol Kainry",
+    "La Fouine",
+    "Keny Arkana"
+   ],
+   "album": "Table d’Ecoute 2",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27372cf5189da714be58c311988",
+   "preview": "https://p.scdn.co/mp3-preview/edd4c32b8ca84d196d15bc7b3c021ba0a4358df5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 670000,
+   "isrc": "FR2P71100140",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:25se2VbLodO5Tumz8MhtgB",
+   "title": "Qui m'demande ?",
+   "displayTitle": "Qui m'demande ?",
+   "artists": [
+    "Furax Barbarossa"
+   ],
+   "album": "Testa Nera",
+   "year": 2014,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27341d30b479fe2ec2ce0fa4e81",
+   "preview": "https://p.scdn.co/mp3-preview/8e106c7897bc1dec70d9a2a92b87c07c61a11429?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 234373,
+   "isrc": "FR10S1648133",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:14kId2DohnlQ6xtpNs615Z",
+   "title": "Oubliez-moi",
+   "displayTitle": "Oubliez-moi",
+   "artists": [
+    "Furax Barbarossa"
+   ],
+   "album": "Testa Nera",
+   "year": 2014,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27341d30b479fe2ec2ce0fa4e81",
+   "preview": "https://p.scdn.co/mp3-preview/9883844f8178d7b2902ff6ec845c8a425d9ab55d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 220986,
+   "isrc": "FR10S1648128",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:2BhwGLVJCVixynyo2BEazj",
+   "title": "Voyage intersidéral",
+   "displayTitle": "Voyage intersidéral",
+   "artists": [
+    "Swift Guad"
+   ],
+   "album": "The Narvalow Tape",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a14d8c30b2867e1f3d7a5f92",
+   "preview": "https://p.scdn.co/mp3-preview/5e0b921db6dd895b9075b83355f482bc75f09654?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 171533,
+   "isrc": "FR6V81491868",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4KKKOeQ6CA63NGWn4j2XLl",
+   "title": "Sex, Drug & Rock'n'roll",
+   "displayTitle": "Sex, Drug & Rock'n'roll",
+   "artists": [
+    "Georgio",
+    "Hologram Lo'",
+    "Vald",
+    "Alpha Wann & Lomepal"
+   ],
+   "album": "Soleil d'hiver",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738e7e0967e01ee87fd3567fce",
+   "preview": "https://p.scdn.co/mp3-preview/6b9693b14d27738f3128d07f93261a8c7b29c90a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 220866,
+   "isrc": "FR51W1200034",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4CXxF0yWOYV9ngvIm7bzzX",
+   "title": "Toussa Toussa",
+   "displayTitle": "Toussa Toussa",
+   "artists": [
+    "disiz"
+   ],
+   "album": "Lucide",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737e93eb16a67b76b814c54435",
+   "preview": "https://p.scdn.co/mp3-preview/c36bca64ba60d8ca819b4cc35f0c6aed4c5ef7f8?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 187520,
+   "isrc": "FR9W11201979",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1IVEhkQym1a1ixZQuBrkxO",
+   "title": "La garo du con damné",
+   "displayTitle": "La garo du con damné",
+   "artists": [
+    "Davodka"
+   ],
+   "album": "Un poing c'est tout",
+   "year": 2014,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273dd0d26f443384ca9bd57e46a",
+   "preview": "https://p.scdn.co/mp3-preview/cbc5b75d761d27f76d781d6a743941cb40349f39?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 148085,
+   "isrc": "FR6V82339281",
+   "popularity": 14
+  },
+  {
+   "id": "spotify:track:3VVmLYni8v2Yku64yxdNVE",
+   "title": "Saleté de rap",
+   "displayTitle": "Saleté de rap",
+   "artists": [
+    "Georgio",
+    "Hologram Lo'"
+   ],
+   "album": "Soleil d'hiver",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738e7e0967e01ee87fd3567fce",
+   "preview": "https://p.scdn.co/mp3-preview/e3eeacedfe8f439a37dd056448a450e0df387b90?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 254706,
+   "isrc": "FR51W1200037",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:0z3uox86qHRRRiGyqaglNF",
+   "title": "Les Portes Du Pénitencier - feat. Nemir, Keny Arkana, Nekfeu, Nor, REDK, Tekila, Lino, Bakar, Sat (FF), Medine, Orelsan, Gringe, Vincenzo, Soprano & Alonzo (Psy 4) [Version Longue]",
+   "displayTitle": "Les Portes Du Pénitencier - feat. Nemir, Keny Arkana, Nekfeu, Nor, REDK, Tekila, Lino, Bakar, Sat (FF), Medine, Orelsan, Gringe, Vincenzo, Soprano & Alonzo (Psy 4)",
+   "artists": [
+    "Shtar Academy",
+    "Alonzo",
+    "Bakar",
+    "Gringe",
+    "Keny Arkana",
+    "Lino",
+    "Médine",
+    "Nekfeu",
+    "Nemir",
+    "NOR",
+    "Orelsan",
+    "R.E.D.K.",
+    "Sat (ff)",
+    "Soprano",
+    "Tékila",
+    "Vincenzo"
+   ],
+   "album": "Shtar Academy",
+   "year": 2014,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27387054faf6d5d855c5fe8e422",
+   "preview": "https://p.scdn.co/mp3-preview/6f2d97a3f27de452b0134217636505668e6a33bc?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 690080,
+   "isrc": "FR6GM1300030",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:6Lgm4LOsNBmehIfOK180nM",
+   "title": "Dans mon monde",
+   "displayTitle": "Dans mon monde",
+   "artists": [
+    "SNIPER"
+   ],
+   "album": "Trait pour trait",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bc417c0ea3eb8427f467243a",
+   "preview": "https://p.scdn.co/mp3-preview/4a14599e89d1e0ab2f440fc2d25c69e34d62fb7b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 263186,
+   "isrc": "FR29U0600040",
+   "popularity": 47
+  },
+  {
+   "id": "spotify:track:1sC4o5lEfGmQebwgvhWllI",
+   "title": "Marche",
+   "displayTitle": "Marche",
+   "artists": [
+    "Kool Shen",
+    "Akhenaton",
+    "Lino",
+    "disiz",
+    "Nekfeu",
+    "Sneazzy",
+    "Sadek",
+    "Still Fresh",
+    "S.Pri Noir",
+    "Taïro",
+    "Nessbeal",
+    "Soprano",
+    "Dry"
+   ],
+   "album": "Marche",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273fb4c85b29ab13347580fe602",
+   "preview": "https://p.scdn.co/mp3-preview/7f9d108bac7b807ff469734f4ccefe723f32b154?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 399761,
+   "isrc": "FRPDG1300470",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:6k8ynYPD7SjWpDShcImkz1",
+   "title": "Du ferme",
+   "displayTitle": "Du ferme",
+   "artists": [
+    "La Fouine"
+   ],
+   "album": "Mes Repères",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27366258ab58e57f7565f52d56b",
+   "preview": "https://p.scdn.co/mp3-preview/d0be6ac953abfe0aae48ef093963aeaf49fa0484?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 232853,
+   "isrc": "FRZ080802271",
+   "popularity": 66
+  },
+  {
+   "id": "spotify:track:4cAPdOEtecaatIKIbbgZ4S",
+   "title": "Apprentissage remix",
+   "displayTitle": "Apprentissage remix",
+   "artists": [
+    "Sinik",
+    "Youssoupha",
+    "Médine",
+    "Tunisiano"
+   ],
+   "album": "Le côté malsain (Edition collector)",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27309c3a1d3063811c8f16e1b42",
+   "preview": "https://p.scdn.co/mp3-preview/8073e8aefd763694c400ff85a2f2440268731b87?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 350400,
+   "isrc": "FR5U21101025",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3SbsMN6BW4vM6AyuhVcfBM",
+   "title": "Menace de mort",
+   "displayTitle": "Menace de mort",
+   "artists": [
+    "Youssoupha"
+   ],
+   "album": "Menace de mort",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734b44785db6e66dbfc0467b06",
+   "preview": "https://p.scdn.co/mp3-preview/c07c1db207f3abffd7f7352ddd28118160b269ce?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 297168,
+   "isrc": "FRU781100131",
+   "popularity": 26
+  },
+  {
+   "id": "spotify:track:2qexqKQtsJRF5JzFCK8dcT",
+   "title": "Lettre à un traitre",
+   "displayTitle": "Lettre à un traitre",
+   "artists": [
+    "Mister You"
+   ],
+   "album": "Présumé coupable",
+   "year": 2010,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2732bc2ff96c56433a0f23ce63a",
+   "preview": "https://p.scdn.co/mp3-preview/ebfab62ae07ac059033a7d0dc449a15b92162969?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 176880,
+   "isrc": "FR0U91000067",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5LHKNYV7QdGoipgBAfW4PX",
+   "title": "A l'aube de l'enfer",
+   "displayTitle": "A l'aube de l'enfer",
+   "artists": [
+    "Reda La pire des races",
+    "Furax Barbarossa",
+    "Scylla",
+    "L'ame Soeur"
+   ],
+   "album": "Jour de deuil (31000 Toloza)",
+   "year": 2014,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273afd8acd8d765dbbcec4fe662",
+   "preview": "https://p.scdn.co/mp3-preview/86e3f0a370b2f6d7263f6585a798c5945144e158?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 254026,
+   "isrc": "FR6V82379509",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7HkAJlrDqGvFA880bbgFlJ",
+   "title": "Angela - Version 2",
+   "displayTitle": "Angela",
+   "artists": [
+    "Saian Supa Crew"
+   ],
+   "album": "Saian Supa Crew",
+   "year": 2000,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273133f8b778fbdae5f47480b77",
+   "preview": "https://p.scdn.co/mp3-preview/dea94d648f57702116b94b265eca63cd51eed6b7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 229279,
+   "isrc": "FRS630000006",
+   "popularity": 48
+  },
+  {
+   "id": "spotify:track:4LfSIYmlZK2mVjqFlGh42K",
+   "title": "Coupable",
+   "displayTitle": "Coupable",
+   "artists": [
+    "Scylla",
+    "R.E.D.K.",
+    "Tunisiano"
+   ],
+   "album": "Abysses",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273375cfdd2a5106afc19ab32ca",
+   "preview": "https://p.scdn.co/mp3-preview/c97e12472b999e3668b75b2b7665bb479094156a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 310095,
+   "isrc": "BER720900030",
+   "popularity": 31
+  },
+  {
+   "id": "spotify:track:341Hd6DCztJk6CW6j0tTzz",
+   "title": "Les flammes du mal",
+   "displayTitle": "Les flammes du mal",
+   "artists": [
+    "Passi",
+    "White & Spirit"
+   ],
+   "album": "Ma 6-t va crack-er (Bande originale du film)",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273866802b4c0f6988186f5c82e",
+   "preview": "https://p.scdn.co/mp3-preview/8f0f9136e00ac637cc31dbf1c2758f20d90e67fb?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 249933,
+   "isrc": "FRW889700005",
+   "popularity": 50
+  },
+  {
+   "id": "spotify:track:07GkRpJrQwPTEikq485Pdd",
+   "title": "C'est donc ça nos vies",
+   "displayTitle": "C'est donc ça nos vies",
+   "artists": [
+    "IAM",
+    "White & Spirit"
+   ],
+   "album": "Ma 6-t va crack-er (Bande originale du film)",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273866802b4c0f6988186f5c82e",
+   "preview": "https://p.scdn.co/mp3-preview/78e71503fa2a29bde2f0d183136f4bf79e45f98f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 312440,
+   "isrc": "FRW889700012",
+   "popularity": 37
+  },
+  {
+   "id": "spotify:track:1xEoIbznfDQBmlkjywwQxE",
+   "title": "Retour aux pyramides",
+   "displayTitle": "Retour aux pyramides",
+   "artists": [
+    "X Men",
+    "White & Spirit"
+   ],
+   "album": "Ma 6-t va crack-er (Bande originale du film)",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273866802b4c0f6988186f5c82e",
+   "preview": "https://p.scdn.co/mp3-preview/bf585a835b879a9fee21e2ec51f3ca7735101243?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 225426,
+   "isrc": "FRW889700013",
+   "popularity": 29
+  },
+  {
+   "id": "spotify:track:2mIVHDc9cLJOvQDuYr0GjX",
+   "title": "Les 16 verites",
+   "displayTitle": "Les 16 verites",
+   "artists": [
+    "Sinik",
+    "Médine"
+   ],
+   "album": "La plume & le poignard",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737eaca6fdb8ef0fd6000d5c30",
+   "preview": "https://p.scdn.co/mp3-preview/abac03c47fd7e7d9260c9916d6df74921444bdb4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 258439,
+   "isrc": "FR5U21200022",
+   "popularity": 36
+  },
+  {
+   "id": "spotify:track:3c9bac6gAYhpXS2utYI16M",
+   "title": "Animalement votre",
+   "displayTitle": "Animalement votre",
+   "artists": [
+    "Kerry James",
+    "Rocca",
+    "Shurik'n",
+    "Hamed Daye"
+   ],
+   "album": "Rap Français 100% Classic",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27329c07303dd24288b14fc6656",
+   "preview": "https://p.scdn.co/mp3-preview/1bf8014ac5823fc31c752e72881be95a79de50ea?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 311840,
+   "isrc": "FR6V81314720",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:6CMPyllTvT7MrlSNpSQBRm",
+   "title": "Nique le monopole des grands",
+   "displayTitle": "Nique le monopole des grands",
+   "artists": [
+    "Fonky Family",
+    "Less du neuf"
+   ],
+   "album": "L'Anthologie du Rap Français",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273360d352e460ea401f6c946fc",
+   "preview": "https://p.scdn.co/mp3-preview/2373fdc4981ae478ca4fa6b4c271021aafd219c2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 276706,
+   "isrc": "FR6F31234440",
+   "popularity": 45
+  },
+  {
+   "id": "spotify:track:0nk1OmIi3oGHoOAQloHcwu",
+   "title": "Mémoire d'un jeune con",
+   "displayTitle": "Mémoire d'un jeune con",
+   "artists": [
+    "Tandem"
+   ],
+   "album": "Rap Français 100% Classic",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27329c07303dd24288b14fc6656",
+   "preview": "https://p.scdn.co/mp3-preview/49db596942589119ee7fb88209bc5527cda7a96a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 329800,
+   "isrc": "FR6V81314731",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4CQ7pfkrjDnOIGtWbrED3V",
+   "title": "Ferme les yeux et imagine (feat.Blacko)",
+   "displayTitle": "Ferme les yeux et imagine (feat.Blacko)",
+   "artists": [
+    "Soprano",
+    "Blacko"
+   ],
+   "album": "Puisqu'il faut vivre",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738c0ddf6d99f11fbc41d5aec6",
+   "preview": "https://p.scdn.co/mp3-preview/83b17106efbb1e0cc4ccf94047943646090c31df?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 276413,
+   "isrc": "FRZ110700251",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:432ySVxnNS7JOEX1ojYAA6",
+   "title": "Tant que Dieu (feat. Mino) - Remix",
+   "displayTitle": "Tant que Dieu - Remix",
+   "artists": [
+    "Soprano",
+    "Mino"
+   ],
+   "album": "Puisqu'il faut vivre",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738c0ddf6d99f11fbc41d5aec6",
+   "preview": "https://p.scdn.co/mp3-preview/b7e049affcc472daec6a5b31269da47b5b1dd77d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 274853,
+   "isrc": "FRZ110700396",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7DsnGu7CxH7BSUJSslAapw",
+   "title": "Hiro (feat. Indila)",
+   "displayTitle": "Hiro",
+   "artists": [
+    "Soprano",
+    "Indila"
+   ],
+   "album": "La colombe et le corbeau",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27393c415372cf6d30dd3101c77",
+   "preview": "https://p.scdn.co/mp3-preview/b2f53b1d447b04f0033b27a54fc9eaab12c286a1?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 281533,
+   "isrc": "FRZ111001097",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3XHt9uqqj5pmykYajQDJH4",
+   "title": "La colombe",
+   "displayTitle": "La colombe",
+   "artists": [
+    "Soprano"
+   ],
+   "album": "L'Anthologie du Rap Français",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273360d352e460ea401f6c946fc",
+   "preview": "https://p.scdn.co/mp3-preview/ef3235e286e9e5a9f6cabcd5d620bd038d78ba3a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 252440,
+   "isrc": "FR6F31234210",
+   "popularity": 21
+  },
+  {
+   "id": "spotify:track:56jLkunjfRBLTyerPw1jhH",
+   "title": "Pris pour cible",
+   "displayTitle": "Pris pour cible",
+   "artists": [
+    "SNIPER"
+   ],
+   "album": "Best Of - 1997 / 2009",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27341322931787d780b106111d7",
+   "preview": "https://p.scdn.co/mp3-preview/22c2f40fd962b7ef9be36809789cc5c0c5096623?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 246640,
+   "isrc": "FR29U0000030",
+   "popularity": 30
+  },
+  {
+   "id": "spotify:track:1JxlvmHubUNOMYhF51WOQU",
+   "title": "Sans (re)Pères",
+   "displayTitle": "Sans (re)Pères",
+   "artists": [
+    "SNIPER"
+   ],
+   "album": "Best Of - 1997 / 2009",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27341322931787d780b106111d7",
+   "preview": "https://p.scdn.co/mp3-preview/e4f0a90dafeefdaa68e4ac0b6fe9f0bedee9b3be?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 303333,
+   "isrc": "FR29U0300012",
+   "popularity": 31
+  },
+  {
+   "id": "spotify:track:2aZIupjUsoHo7NKlg8Fhro",
+   "title": "J'lève mon verre",
+   "displayTitle": "J'lève mon verre",
+   "artists": [
+    "Shurik'n"
+   ],
+   "album": "Où je vis",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27381cdd711ca547415ee31b94b",
+   "preview": "https://p.scdn.co/mp3-preview/cba486d9e4a10484cc6960dc5c5f9e98d3f33753?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 226373,
+   "isrc": "FRY689905250",
+   "popularity": 42
+  },
+  {
+   "id": "spotify:track:1s087xXI6eUUWNbOcEmLOW",
+   "title": "Bad Boys de Marseille",
+   "displayTitle": "Bad Boys de Marseille",
+   "artists": [
+    "Akhenaton",
+    "Fonky Family"
+   ],
+   "album": "Galaxie",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737464094e56c39a8a3f9c2ffa",
+   "preview": "https://p.scdn.co/mp3-preview/5e9a272364e0d9db60b021a0da6d257cd8362b84?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 276440,
+   "isrc": "FRY689510006",
+   "popularity": 16
+  },
+  {
+   "id": "spotify:track:6D1BFB63wTQzNXAh2hut0U",
+   "title": "Seine Saint-Denis Style",
+   "displayTitle": "Seine Saint-Denis Style",
+   "artists": [
+    "Suprême NTM"
+   ],
+   "album": "Triple Best Of",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2733111ed298b6e682349fc3c7c",
+   "preview": "https://p.scdn.co/mp3-preview/237a68e6fab112ec83d39d5871dab1dba0995d19?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 200413,
+   "isrc": "FRZ089801030",
+   "popularity": 10
+  },
+  {
+   "id": "spotify:track:4C4tuRmDTMz875IFJiqIpy",
+   "title": "Demain, c'est loin",
+   "displayTitle": "Demain, c'est loin",
+   "artists": [
+    "IAM"
+   ],
+   "album": "Anthologie IAM (1991-2004)",
+   "year": 2004,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ab4222cbaff2e1f1fefa8a31",
+   "preview": "https://p.scdn.co/mp3-preview/00cd8d5887ea4c322695bcca5ef7af6e9e9609fc?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 540466,
+   "isrc": "FRY689700620",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4G01edX97eZlCmEbYewboU",
+   "title": "Ma Benz (feat. Lord Kossity)",
+   "displayTitle": "Ma Benz",
+   "artists": [
+    "Suprême NTM",
+    "Lord Kossity"
+   ],
+   "album": "Suprême NTM",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b0af6c9d26487cf55ba0efd6",
+   "preview": "https://p.scdn.co/mp3-preview/71a12065b91bf47202aea9a9f6bb49c3f7eadd0d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 247093,
+   "isrc": "FRZ089801090",
+   "popularity": 59
+  },
+  {
+   "id": "spotify:track:0BdZEQpJDKgj0DWBfiG1DH",
+   "title": "Elle donne son corps avant son nom",
+   "displayTitle": "Elle donne son corps avant son nom",
+   "artists": [
+    "IAM"
+   ],
+   "album": "L'école du micro d'argent",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27365716918209ccc6bac2af278",
+   "preview": "https://p.scdn.co/mp3-preview/346b708b51cc09f9d9d0efef82807a61ad5abec6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 251706,
+   "isrc": "FRY689700520",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:5o5CBMECo0RDbU3w4xNN4t",
+   "title": "Tout est permis",
+   "displayTitle": "Tout est permis",
+   "artists": [
+    "Menage A 3"
+   ],
+   "album": "3ème Round",
+   "year": 2010,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737e486057b7b5fc6ff22c05f9",
+   "preview": "https://p.scdn.co/mp3-preview/cfe5030a83e9bf626358068c23b6307527da6670?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 321967,
+   "isrc": "FR6V80841318",
+   "popularity": 8
+  },
+  {
+   "id": "spotify:track:1yakLiNCGuUe1EgIHSFiva",
+   "title": "Chanson Triste",
+   "displayTitle": "Chanson Triste",
+   "artists": [
+    "Nakk Mendosa"
+   ],
+   "album": "Street Minimum",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27374de2f80864b7a07317971b1",
+   "preview": "https://p.scdn.co/mp3-preview/aa460403f519aa46742a51c6653833988a8fe6e8?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 237120,
+   "isrc": "FR6V80924238",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:6GmjEkiJGS5kiWrVfqKaLU",
+   "title": "Ma définition",
+   "displayTitle": "Ma définition",
+   "artists": [
+    "Booba"
+   ],
+   "album": "Temps Mort",
+   "year": 2002,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273829e6227c1210b41da75a85f",
+   "preview": "https://p.scdn.co/mp3-preview/46cae2d1348d932fbef1bb68b16ccaf68b1e94fd?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 216733,
+   "isrc": "FR0U90900199",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:6kPR7kzHWFk38UlYcLUBMS",
+   "title": "Anti-vénus",
+   "displayTitle": "Anti-vénus",
+   "artists": [
+    "Youssoupha"
+   ],
+   "album": "Eternel recommencement (Bonus Track Version)",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273caac036395161901570b4222",
+   "preview": "https://p.scdn.co/mp3-preview/2374e0a187082abbbd07b5ebd069c20853355b1b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 157467,
+   "isrc": "FR6V80951884",
+   "popularity": 30
+  },
+  {
+   "id": "spotify:track:2Q8ILlRo4I7iFWpHbTjVnB",
+   "title": "Ma hassit wallou",
+   "displayTitle": "Ma hassit wallou",
+   "artists": [
+    "Inglourious Bastardz",
+    "Neka",
+    "10vers",
+    "Furax",
+    "Scylla"
+   ],
+   "album": "Inglourious Bastardz",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737f4a17075123eafc052d55a4",
+   "preview": "https://p.scdn.co/mp3-preview/a825026d9b8570b17da8005f57066f87706e9ec4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 271053,
+   "isrc": "FR0U91201489",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3iTiV19x0tsSQtuCYKakOY",
+   "title": "Ma thérapie",
+   "displayTitle": "Ma thérapie",
+   "artists": [
+    "Inglourious Bastardz",
+    "10vers",
+    "Jeff Le Nerf",
+    "Furax",
+    "Swift Guad"
+   ],
+   "album": "Inglourious Bastardz",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737f4a17075123eafc052d55a4",
+   "preview": "https://p.scdn.co/mp3-preview/ffff213bcb1d34ebaa2df1aecb75e153cee68293?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 232000,
+   "isrc": "FR0U91201503",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5TRo2DRCcrkWFG1yDNgVEY",
+   "title": "Infanticide",
+   "displayTitle": "Infanticide",
+   "artists": [
+    "Vald",
+    "Suikon Blaz AD"
+   ],
+   "album": "NQNT 2",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736e3bcc0054737f4f6baf764b",
+   "preview": "https://p.scdn.co/mp3-preview/d389533b33cc44d1d9c0a5fd79cf8149343818c1?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 273693,
+   "isrc": "FRPET1500030",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1RVXxVFK7BPmNP7GnSVqKq",
+   "title": "CQFD - Bonus Track",
+   "displayTitle": "CQFD - Bonus Track",
+   "artists": [
+    "Vald"
+   ],
+   "album": "NQNT",
+   "year": 2014,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2731e75185c53e9e5e8a23628c3",
+   "preview": "https://p.scdn.co/mp3-preview/674a210b0de55c07b94b993a725f4cf967ac7f29?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 156169,
+   "isrc": "FR9W11413258",
+   "popularity": 15
+  },
+  {
+   "id": "spotify:track:2jqSdEo7mRu7yYamQilkQ8",
+   "title": "Eldorado",
+   "displayTitle": "Eldorado",
+   "artists": [
+    "SNIPER",
+    "Faada Freddy"
+   ],
+   "album": "Trait pour trait",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bc417c0ea3eb8427f467243a",
+   "preview": "https://p.scdn.co/mp3-preview/7a988fffcc7fd9738edebdc0960f520c13db10bf?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 395053,
+   "isrc": "FR29U0600130",
+   "popularity": 27
+  },
+  {
+   "id": "spotify:track:3aCF3k4Sq3eIclkYrR7kLF",
+   "title": "Brule",
+   "displayTitle": "Brule",
+   "artists": [
+    "SNIPER",
+    "JoeyStarr"
+   ],
+   "album": "Trait pour trait",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bc417c0ea3eb8427f467243a",
+   "preview": "https://p.scdn.co/mp3-preview/e20e99a142fbaa9f170a76c3e502a39f82261b54?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 281226,
+   "isrc": "FR29U0600020",
+   "popularity": 52
+  },
+  {
+   "id": "spotify:track:4sNLeFqVp8eWrefksDf9Cf",
+   "title": "Fallait que je te dise",
+   "displayTitle": "Fallait que je te dise",
+   "artists": [
+    "SNIPER"
+   ],
+   "album": "Trait pour trait",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bc417c0ea3eb8427f467243a",
+   "preview": "https://p.scdn.co/mp3-preview/2f9a608df8c5b731e68a8691643de5a2babe60b5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 576760,
+   "isrc": "FR29U0600080",
+   "popularity": 50
+  },
+  {
+   "id": "spotify:track:5Y2gbLqOP79OFhM9ofm6Il",
+   "title": "Comme un aimant",
+   "displayTitle": "Comme un aimant",
+   "artists": [
+    "Chiens de Paille"
+   ],
+   "album": "Comme un aimant (Version 2) [Bande originale du film]",
+   "year": 2001,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273653fe1d38f39c21dbbb856c7",
+   "preview": "https://p.scdn.co/mp3-preview/6c6479411f0660a7f6d66fcd1e6dd677f46a6acc?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 220280,
+   "isrc": "FR17T0000090",
+   "popularity": 17
+  },
+  {
+   "id": "spotify:track:6N3X1xtvpHISuanHELzgLi",
+   "title": "Poignée de punchlines",
+   "displayTitle": "Poignée de punchlines",
+   "artists": [
+    "Demi Portion"
+   ],
+   "album": "Dragon Rash",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273466244729c1686e4f2714af0",
+   "preview": "https://p.scdn.co/mp3-preview/d54fe2e638982b8755167d1c16ebbe9b67cb2dfe?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 169319,
+   "isrc": "FR0U91402700",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1QY46kFzbv31WzlQYGHT2r",
+   "title": "2 minutes pour convaincre",
+   "displayTitle": "2 minutes pour convaincre",
+   "artists": [
+    "Hugo TSR"
+   ],
+   "album": "Flaque de samples",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273044b41f7818ed183b81a2897",
+   "preview": "https://p.scdn.co/mp3-preview/910d5161f9e662210f5e8dbe0a308b42d112cd7f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 123893,
+   "isrc": "FR6V82183098",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3XrrVDBeTeRvxOhCBksSjB",
+   "title": "93100 Montreuil",
+   "displayTitle": "93100 Montreuil",
+   "artists": [
+    "Swift Guad",
+    "ELMAN",
+    "Penchak",
+    "Salgos"
+   ],
+   "album": "Hécatombe",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b2a97ce702a35a362dbb8896",
+   "preview": "https://p.scdn.co/mp3-preview/2d56662c5e66b90909ce01bf49525872d08ba688?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 287973,
+   "isrc": "FR6V81513398",
+   "popularity": 31
+  },
+  {
+   "id": "spotify:track:10F6iaIMP4D9J97WCVAbSe",
+   "title": "Mon Everest (feat. Marina Kaye)",
+   "displayTitle": "Mon Everest",
+   "artists": [
+    "Soprano",
+    "Marina Kaye"
+   ],
+   "album": "Mon Everest (feat. Marina Kaye)",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b1a2388d9c868f6771de8545",
+   "preview": "https://p.scdn.co/mp3-preview/fd610feacaa4dca99e8d112ad66915cdbb637ecf?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 268253,
+   "isrc": "FRZ041601242",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5WYRMqVScDWRnUTI9aKdCb",
+   "title": "Musique nègre",
+   "displayTitle": "Musique nègre",
+   "artists": [
+    "Kery James",
+    "Lino",
+    "Youssoupha"
+   ],
+   "album": "Mouhammad Alix",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27318b4fd868efff491212fc86b",
+   "preview": "https://p.scdn.co/mp3-preview/45319dbb653816a3d07d2087a2cbe9b2aa39c0ac?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 365880,
+   "isrc": "FRPJW1601160",
+   "popularity": 36
+  },
+  {
+   "id": "spotify:track:14JZLZTP78miawlmvFNC0a",
+   "title": "J'suis la non ?",
+   "displayTitle": "J'suis la non ?",
+   "artists": [
+    "Furax Barbarossa"
+   ],
+   "album": "Polychrome7 (31000 Toloza)",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273cc3017c97c94669e5fe29e21",
+   "preview": "https://p.scdn.co/mp3-preview/c9e4db244e368bee2932d0dfeeea5f8e4e5b0ee3?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 225410,
+   "isrc": "FR6V82477425",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4Z926lix9IYNMBH6Yshcwc",
+   "title": "Pour si peu",
+   "displayTitle": "Pour si peu",
+   "artists": [
+    "Vald",
+    "Rabakar"
+   ],
+   "album": "NQNTMQMQMB",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27396ad3d432bc3b9ff260cf706",
+   "preview": "https://p.scdn.co/mp3-preview/ae1b6061eacd376528720b796179a5a5104045c9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 274823,
+   "isrc": "FRPET1500550",
+   "popularity": 30
+  },
+  {
+   "id": "spotify:track:5kpqjjwrI3GIVR2qMBqr3D",
+   "title": "L'enfer (feat. East & Fabe)",
+   "displayTitle": "L'enfer",
+   "artists": [
+    "IAM",
+    "East",
+    "Fabe"
+   ],
+   "album": "L'école du micro d'argent",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27365716918209ccc6bac2af278",
+   "preview": "https://p.scdn.co/mp3-preview/669cd9f4e89d24206dfec6afced4f0f675d03574?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 291200,
+   "isrc": "FRY689700550",
+   "popularity": 43
+  },
+  {
+   "id": "spotify:track:6iDMjCsWE5khKFJY5bk7fG",
+   "title": "Dans la sono",
+   "displayTitle": "Dans la sono",
+   "artists": [
+    "Beat De Boul"
+   ],
+   "album": "Rap Français 100% Classic",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27329c07303dd24288b14fc6656",
+   "preview": "https://p.scdn.co/mp3-preview/9b5bdb15255ee9ecad7b7848fab3f27731fcc00c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 222200,
+   "isrc": "FR6V81314734",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7H98YoIQk2cKWl2unmMpQ5",
+   "title": "La rue ça fait mal",
+   "displayTitle": "La rue ça fait mal",
+   "artists": [
+    "Kery James"
+   ],
+   "album": "Mouhammad Alix",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27318b4fd868efff491212fc86b",
+   "preview": "https://p.scdn.co/mp3-preview/0e0b220d3b0d1dd7d794bac5f2c0ec27a89844c9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 240880,
+   "isrc": "FRPJW1601120",
+   "popularity": 33
+  },
+  {
+   "id": "spotify:track:5rg6jVjcRlnifV86hAA6ro",
+   "title": "En feu",
+   "displayTitle": "En feu",
+   "artists": [
+    "Soprano"
+   ],
+   "album": "L'Everest",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27324d6e8beae5b7503aaeb10c7",
+   "preview": "https://p.scdn.co/mp3-preview/7e00f9b1b55db9c5220c77eaa6426c7ba7e2ac7d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 205293,
+   "isrc": "FRZ111600467",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:0GVdQ27SYMyCDWHtY34hwn",
+   "title": "Crazy",
+   "displayTitle": "Crazy",
+   "artists": [
+    "Soprano"
+   ],
+   "album": "La colombe et le corbeau",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27393c415372cf6d30dd3101c77",
+   "preview": "https://p.scdn.co/mp3-preview/41bbdfaf811486fda08c46673df4864054e52a2a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 228306,
+   "isrc": "FRZ111001090",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5EQC1jTWrQyE8KvCItcdfc",
+   "title": "Urbanisme",
+   "displayTitle": "Urbanisme",
+   "artists": [
+    "Vald"
+   ],
+   "album": "NQNT 2",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736e3bcc0054737f4f6baf764b",
+   "preview": "https://p.scdn.co/mp3-preview/f69cd601f2f734b1f4df733299f2f782c37c77da?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 244053,
+   "isrc": "FRPET1500070",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5NJjadybqdIAAm8X2lhrFM",
+   "title": "Branleur",
+   "displayTitle": "Branleur",
+   "artists": [
+    "Vald"
+   ],
+   "album": "NQNTMQMQMB",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27396ad3d432bc3b9ff260cf706",
+   "preview": "https://p.scdn.co/mp3-preview/0658ff8c554f16a786ed56eecad3ae364055a476?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 98809,
+   "isrc": "FRPET1500400",
+   "popularity": 45
+  },
+  {
+   "id": "spotify:track:5BPQH2bD2mNNXgvrtQS5zO",
+   "title": "Yessaï",
+   "displayTitle": "Yessaï",
+   "artists": [
+    "Caballero",
+    "JeanJass"
+   ],
+   "album": "Double hélice",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27373a49596b254c8147a937082",
+   "preview": "https://p.scdn.co/mp3-preview/fd914ecacaabd2d961978eb4045029e84c743f86?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 229912,
+   "isrc": "BEEO71600002",
+   "popularity": 17
+  },
+  {
+   "id": "spotify:track:1K8ndL8jxz1Cmm1YnmPxDz",
+   "title": "Ma jolie",
+   "displayTitle": "Ma jolie",
+   "artists": [
+    "Abd Al Malik"
+   ],
+   "album": "Château Rouge",
+   "year": 2010,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2731083ad00bd4026fc7fbff03d",
+   "preview": "https://p.scdn.co/mp3-preview/37b63878920eae7d29cf3bbc97d533f81e40a5e2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 174466,
+   "isrc": "FRUM71001634",
+   "popularity": 28
+  },
+  {
+   "id": "spotify:track:47vKFkOtobuaxDs5GrBSkQ",
+   "title": "Où est-ce qu'on s'en va?",
+   "displayTitle": "Où est-ce qu'on s'en va?",
+   "artists": [
+    "Taktika"
+   ],
+   "album": "L'affaire Taktika",
+   "year": 2005,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27316b4f6fb02136744927f64e0",
+   "preview": "https://p.scdn.co/mp3-preview/1898c5ce0aa0c290d0b5c08cdc857cc00bd9ddd9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 257693,
+   "isrc": "CAA0Q0512809",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1EVd890pJbfgX4rxIEmXNi",
+   "title": "Rue du paradis",
+   "displayTitle": "Rue du paradis",
+   "artists": [
+    "Sinik"
+   ],
+   "album": "La main sur le cœur",
+   "year": 2005,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27380f8e1fad516fdfb63b966ca",
+   "preview": "https://p.scdn.co/mp3-preview/5eff38a5ab70a3b47f6f9f202c7bd0cf7738f4ce?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 226351,
+   "isrc": "FR5U20400011",
+   "popularity": 46
+  },
+  {
+   "id": "spotify:track:1V5qvRCx0Zxm0sOqdx4yQg",
+   "title": "Le sang de la vendetta",
+   "displayTitle": "Le sang de la vendetta",
+   "artists": [
+    "Passi",
+    "Akhenaton"
+   ],
+   "album": "Les tentations",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27327a70ad0bcea12d93a43cc91",
+   "preview": "https://p.scdn.co/mp3-preview/841c6e41bd7e87b79062b02a5b138d7442923a28?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 257706,
+   "isrc": "FRV649700009",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7zVY2yxDpCtgn79A8zHV9j",
+   "title": "Un jour viendra",
+   "displayTitle": "Un jour viendra",
+   "artists": [
+    "Demi Portion",
+    "Furax Barbarossa"
+   ],
+   "album": "2 chez moi",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f0553e9883c30d1adec4a40a",
+   "preview": "https://p.scdn.co/mp3-preview/0790b7b20d4b8228bd7de510fcb899a77de8650f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 212093,
+   "isrc": "FR0U91601606",
+   "popularity": 33
+  },
+  {
+   "id": "spotify:track:0VuZGEOv7qOFSkQMXzhEof",
+   "title": "Magnifique",
+   "displayTitle": "Magnifique",
+   "artists": [
+    "Demi Portion",
+    "Oxmo Puccino"
+   ],
+   "album": "2 chez moi",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f0553e9883c30d1adec4a40a",
+   "preview": "https://p.scdn.co/mp3-preview/f614fd55122926e3cef4e24c2e4740108007282b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 212066,
+   "isrc": "FR0U91601601",
+   "popularity": 35
+  },
+  {
+   "id": "spotify:track:6eEIL4Q5rENoFcGmvWL3Ly",
+   "title": "Enfant du destin - Nour",
+   "displayTitle": "Enfant du destin - Nour",
+   "artists": [
+    "Médine"
+   ],
+   "album": "Enfant du destin (Nour)",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736daf82292bb0e3ee249306b5",
+   "preview": "https://p.scdn.co/mp3-preview/e34940306728b885486e4ac5a19883a9674de774?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 272310,
+   "isrc": "FR7HV1600300",
+   "popularity": 8
+  },
+  {
+   "id": "spotify:track:3UwMk5oaKTKyWOoO8mLxWQ",
+   "title": "La fin de leur monde",
+   "displayTitle": "La fin de leur monde",
+   "artists": [
+    "IAM"
+   ],
+   "album": "Soldats de Fortune",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d38069c8961e63413e8cc47f",
+   "preview": "https://p.scdn.co/mp3-preview/d3505c53d5ca22bcfc09bf54798bf633a472d53c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 609573,
+   "isrc": "FR17T0501600",
+   "popularity": 37
+  },
+  {
+   "id": "spotify:track:6zZCtw9AERrVu5p33Slx4a",
+   "title": "Du rire aux larmes",
+   "displayTitle": "Du rire aux larmes",
+   "artists": [
+    "SNIPER"
+   ],
+   "album": "Du rire aux larmes",
+   "year": 2001,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b0be7a588d2562592029db53",
+   "preview": "https://p.scdn.co/mp3-preview/8a2ad14e17d6c3c8df713b396bd8da3c67f7ff9a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 300680,
+   "isrc": "FR29U0000110",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:0kcF96pmA8PX5ClqyFpEtG",
+   "title": "Le maton me guette",
+   "displayTitle": "Le maton me guette",
+   "artists": [
+    "Passi"
+   ],
+   "album": "Les tentations",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27327a70ad0bcea12d93a43cc91",
+   "preview": "https://p.scdn.co/mp3-preview/91872b636fb120de3c1bbc3240a5c64f6f0fe83f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 268200,
+   "isrc": "FRV649700004",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:2kmkTEsWbTIeOowEBDTCxn",
+   "title": "Tout baigne",
+   "displayTitle": "Tout baigne",
+   "artists": [
+    "Ménélik"
+   ],
+   "album": "Phenomenelik",
+   "year": 1995,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e642b12ca3cc5a0ec956954c",
+   "preview": "https://p.scdn.co/mp3-preview/c3435e2681a2d16542e34fac2fbee186411af3e9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 260333,
+   "isrc": "FRZ089503660",
+   "popularity": 36
+  },
+  {
+   "id": "spotify:track:7cLiNpdHgez5ezB6VKKgQQ",
+   "title": "Legitime defonce",
+   "displayTitle": "Legitime defonce",
+   "artists": [
+    "Sinik",
+    "Alonzo"
+   ],
+   "album": "La plume & le poignard",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737eaca6fdb8ef0fd6000d5c30",
+   "preview": "https://p.scdn.co/mp3-preview/058df24668aa98c434d429f2da3da1b6206d617d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 233372,
+   "isrc": "FR5U21200023",
+   "popularity": 19
+  },
+  {
+   "id": "spotify:track:3s989NK7LHiYGDGSxrOERQ",
+   "title": "Toucher l'horizon",
+   "displayTitle": "Toucher l'horizon",
+   "artists": [
+    "Oxmo Puccino"
+   ],
+   "album": "le cactus de siberie",
+   "year": 2004,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27399bb5b53640628f8e6bf066a",
+   "preview": "https://p.scdn.co/mp3-preview/778652768e1e1bd91d10cdbdd29f193557c00ac6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 178240,
+   "isrc": "FRY680300190",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:34tCtddRh002lpWGP4RuhR",
+   "title": "Entre 2 Flammes",
+   "displayTitle": "Entre 2 Flammes",
+   "artists": [
+    "L'Algérino"
+   ],
+   "album": "Mentalite Pirate",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734d83b5d83e4304612544e599",
+   "preview": "https://p.scdn.co/mp3-preview/0de59dbd29c496a5bfe7acd4437ad22ff6bcd8d2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 312280,
+   "isrc": "FR5U20700120",
+   "popularity": 11
+  },
+  {
+   "id": "spotify:track:6kh2xW3zydEJ8PiRT4G2S9",
+   "title": "Un de ces jours",
+   "displayTitle": "Un de ces jours",
+   "artists": [
+    "Chiens de Paille"
+   ],
+   "album": "Mille Et Un Fantômes",
+   "year": 2001,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a2b79d5c214902cafb5a6535",
+   "preview": "https://p.scdn.co/mp3-preview/1808cbdf49524009ddac1586d276ff47740c7c38?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 273613,
+   "isrc": "FR17T0100290",
+   "popularity": 10
+  },
+  {
+   "id": "spotify:track:2HGS1wN1uhcMJlgxcjwhOh",
+   "title": "Autoproduit",
+   "displayTitle": "Autoproduit",
+   "artists": [
+    "Philo",
+    "Soundkail"
+   ],
+   "album": "Révélations 2001",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ca465fbfaa840fe678ea8d1c",
+   "preview": "https://p.scdn.co/mp3-preview/dfbb4145ae616b086e9fb9ef3855418bc95e2d09?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 218175,
+   "isrc": "FR6V80989038",
+   "popularity": 3
+  },
+  {
+   "id": "spotify:track:6Qku7tQdLiYsh31kFbTtId",
+   "title": "Elle te rend dingue - poom poom short radio edit",
+   "displayTitle": "Elle te rend dingue",
+   "artists": [
+    "Nuttea"
+   ],
+   "album": "Elle Te Rend Dingue",
+   "year": 2000,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e4bd40acd96b07f927c0d13f",
+   "preview": "https://p.scdn.co/mp3-preview/b9eb1909ff54a86143c747474fd965e0edf3e6b1?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 225653,
+   "isrc": "FRY680006251",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:34WJjGpqONA30ILKKSQXDd",
+   "title": "À demi-nue",
+   "displayTitle": "À demi-nue",
+   "artists": [
+    "Saian Supa Crew"
+   ],
+   "album": "x raisons",
+   "year": 2001,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27309b3b47bcc75720796f8455a",
+   "preview": "https://p.scdn.co/mp3-preview/21dba1e9fd021da9906c7c2a092f6901f24ab59a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 280213,
+   "isrc": "FRS630100046",
+   "popularity": 39
+  },
+  {
+   "id": "spotify:track:20v6tu93uGertHkychTuAp",
+   "title": "Funky Maxime",
+   "displayTitle": "Funky Maxime",
+   "artists": [
+    "Doc Gynéco"
+   ],
+   "album": "Menu Best Of",
+   "year": 2003,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f7bb6e336357ea7fa85f51f0",
+   "preview": "https://p.scdn.co/mp3-preview/db89e4b4ff4e4e3eb0f46384f73872136c8295d2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 228320,
+   "isrc": "FRZ180200022",
+   "popularity": 14
+  },
+  {
+   "id": "spotify:track:7sIo6PV0QhGdla38aeWFaK",
+   "title": "On fait les choses",
+   "displayTitle": "On fait les choses",
+   "artists": [
+    "Rohff",
+    "Mystik",
+    "Pit Baccardi",
+    "Benj"
+   ],
+   "album": "Première Classe 1: Les sessions PC1",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27305171e89ea0142aadf5cd914",
+   "preview": "https://p.scdn.co/mp3-preview/85acc35004bb5c1519ab0ae688a924aa8651d03b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 292000,
+   "isrc": "FR6V80258143",
+   "popularity": 43
+  },
+  {
+   "id": "spotify:track:2GNBYQiy8RbcA2hPWueQjs",
+   "title": "Caramel",
+   "displayTitle": "Caramel",
+   "artists": [
+    "Doc Gynéco"
+   ],
+   "album": "Menu Best Of",
+   "year": 2003,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f7bb6e336357ea7fa85f51f0",
+   "preview": "https://p.scdn.co/mp3-preview/97851a4d421f3ba4161053fd23f3c7d738f9e31b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 303600,
+   "isrc": "FRZ180100002",
+   "popularity": 16
+  },
+  {
+   "id": "spotify:track:2oQWf24UUoGVdvBlzBTstR",
+   "title": "Aketo vs. Tunisiano",
+   "displayTitle": "Aketo vs. Tunisiano",
+   "artists": [
+    "SNIPER"
+   ],
+   "album": "Best Of - 1997 / 2009",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27341322931787d780b106111d7",
+   "preview": "https://p.scdn.co/mp3-preview/8aeb03df608296297595ef749a5f9362a5c49916?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 246426,
+   "isrc": "FR29U0000120",
+   "popularity": 22
+  },
+  {
+   "id": "spotify:track:4MFIHAhEJVxcPfZ9uNObUm",
+   "title": "Elles dansent",
+   "displayTitle": "Elles dansent",
+   "artists": [
+    "Nuttea"
+   ],
+   "album": "Un Signe Du Temps",
+   "year": 2000,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b4674d984fe2dd169355b71c",
+   "preview": "https://p.scdn.co/mp3-preview/d1e26ad3147aa390c13bf2f335b30d439241d276?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 229800,
+   "isrc": "FRY680006120",
+   "popularity": 46
+  },
+  {
+   "id": "spotify:track:3KLneyLBBdSvZEOcBnyEcn",
+   "title": "Hijo De Africa",
+   "displayTitle": "Hijo De Africa",
+   "artists": [
+    "MC Solaar"
+   ],
+   "album": "Hijo De Africa",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273020b189052d6263eaeff76bd",
+   "preview": "https://p.scdn.co/mp3-preview/d1b29fb21597ec18222921acc9e9e750a2001884?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 203320,
+   "isrc": "FR6V80304771",
+   "popularity": 12
+  },
+  {
+   "id": "spotify:track:2oBs7JdJwrHcUftaCNjs8Q",
+   "title": "Gladiator",
+   "displayTitle": "Gladiator",
+   "artists": [
+    "Jacky",
+    "Lord Kossity"
+   ],
+   "album": "Rap français 100% classique, Vol. 2",
+   "year": 2014,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27352495664c18e9fcd76ef948a",
+   "preview": "https://p.scdn.co/mp3-preview/e71fa43e77455ecc1aeffc00060413fa2359bf4a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 260826,
+   "isrc": "FR6V81843926",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7E79j7GW10SavKPcTaglkM",
+   "title": "On lâchera pas l'affaire",
+   "displayTitle": "On lâchera pas l'affaire",
+   "artists": [
+    "Pit Baccardi",
+    "Doc Gynéco"
+   ],
+   "album": "10 ans de rap, vol.3",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d9873c3b85bfe4498b26495c",
+   "preview": "https://p.scdn.co/mp3-preview/342377b0412227c9764803615fcf313ebafc8cc0?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 246800,
+   "isrc": "FR6V81502679",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:62hSNpjX8Sbym7zku3O69r",
+   "title": "Simple et funky",
+   "displayTitle": "Simple et funky",
+   "artists": [
+    "Alliance Ethnik"
+   ],
+   "album": "Simple Et Funky",
+   "year": 1995,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273375684e4397bb8b01e933501",
+   "preview": "https://p.scdn.co/mp3-preview/775f8aead02331e05479fbcbfa82e8a2a9484541?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 221733,
+   "isrc": "FRY689500270",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3hR6FtDMsgTIO3a4VIucIK",
+   "title": "L'enfant seul",
+   "displayTitle": "L'enfant seul",
+   "artists": [
+    "Oxmo Puccino"
+   ],
+   "album": "Opera Puccino",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27343a2b0a90a23430dd765c2d1",
+   "preview": "https://p.scdn.co/mp3-preview/14fe42484ce46fe29eafedeb20cb8be17c94d521?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 250200,
+   "isrc": "FRY689802420",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1Uzqwnqt75QhIsnpnxMSRo",
+   "title": "La source",
+   "displayTitle": "La source",
+   "artists": [
+    "1995"
+   ],
+   "album": "La source",
+   "year": 2011,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273fe7de113e2b9dbf62c3a4968",
+   "preview": "https://p.scdn.co/mp3-preview/ba92ae4ebd69c9e02c994aa1a188c1182624fff1?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 317306,
+   "isrc": "FR6V80579910",
+   "popularity": 52
+  },
+  {
+   "id": "spotify:track:5Kq4y5o5j3iMn24uHcVCwr",
+   "title": "Le meilleur des hommes",
+   "displayTitle": "Le meilleur des hommes",
+   "artists": [
+    "Bastard Prod"
+   ],
+   "album": "100 comme un chien",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27313a23790c4a15364ef29ef2e",
+   "preview": "https://p.scdn.co/mp3-preview/f0747c04fb37a8dc3f7332fdbfc6d9aa8e1508b4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 315348,
+   "isrc": "FR5R00907215",
+   "popularity": 10
+  },
+  {
+   "id": "spotify:track:2hkkzULq8hYLdHE8pzARb0",
+   "title": "Ca parle à qui",
+   "displayTitle": "Ca parle à qui",
+   "artists": [
+    "Bastard Prod"
+   ],
+   "album": "100 comme un chien",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27313a23790c4a15364ef29ef2e",
+   "preview": "https://p.scdn.co/mp3-preview/b0c4b42e7e578cddf3088de5864c38f4d3e60dd7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 297882,
+   "isrc": "FR5R00907219",
+   "popularity": 3
+  },
+  {
+   "id": "spotify:track:0jvIOfwBbnXjm72jz0aY8O",
+   "title": "Vingt sur vingt",
+   "displayTitle": "Vingt sur vingt",
+   "artists": [
+    "Kacem Wapalek"
+   ],
+   "album": "Je vous salis ma rue",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735ffbedf64e6b0d962d64d2ec",
+   "preview": "https://p.scdn.co/mp3-preview/91e22ebddff04d8b558c0d20c60855c3b9e3bfe4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 250784,
+   "isrc": "FR9W11502183",
+   "popularity": 34
+  },
+  {
+   "id": "spotify:track:2GH6xHD77gTYAFnmEkX1JA",
+   "title": "Comme à l'époque du Jazz",
+   "displayTitle": "Comme à l'époque du Jazz",
+   "artists": [
+    "Les Sages Poètes de la rue"
+   ],
+   "album": "Art contemporain",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f0d98af03ebc604b839ae478",
+   "preview": "https://p.scdn.co/mp3-preview/b46a21f69c76e719d5e72d6515f48c704ae64c04?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 186106,
+   "isrc": "FR4W91700006",
+   "popularity": 13
+  },
+  {
+   "id": "spotify:track:7cNC66XbUPuulwIgqcJPee",
+   "title": "Le jour & la nuit",
+   "displayTitle": "Le jour & la nuit",
+   "artists": [
+    "Sinik"
+   ],
+   "album": "La plume & le poignard",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737eaca6fdb8ef0fd6000d5c30",
+   "preview": "https://p.scdn.co/mp3-preview/590e76e2de2ac5b37ab8df216be69a53152f5a7e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 244972,
+   "isrc": "FR5U21200027",
+   "popularity": 17
+  },
+  {
+   "id": "spotify:track:3EGgsB0uORL2GHreWlayoF",
+   "title": "Les rates aiment les lascars",
+   "displayTitle": "Les rates aiment les lascars",
+   "artists": [
+    "Ministère A.M.E.R."
+   ],
+   "album": "95200",
+   "year": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273aed0205edc03080a500d5c08",
+   "preview": "https://p.scdn.co/mp3-preview/31cf7f6a1251dcc30007786d6d3dd3c981a2533a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 384000,
+   "isrc": "FRY689803740",
+   "popularity": 19
+  },
+  {
+   "id": "spotify:track:3iIDKQkTjE9sG8jmOO3lnk",
+   "title": "Riche - Acoustique",
+   "displayTitle": "Riche - Acoustique",
+   "artists": [
+    "Les Rita Mitsouko",
+    "Doc Gynéco"
+   ],
+   "album": "Acoustiques",
+   "year": 1996,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735b71b9d41f44d2d4cfe75395",
+   "preview": "https://p.scdn.co/mp3-preview/8cc7a34a3c4f145a534341380e82b5e74594c911?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 278640,
+   "isrc": "FRY689600230",
+   "popularity": 29
+  },
+  {
+   "id": "spotify:track:1wJAu0NKytglV2bJ6Ven5o",
+   "title": "06h16 - Des histoires à raconter",
+   "displayTitle": "06h16 - Des histoires à raconter",
+   "artists": [
+    "Casseurs Flowters"
+   ],
+   "album": "Orelsan et Gringe sont les Casseurs Flowters",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737e3da1103022c12cb530ca84",
+   "preview": "https://p.scdn.co/mp3-preview/afcf5b7544d2df111c66f5f17d106e6585168f06?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 404346,
+   "isrc": "FR6F31301920",
+   "popularity": 55
+  },
+  {
+   "id": "spotify:track:3jWE8cJGhN8QxPItDUV6YZ",
+   "title": "Sexe, pouvoir & biftons",
+   "displayTitle": "Sexe, pouvoir & biftons",
    "artists": [
     "Ärsenik"
    ],
    "album": "Quelques gouttes suffisent",
    "year": 1998,
    "cover": "https://i.scdn.co/image/ab67616d0000b2733efc356a6fb48b72fc97ec5e",
-   "preview": "https://p.scdn.co/mp3-preview/2f2f7c9ef3f29b8ca583c5592b987bbb1b99214e?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 260400,
-   "isrc": "FRY689802940",
-   "popularity": 48,
-   "annee_corrigee": 1997
+   "preview": "https://p.scdn.co/mp3-preview/65608fb6b24874d0a647d7c8881e2a113fbfb6de?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 321773,
+   "isrc": "FRY689802890",
+   "popularity": 49
   },
   {
-   "id": "spotify:track:29f6hufsY5ULe3NGXZhzBs",
-   "title": "J'fais mon job à plein temps",
-   "displayTitle": "J'fais mon job à plein temps",
+   "id": "spotify:track:6nrwV1i4sdQ1RvOGb3fCCC",
+   "title": "Victory",
+   "displayTitle": "Victory",
    "artists": [
-    "Busta Flex"
+    "Soprano"
    ],
-   "album": "Busta Flex",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273bf9520348e7fb6321ed9adb5",
-   "preview": "https://p.scdn.co/mp3-preview/52d4d543f952c2dc2784eef465ea05a7f84b7ae4?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 240466,
-   "isrc": "FRZ049701193",
-   "popularity": 45
+   "album": "Victory",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b0358649ebb06bd5e7e58084",
+   "preview": "https://p.scdn.co/mp3-preview/94528d5590c9a3221015710091eda94477e0b61a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 263960,
+   "isrc": "FRZ110801914",
+   "popularity": 37
   },
   {
-   "id": "spotify:track:0QhIunsWVE4vPpUkdceE10",
-   "title": "Si triste",
-   "displayTitle": "Si triste",
+   "id": "spotify:track:15iEGqbKh5Ao2XlQLxIPRY",
+   "title": "J'étais comme eux",
+   "displayTitle": "J'étais comme eux",
    "artists": [
-    "Le 3ème Oeil"
+    "Demon One",
+    "Soprano"
    ],
-   "album": "Avec le coeur ou rien",
-   "year": 2002,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273d89dca34cb8f5e8a303a3b02",
-   "preview": "https://p.scdn.co/mp3-preview/3e54a0f05a5ab60da582977e21f5bf925432bb6f?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 274480,
-   "isrc": "FRZ080104200",
-   "popularity": 38
-  },
-  {
-   "id": "spotify:track:7hpGE5NHxTK5umouUBw20v",
-   "title": "Partis de rien",
-   "displayTitle": "Partis de rien",
-   "artists": [
-    "Scred Connexion",
-    "Fabe",
-    "Haroun",
-    "Mokless",
-    "Koma"
-   ],
-   "album": "Scred Selexion 99/2000 (1)",
-   "year": 2000,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2736eeb076b09987044ed63e9c5",
-   "preview": "https://p.scdn.co/mp3-preview/b077098f31e51fd8dcdb98ba60fa566d68e9af96?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 241480,
-   "isrc": "FR6V80371606",
-   "popularity": 52,
-   "annee_corrigee": 1999
-  },
-  {
-   "id": "spotify:track:0Frv8qzBuCVh6F6nTNenLB",
-   "title": "Cherche pas à comprendre",
-   "displayTitle": "Cherche pas à comprendre",
-   "artists": [
-    "Fonky Family"
-   ],
-   "album": "Si Dieu veut....",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273dc1128d7bb0a19bf940bd0b4",
-   "preview": "https://p.scdn.co/mp3-preview/69d15823c4b6f7897f5a4f6b5cae42e70356442d?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 325533,
-   "isrc": "FRQ299700002",
+   "album": "Démons Et Merveilles",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ca153dc746af09ff4e458c4d",
+   "preview": "https://p.scdn.co/mp3-preview/6e3ae1fbb4fbbe90823663a30fd52ac14fb53f4a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 227720,
+   "isrc": "FRZ110701827",
    "popularity": 46
   },
   {
-   "id": "spotify:track:5BZStvvOd4aqiolKql1BT7",
-   "title": "Bye Bye (feat. Imane D.)",
-   "displayTitle": "Bye Bye",
+   "id": "spotify:track:0lIscoBVCrdNN6Rrk6IHwf",
+   "title": "Jeunesse France",
+   "displayTitle": "Jeunesse France",
    "artists": [
-    "Ménélik",
-    "Imane D."
+    "Psy 4 De La Rime"
    ],
-   "album": "Je me souviens",
-   "year": 1997,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273aa008a14499c9ce1c0d8ab14",
-   "preview": "https://p.scdn.co/mp3-preview/2e9ad4a3dd4af414f37a36f6551cd109deda0d5b?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 223693,
-   "isrc": "FRZ089701220",
-   "popularity": 45
+   "album": "Les Cités D'Or",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273012d129bbc6d10cf5f97da16",
+   "preview": "https://p.scdn.co/mp3-preview/4905f0d17a9ee762c73b4d4abdcf874ed0a4399a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 258306,
+   "isrc": "FRUM70800103",
+   "popularity": 43
   },
   {
-   "id": "spotify:track:64izC95Dt56IvrmMvPx2RI",
-   "title": "Partir loin (feat. Taliani)",
-   "displayTitle": "Partir loin",
+   "id": "spotify:track:4CVdbCxNFxf1eIb8u5a3Dz",
+   "title": "Solitude",
+   "displayTitle": "Solitude",
    "artists": [
-    "113",
-    "Taliani"
+    "Demon One"
    ],
-   "album": "Partir Loin",
+   "album": "Démons Et Merveilles",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ca153dc746af09ff4e458c4d",
+   "preview": "https://p.scdn.co/mp3-preview/f8669c4b392ee0a45222eafdf274f283ca49f153?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 237466,
+   "isrc": "FRZ110702075",
+   "popularity": 13
+  },
+  {
+   "id": "spotify:track:5fR2STsIv3zDtUGCJbahRa",
+   "title": "Génération wesh wesh",
+   "displayTitle": "Génération wesh wesh",
+   "artists": [
+    "El Matador"
+   ],
+   "album": "Parti de rien",
    "year": 2007,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2738b411e0875b724e7f52a82e5",
-   "preview": "https://p.scdn.co/mp3-preview/0f9679941083a3b9abf52a86041b619363ae50d8?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 247880,
-   "isrc": "FRZ050500218",
-   "popularity": 50,
-   "annee_corrigee": 2005
-  },
-  {
-   "id": "spotify:track:5IOBAfIeu5xwLqhFeXoZhr",
-   "title": "Medley Thugs / Interlude (feat. Kool Shen & Nysay)",
-   "displayTitle": "Medley Thugs / Interlude",
-   "artists": [
-    "Les Sages Poètes de la rue",
-    "Kool Shen",
-    "Nysay"
-   ],
-   "album": "Après l'orage",
-   "year": 2002,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2733f757fb3eaff40c2c246df7a",
-   "preview": "https://p.scdn.co/mp3-preview/85766f5a1a8c934ef34527efedc30340a1904dec?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 336066,
-   "isrc": "FRZ050200079",
-   "popularity": 34
-  },
-  {
-   "id": "spotify:track:53bynBvpUsAKoChPlM4yHR",
-   "title": "C'est dans la joie (feat. Patson) - Avec intro",
-   "displayTitle": "C'est dans la joie - Avec intro",
-   "artists": [
-    "Mokobé",
-    "Patson"
-   ],
-   "album": "Mon Afrique",
-   "year": 2007,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273cd632e8c0429f982c01fb2c3",
-   "preview": "https://p.scdn.co/mp3-preview/92f90c87f6db76796a7ab87306f7bca93d851e2c?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 263146,
-   "isrc": "FRZ050700562",
+   "cover": "https://i.scdn.co/image/ab67616d0000b27321ff36510719a85591f02457",
+   "preview": "https://p.scdn.co/mp3-preview/40c922b226e1b561ff74260232018e97315c7772?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 285173,
+   "isrc": "FR86U0700025",
    "popularity": 0
   },
   {
-   "id": "spotify:track:5pNfqfGQumhsK55RmjfeED",
-   "title": "Une princesse est morte",
-   "displayTitle": "Une princesse est morte",
+   "id": "spotify:track:5uL7xuxKw9RXgasd37p7nF",
+   "title": "La Rage",
+   "displayTitle": "La Rage",
    "artists": [
-    "KDD"
+    "Keny Arkana"
    ],
-   "album": "Résurrection",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273e5a6c728d0613e08e7a29058",
-   "preview": "https://p.scdn.co/mp3-preview/0800e4afa384b5b3164ea9207647bfd15973e0ae?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 258133,
-   "isrc": "FRZ089800300",
-   "popularity": 41
-  },
-  {
-   "id": "spotify:track:2oHYUp3r57OvTt8ZyH5PDc",
-   "title": "J't'emmerde",
-   "displayTitle": "J't'emmerde",
-   "artists": [
-    "MC Jean Gab'1"
-   ],
-   "album": "Ma vie",
-   "year": 2003,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273c066386d13a321b1d4271eea",
-   "preview": "https://p.scdn.co/mp3-preview/08c093793e3c80d9b04f8aeef0ad6f837ca63c89?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 323578,
-   "isrc": "FR2X41534883",
-   "popularity": 42
-  },
-  {
-   "id": "spotify:track:24PxaqIrZ3cujSNRQDBa6m",
-   "title": "Bouge de là - Part. 1",
-   "displayTitle": "Bouge de là - Part. 1",
-   "artists": [
-    "MC Solaar"
-   ],
-   "album": "Bouge de là",
-   "year": 1991,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2730c388d48ff0713bf3ec43e5f",
-   "preview": "https://p.scdn.co/mp3-preview/f432cd60660d7c982432d6a3c67133cfc2b723f6?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 191466,
-   "isrc": "FRZ029101130",
-   "popularity": 42
-  },
-  {
-   "id": "spotify:track:2VsJMuEheBTlA6CnBMfiUn",
-   "title": "Pass pass le oinj",
-   "displayTitle": "Pass pass le oinj",
-   "artists": [
-    "Suprême NTM"
-   ],
-   "album": "Paris sous les bombes",
-   "year": 1995,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273b7529d768d924491b0695aa6",
-   "preview": "https://p.scdn.co/mp3-preview/6d676a0dfbe4ad6306d647c6ff4c81f9d7d7115e?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 248973,
-   "isrc": "FRZ089500310",
-   "popularity": 41
-  },
-  {
-   "id": "spotify:track:1hURd7Fwb1YzA0asnn3qYA",
-   "title": "Le geste",
-   "displayTitle": "Le geste",
-   "artists": [
-    "KDD"
-   ],
-   "album": "Une couleur de plus au drapeau",
-   "year": 2000,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273ce0aa9a2862a8d4db05564ca",
-   "preview": "https://p.scdn.co/mp3-preview/8eb7a0a885cfb326c2b8e2fd53e2f203efb8755a?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 250560,
-   "isrc": "FRZ080000120",
-   "popularity": 42
-  },
-  {
-   "id": "spotify:track:5H1ImxqSbUYI0H0BWwWCkx",
-   "title": "Ma génération (feat. Kalif, D2T, S.Téban & Ramon)",
-   "displayTitle": "Ma génération",
-   "artists": [
-    "Imhotep",
-    "Kalif",
-    "D2t",
-    "Steban",
-    "Ramón del Castillo"
-   ],
-   "album": "Chroniques de Mars (Volume 2)",
-   "year": 2007,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2739153d8b12cbe36ea0ac72f10",
-   "preview": "https://p.scdn.co/mp3-preview/5fd23ec1785b60bf70668d2a7a9f727fe3f20c88?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 233346,
-   "isrc": "FRZ050700267",
-   "popularity": 31
-  },
-  {
-   "id": "spotify:track:3WFJgs5rzYbh8GdWukg56f",
-   "title": "Pose ton gun, Vol. 2",
-   "displayTitle": "Pose ton gun, Vol. 2",
-   "artists": [
-    "JoeyStarr"
-   ],
-   "album": "Gare Au Jaguarr",
+   "album": "Entre Ciment Et Belle Etoile",
    "year": 2006,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27324965ca9ee4430b88b44fbbc",
-   "preview": "https://p.scdn.co/mp3-preview/bed37f15f12cb125a80941861d9bfaa372f0e02f?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 266626,
-   "isrc": "FRZ050600398",
-   "popularity": 36
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738ed02082cb01ee2b98c13555",
+   "preview": "https://p.scdn.co/mp3-preview/c29b91bb6735a82c4b5627c6bf0805d91eeca66d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 242266,
+   "isrc": "FR6P10601760",
+   "popularity": 0
   },
   {
-   "id": "spotify:track:5IxrAtUWxUEWQoFztSKV75",
-   "title": "Hardcore",
-   "displayTitle": "Hardcore",
+   "id": "spotify:track:2fUr6ZmgCvkcp46XWhCNxh",
+   "title": "Je Viens De Là",
+   "displayTitle": "Je Viens De Là",
    "artists": [
-    "Ideal J"
+    "Grand Corps Malade"
    ],
-   "album": "Le combat continue",
-   "year": 1998,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273fb77467cf66c2e0ffcee031f",
-   "preview": "https://p.scdn.co/mp3-preview/5fedd2cd9aa840cbc0df23709963d1d8be8d0dbe?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 309146,
-   "isrc": "FRR619880500",
+   "album": "Enfant De La Ville",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735e2b585f363bed40ceac3dee",
+   "preview": "https://p.scdn.co/mp3-preview/8412def35a36912a4c3a457ed17eddd9832fea9f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 206706,
+   "isrc": "FRT460708001",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7guNtxzWJYOKs3hjAdrDrV",
+   "title": "Loin Des Yeux, Loin Du Cœur (feat. Diams)",
+   "displayTitle": "Loin Des Yeux, Loin Du Cœur",
+   "artists": [
+    "Alibi Montana feat. Diam's",
+    "Alibi Montana",
+    "Diam's"
+   ],
+   "album": "Inspiration Guerrière",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27358e66f12fb97198553c32194",
+   "preview": "https://p.scdn.co/mp3-preview/0a92b6587d843d4e4b350923df57452ed867dddf?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 272586,
+   "isrc": "FR6X10700120",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:50DCUbgnBzq9xtSZoAbZMC",
+   "title": "Moi j'ai pas",
+   "displayTitle": "Moi j'ai pas",
+   "artists": [
+    "Soprano"
+   ],
+   "album": "Moi j'ai pas",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27373b43653a3f8bd7752c45689",
+   "preview": "https://p.scdn.co/mp3-preview/bfa57ce8d47442709a37e761a097ed13b6485e56?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 233186,
+   "isrc": "FRZ110600713",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:0huP1O3WC9hllhO86VDygy",
+   "title": "La France Hallucine",
+   "displayTitle": "La France Hallucine",
+   "artists": [
+    "Kool Shen"
+   ],
+   "album": "Crise De Conscience",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273444baacfefd00d670b4ca878",
+   "preview": "https://p.scdn.co/mp3-preview/a83b81e67bbf98a8b034e13ed5598b71e9454e05?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 231040,
+   "isrc": "FRUM70901760",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1EwH9FW21L0YnADSgKK4XY",
+   "title": "La Mère Des Enfants Perdus",
+   "displayTitle": "La Mère Des Enfants Perdus",
+   "artists": [
+    "Keny Arkana"
+   ],
+   "album": "Entre Ciment Et Belle Etoile",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738ed02082cb01ee2b98c13555",
+   "preview": "https://p.scdn.co/mp3-preview/18f9daeaefef67c4a51aa74441c87ef3f8061455?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 211586,
+   "isrc": "FR6P10601740",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1kLdhEAwuIQLb3GuGRN5zs",
+   "title": "Océans de couleuvres",
+   "displayTitle": "Océans de couleuvres",
+   "artists": [
+    "Furax Barbarossa",
+    "Jeff Le Nerf"
+   ],
+   "album": "Dernier manuscrit",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f4244b4015e29a77d38778e3",
+   "preview": "https://p.scdn.co/mp3-preview/ddb777fdf9a56025ae31c550142756af5854587a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 253953,
+   "isrc": "FR8GV1725860",
+   "popularity": 14
+  },
+  {
+   "id": "spotify:track:1pVt28dRF6xDyGI7tZofpU",
+   "title": "Guérir",
+   "displayTitle": "Guérir",
+   "artists": [
+    "Furax Barbarossa",
+    "Jeff Le Nerf"
+   ],
+   "album": "Dernier manuscrit",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f4244b4015e29a77d38778e3",
+   "preview": "https://p.scdn.co/mp3-preview/0c8f919f2c19312f0a6adeb3baac165790b67e29?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 314250,
+   "isrc": "FR8GV1725900",
+   "popularity": 16
+  },
+  {
+   "id": "spotify:track:1XcSLfFOUsIj7xexcBFwg1",
+   "title": "Enfants du Désert",
+   "displayTitle": "Enfants du Désert",
+   "artists": [
+    "Diam's"
+   ],
+   "album": "Enfants Du Désert",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736fc501a22bcda4737baf9f3d",
+   "preview": "https://p.scdn.co/mp3-preview/7c8bf74e29cec0da06385e599101d158f3c38f17?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 335760,
+   "isrc": "FRZ110901374",
+   "popularity": 24
+  },
+  {
+   "id": "spotify:track:7aRLhyupq4euxoT5lSGHvw",
+   "title": "Ma destinée",
+   "displayTitle": "Ma destinée",
+   "artists": [
+    "Youssoupha"
+   ],
+   "album": "À chaque frère",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a9752627ceb6881379aaa2bd",
+   "preview": "https://p.scdn.co/mp3-preview/ee3fb9094cc72e759f32e9cfcec2c796d7731c43?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 251066,
+   "isrc": "FRU781700005",
    "popularity": 46
   },
   {
-   "id": "spotify:track:3fXDFWMG5Qb0y7orJV2Ab5",
-   "title": "Dans la sono",
-   "displayTitle": "Dans la sono",
+   "id": "spotify:track:1bLfuPhOsLL8t6gyexcvZa",
+   "title": "Les P'tits De Chez Moi",
+   "displayTitle": "Les P'tits De Chez Moi",
    "artists": [
-    "Beat De Boul"
+    "Mister You"
    ],
-   "album": "Dans la sono",
-   "year": 1997,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2730736e5d1055640d86b1a6dac",
-   "preview": "https://p.scdn.co/mp3-preview/a4b3a0cfd3f0ad6483c1bd51cf595c06c2a3bb1b?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 222200,
-   "isrc": "FR0U91400251",
-   "popularity": 32
+   "album": "Mec De Rue",
+   "year": 2010,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2733114d3323f7cb43a41bb7fec",
+   "preview": "https://p.scdn.co/mp3-preview/03bc267ef0157d4097b76b2405b54c251d7f8eb2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 231533,
+   "isrc": "FR9Y61000002",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7AHQJbw95VtAYdQC4u6qlF",
+   "title": "Je chante la France",
+   "displayTitle": "Je chante la France",
+   "artists": [
+    "Rocé"
+   ],
+   "album": "Identité en crescendo",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736cfb45ef33c9782b93ecb104",
+   "preview": "https://p.scdn.co/mp3-preview/510e61133bd9b577df518ac9c2ed406dd1680a63?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 214906,
+   "isrc": "FR2W60500044",
+   "popularity": 25
+  },
+  {
+   "id": "spotify:track:11Gy07bazunktXUnd9vypn",
+   "title": "Naitre pour Mourir",
+   "displayTitle": "Naitre pour Mourir",
+   "artists": [
+    "Charly Waits",
+    "Kazkami",
+    "Rocé",
+    "Buzz Eastwood"
+   ],
+   "album": "Mission Suicide",
+   "year": 2001,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b2a3ad6cc35b20eff7f7a9c2",
+   "preview": "https://p.scdn.co/mp3-preview/1aa4966cc6c2b339ee6fc01814738ba76fc642cb?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 320826,
+   "isrc": "FRW880000370",
+   "popularity": 18
+  },
+  {
+   "id": "spotify:track:6qdGKP6ndrNejt1EEkctIK",
+   "title": "Ma France à Moi",
+   "displayTitle": "Ma France à Moi",
+   "artists": [
+    "Diam's"
+   ],
+   "album": "Dans Ma Bulle",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730c945348847382dde8622c17",
+   "preview": "https://p.scdn.co/mp3-preview/947e311d3a2ff9d0ed8963ef8764276210fafcb9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 233133,
+   "isrc": "FRZ110500392",
+   "popularity": 50
+  },
+  {
+   "id": "spotify:track:4cU7kiGzyHDMcsZqQ7FkdE",
+   "title": "Je Me Barre",
+   "displayTitle": "Je Me Barre",
+   "artists": [
+    "Keny Arkana"
+   ],
+   "album": "Entre Ciment Et Belle Etoile",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273eb13ed2bd35251a0654d4e6b",
+   "preview": "https://p.scdn.co/mp3-preview/a2338ebbe85407f6f26a7e2f044c48e1edd449a6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 209346,
+   "isrc": "FR6P10601870",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:172tDlwtnqnuOUG4cIKDdN",
+   "title": "L'enfant et la mer",
+   "displayTitle": "L'enfant et la mer",
+   "artists": [
+    "Scylla",
+    "Sofiane Pamart"
+   ],
+   "album": "L'enfant et la mer",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e631b3fe4698e3ba205f977b",
+   "preview": "https://p.scdn.co/mp3-preview/c61626fc0b4bde7b0561f16f5120c7b165a1d2b9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 223901,
+   "isrc": "FRX851801254",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4xrIWVwDYmJ5KFXinj82TG",
+   "title": "Taga",
+   "displayTitle": "Taga",
+   "artists": [
+    "Hornet La Frappe"
+   ],
+   "album": "Taga",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e33efb085e5d3f7650b4b44d",
+   "preview": "https://p.scdn.co/mp3-preview/5ba9c94ecf7b911abdede35deab442ae6395c739?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 202027,
+   "isrc": "FR9W11813928",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3qZC3kSB1ZiM6MTkwJhtfI",
+   "title": "Qui peut me stopper ?",
+   "displayTitle": "Qui peut me stopper ?",
+   "artists": [
+    "La Fouine"
+   ],
+   "album": "Aller Retour",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2732f9acd477f2d3fc21bb13a4d",
+   "preview": "https://p.scdn.co/mp3-preview/49ce155c2b93130e02daea83ba1459f57be3f271?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 257026,
+   "isrc": "FRZ050700150",
+   "popularity": 54
+  },
+  {
+   "id": "spotify:track:2QWl654rJmRbBcIidq45Vr",
+   "title": "Potentiel (feat. Orelsan)",
+   "displayTitle": "Potentiel",
+   "artists": [
+    "Lefa",
+    "Orelsan"
+   ],
+   "album": "Potentiel (feat. Orelsan)",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737d921771ec24efd8569eab87",
+   "preview": "https://p.scdn.co/mp3-preview/481186159eabf4474a8a26409e53d735bdbde5d6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 199093,
+   "isrc": "FR7U61800009",
+   "popularity": 27
+  },
+  {
+   "id": "spotify:track:4y9FcGU1XG96EOOs0ad0NA",
+   "title": "L'ombre sur la mesure",
+   "displayTitle": "L'ombre sur la mesure",
+   "artists": [
+    "La Rumeur"
+   ],
+   "album": "French Hip-Hop",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730d723633117bdc22b370e2ef",
+   "preview": "https://p.scdn.co/mp3-preview/954c531451be7da692757feb67e7f8f30fce734d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 198613,
+   "isrc": "FRZ110100683",
+   "popularity": 9
+  },
+  {
+   "id": "spotify:track:0hGFlXnSrKrfHFYCuqcPWY",
+   "title": "Mon CV",
+   "displayTitle": "Mon CV",
+   "artists": [
+    "Guizmo"
+   ],
+   "album": "Amicalement Vôtre",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273fccb6c6fa90ce4d7b5acb7aa",
+   "preview": "https://p.scdn.co/mp3-preview/87a4d3e8fc2df7724fd17f4888854e4fc0f1a3ab?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 465293,
+   "isrc": "FR5GK1601250",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3kBOLktyP8cJv5PxqYk24z",
+   "title": "Gericault",
+   "displayTitle": "Gericault",
+   "artists": [
+    "Lacrim"
+   ],
+   "album": "R.I.P.R.O 3",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273cb11178aa988d9f8ea28eefe",
+   "preview": "https://p.scdn.co/mp3-preview/f15f8e30f15674365b3c3d72f744bf0fcdd4935b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 199346,
+   "isrc": "FRUM71701992",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:178N9KIyxCaqL3cNXjXhqa",
+   "title": "Comme en 96 - Bonus rap",
+   "displayTitle": "Comme en 96 - Bonus rap",
+   "artists": [
+    "La Fouine"
+   ],
+   "album": "Comme en 96 (Bonus rap)",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2732be4ccd392199b0be56ccbdc",
+   "preview": "https://p.scdn.co/mp3-preview/3010aeb13a1ef2ebd8fc4e8cc670c6dcfc50d5a7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 223880,
+   "isrc": "FR0X81800002",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4frYlflMkvtCwVwyZOvgI2",
+   "title": "Au bout des rêves",
+   "displayTitle": "Au bout des rêves",
+   "artists": [
+    "Booba",
+    "Rudy",
+    "Trade Union"
+   ],
+   "album": "Ouest Side",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734860d231c6240a27d84d1b14",
+   "preview": "https://p.scdn.co/mp3-preview/d8a16e10fd21aef63219e9a83e9b889bb2ca627d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 264840,
+   "isrc": "FR8R60580150",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5MSIOUZPCX7c33807PKqAM",
+   "title": "Illégal",
+   "displayTitle": "Illégal",
+   "artists": [
+    "Booba"
+   ],
+   "album": "0.9",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2732605f998ba97bec1122b8433",
+   "preview": "https://p.scdn.co/mp3-preview/8776b543e3e1bdf7f760c2aa7165403a7249cbb0?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 273693,
+   "isrc": "FR8R60808000",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4rJdGny1CIkPc0eloHBCBK",
+   "title": "Les miens",
+   "displayTitle": "Les miens",
+   "artists": [
+    "Kery James"
+   ],
+   "album": "Ma vérité",
+   "year": 2005,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737ded6a370783dbfca4fc67de",
+   "preview": "https://p.scdn.co/mp3-preview/a7072d774b5ce2f92359eee8b466ea2cf42ce7f9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 345226,
+   "isrc": "FRN370420020",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:6IIFlVTXXhVbfp1N3xjBCZ",
+   "title": "Molotov 4",
+   "displayTitle": "Molotov 4",
+   "artists": [
+    "Sefyu"
+   ],
+   "album": "Suis-Je Le Gardien De Mon Frere?",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bc463993e78c82a02ec5a54a",
+   "preview": "https://p.scdn.co/mp3-preview/a1c026ec8ce6f6c345a1e9b583dc0c52c24085ec?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 240813,
+   "isrc": "FROPF0800030",
+   "popularity": 0,
+   "annee_corrigee": 2007
+  },
+  {
+   "id": "spotify:track:5NsOnvpjvH9sCz8TyVOmOz",
+   "title": "Désolé",
+   "displayTitle": "Désolé",
+   "artists": [
+    "Sexion d'Assaut"
+   ],
+   "album": "L'école des points vitaux",
+   "year": 2010,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27399d53d8504478066f858f544",
+   "preview": "https://p.scdn.co/mp3-preview/b1cfea36f84610de4293113d858b479dfc2801e2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 204453,
+   "isrc": "FR7U61000025",
+   "popularity": 71
+  },
+  {
+   "id": "spotify:track:0a2DpLIVKLikGBXJmUmFMq",
+   "title": "- 75 degrés",
+   "displayTitle": "- 75 degrés",
+   "artists": [
+    "Sexion d'Assaut"
+   ],
+   "album": "L'Apogée",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27381e6951f23e0a64449c9e975",
+   "preview": "https://p.scdn.co/mp3-preview/cc70f873493f7cfd971be2fd0bc9d73228115838?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 372680,
+   "isrc": "FR7U61200015",
+   "popularity": 39
+  },
+  {
+   "id": "spotify:track:5gKyCYbEtjqQYJBij9gx5u",
+   "title": "Enfance gâchee",
+   "displayTitle": "Enfance gâchee",
+   "artists": [
+    "Salif"
+   ],
+   "album": "Boulogne Boy",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738acad52d0ddf2197b8c41428",
+   "preview": "https://p.scdn.co/mp3-preview/aebd2361a2b21b0d206045dda109242bcb7e3a24?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 297226,
+   "isrc": "FR6V80481207",
+   "popularity": 34
+  },
+  {
+   "id": "spotify:track:5eVMUVAZsk4IYNTvjFEIfn",
+   "title": "Toubab",
+   "displayTitle": "Toubab",
+   "artists": [
+    "Youssoupha"
+   ],
+   "album": "Eternel recommencement (Bonus Track Version)",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273caac036395161901570b4222",
+   "preview": "https://p.scdn.co/mp3-preview/223ceabc53870e38d4e358464d4a9a26e220791c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 278152,
+   "isrc": "FR6V80951878",
+   "popularity": 34
+  },
+  {
+   "id": "spotify:track:7jpLgxyW8XRrDXl33FJHa8",
+   "title": "La promesse",
+   "displayTitle": "La promesse",
+   "artists": [
+    "disiz",
+    "Youssoupha",
+    "Soprano"
+   ],
+   "album": "Rap Machine",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27368dce18595dced8251577bba",
+   "preview": "https://p.scdn.co/mp3-preview/09d4d101fbe0d42300694bf4414df558f22e8384?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 401933,
+   "isrc": "FR0U91500185",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1pfP4zsDS2gQuPR4afuVYN",
+   "title": "A bas les illusions",
+   "displayTitle": "A bas les illusions",
+   "artists": [
+    "Le Rat Luciano"
+   ],
+   "album": "Mode de vie - Béton style",
+   "year": 2000,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27343e08214cb08f225790bbf9f",
+   "preview": "https://p.scdn.co/mp3-preview/465d033feac29bf809ac4d930e6d5e7d94f37b29?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 152333,
+   "isrc": "FRZ080003520",
+   "popularity": 24
   },
   {
    "id": "spotify:track:4Or4rIECXvExLB1ZimzFmj",
@@ -1227,296 +2507,1671 @@
    "popularity": 40
   },
   {
-   "id": "spotify:track:592Lld6IKV3aRpi6xQD2j0",
-   "title": "Exercice de style",
-   "displayTitle": "Exercice de style",
+   "id": "spotify:track:4rt87mfQdJ9wKYkBrRggVF",
+   "title": "Le son des bandits",
+   "displayTitle": "Le son des bandits",
    "artists": [
-    "SNIPER"
+    "Psy 4 De La Rime",
+    "Saleem"
    ],
-   "album": "Exercice De Style",
-   "year": 1999,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273e8ba25e41f2c0d9d6bdfc343",
-   "preview": "https://p.scdn.co/mp3-preview/af4ecf1d6b0218213acf4560fc31cee695b39567?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 280960,
-   "isrc": "FRZ089900660",
-   "popularity": 27
+   "album": "Block Party",
+   "year": 2002,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27304d4f7d0afdf4217a1bff5f4",
+   "preview": "https://p.scdn.co/mp3-preview/1a5d5d0949dfa3cea97803f48a12fa4bfdcda6e5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 296386,
+   "isrc": "FR17T0200410",
+   "popularity": 57
   },
   {
-   "id": "spotify:track:7qc55PpGecCorFqxLGurp3",
-   "title": "L'enfant seul - Remasterisé",
-   "displayTitle": "L'enfant seul",
+   "id": "spotify:track:1klKhjdrPLS6Q5IYa6qZdf",
+   "title": "La vengeance aux 2 visages",
+   "displayTitle": "La vengeance aux 2 visages",
    "artists": [
-    "Oxmo Puccino"
+    "Psy 4 De La Rime"
    ],
-   "album": "Opéra Puccino (Edition Collector)",
-   "year": 2018,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2738b9e577d36c14f146c4e7a8d",
-   "preview": "https://p.scdn.co/mp3-preview/14fe42484ce46fe29eafedeb20cb8be17c94d521?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 250133,
-   "isrc": "FRY689802420",
-   "popularity": 51,
-   "annee_corrigee": 1998
-  },
-  {
-   "id": "spotify:track:6v2rO2OZwbdLduQepA8JJ7",
-   "title": "Poussière d'empire (feat. Indila)",
-   "displayTitle": "Poussière d'empire",
-   "artists": [
-    "Nessbeal",
-    "Indila"
-   ],
-   "album": "Ne2S",
-   "year": 2010,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273f01f92e210829a88e29736ae",
-   "preview": "https://p.scdn.co/mp3-preview/b5b7f0219032da915f7b02fbb064400e3f4d40a0?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 427293,
-   "isrc": "FRZ081000239",
+   "album": "Block Party",
+   "year": 2002,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27304d4f7d0afdf4217a1bff5f4",
+   "preview": "https://p.scdn.co/mp3-preview/06efcdf207e075ed5322f1acfb8ca9acaecb640c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 324813,
+   "isrc": "FR17T0200500",
    "popularity": 43
   },
   {
-   "id": "spotify:track:6HDaAgD4QxGO82zfBkXbt6",
-   "title": "T'es bête ou quoi ?",
-   "displayTitle": "T'es bête ou quoi ?",
+   "id": "spotify:track:3iPbT8wn13XMZAZpMi3tDZ",
+   "title": "Le monde est…",
+   "displayTitle": "Le monde est…",
    "artists": [
-    "Sexion d'Assaut"
+    "Psy 4 De La Rime"
    ],
-   "album": "Best of",
+   "album": "Enfants de la Lune",
+   "year": 2005,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27399e155681837b80d52effd1b",
+   "preview": "https://p.scdn.co/mp3-preview/678c7ab19230b30c02a31fbf11b02b1affae2d59?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 324986,
+   "isrc": "FR17T0501070",
+   "popularity": 46
+  },
+  {
+   "id": "spotify:track:0aicde7ct5MXDooNhaG01X",
+   "title": "Etoile d'un jour",
+   "displayTitle": "Etoile d'un jour",
+   "artists": [
+    "Soprano",
+    "Algerino"
+   ],
+   "album": "Mains pleines de ciment 2",
+   "year": 2004,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a38f5e594f6b52bc921f8f40",
+   "preview": "https://p.scdn.co/mp3-preview/2cf46f7921a8c565262c9562399091667b723347?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 265978,
+   "isrc": "FR2MX0400004",
+   "popularity": 20
+  },
+  {
+   "id": "spotify:track:02gYYRlicOwZFb0ZqyWZOr",
+   "title": "Langage de signes",
+   "displayTitle": "Langage de signes",
+   "artists": [
+    "Scylla"
+   ],
+   "album": "Abysses",
    "year": 2013,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273599d7d7ee70c772d1255776f",
-   "preview": "https://p.scdn.co/mp3-preview/f3da37b9161a84c141c8386a5134fb4289a7fcc8?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 249053,
-   "isrc": "FR7U60900020",
-   "popularity": 0,
-   "annee_corrigee": 2009
+   "cover": "https://i.scdn.co/image/ab67616d0000b273375cfdd2a5106afc19ab32ca",
+   "preview": "https://p.scdn.co/mp3-preview/a2b15d5dbedbecc92a004418b5df935c23442661?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 193009,
+   "isrc": "BER720900029",
+   "popularity": 24
   },
   {
-   "id": "spotify:track:05UwuEvxES9nTPRU8AD2Yb",
-   "title": "Chela",
-   "displayTitle": "Chela",
+   "id": "spotify:track:5oxjQr8kGYZDKdD0wkL7gb",
+   "title": "La logique d'une contradiction",
+   "displayTitle": "La logique d'une contradiction",
    "artists": [
-    "Busta Flex"
+    "Scylla"
    ],
-   "album": "BOF Yamakasi",
-   "year": 2009,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273b680173a8a0309cf6d7ba144",
-   "preview": "https://p.scdn.co/mp3-preview/d4296389589a489f9d78669f0388cf2075a5f1a9?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 227133,
-   "isrc": "FR86U0100120",
-   "popularity": 36,
-   "annee_corrigee": 2001
+   "album": "Abysses",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273375cfdd2a5106afc19ab32ca",
+   "preview": "https://p.scdn.co/mp3-preview/83b7eaca961c39fdbf7ddd47f3802d9c31472c62?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 194517,
+   "isrc": "BER720900031",
+   "popularity": 39
   },
   {
-   "id": "spotify:track:27pZBXbNTr3jnNXXs77m9K",
-   "title": "Nous contre eux II",
-   "displayTitle": "Nous contre eux II",
+   "id": "spotify:track:32DVbdAVtKWDtoLVt6mPTu",
+   "title": "Le train de minuit",
+   "displayTitle": "Le train de minuit",
    "artists": [
-    "Sat",
-    "Rohff",
-    "Le Rat Luciano"
+    "Les Sages Poètes de la rue"
    ],
-   "album": "Dans Mon Monde (Edition Definitive)",
-   "year": 2003,
-   "cover": "https://i.scdn.co/image/ab67616d0000b27390fbd15ade8e6cbf21eca9c3",
-   "preview": "https://p.scdn.co/mp3-preview/89b138d28b02eef293c6d54e6d671fe0c3be9a37?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 235466,
-   "isrc": "FRZ080201100",
-   "popularity": 0,
-   "annee_corrigee": 2002
+   "album": "Jusqu'à l'amour",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d9fc7934ac5ad88183245208",
+   "preview": "https://p.scdn.co/mp3-preview/ffc45a8f3e9b5749e37d859f855c5c354371200b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 280053,
+   "isrc": "FR4W91000022",
+   "popularity": 0
   },
   {
-   "id": "spotify:track:7KcQYUU14y4UGOaHW0r2T5",
-   "title": "Sacrifice de poulets - Remasterisé",
-   "displayTitle": "Sacrifice de poulets",
+   "id": "spotify:track:4szdK6sb0M8rFqd7AroyXm",
+   "title": "Château de cartes",
+   "displayTitle": "Château de cartes",
    "artists": [
-    "Ministere Amer"
+    "Lorage"
    ],
-   "album": "Les meilleurs dossiers (Best of)",
-   "year": 2014,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2734eff918ae3115c99bef85d3c",
-   "preview": "https://p.scdn.co/mp3-preview/cf64ef45b15774be7ceefc47d1c38cdaae139096?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 233920,
-   "isrc": "FRY681400328",
-   "popularity": 40,
-   "annee_corrigee": 1995
-  },
-  {
-   "id": "spotify:track:5sZYXYVANndLBLfJNY9bDD",
-   "title": "Le retour du naturel : \"Ital session\" (feat. Soldat Jahman, Lil Saï, Kalif, Tony, Stone Black, Don Choa & R.E.D.K)",
-   "displayTitle": "Le retour du naturel : \"Ital session\"",
-   "artists": [
-    "Imhotep",
-    "Soldat Jahman",
-    "Lil Saï",
-    "Kalif",
-    "Tony",
-    "Stone Black",
-    "Don Choa",
-    "R.E.D.K."
-   ],
-   "album": "Chroniques de Mars (Volume 2)",
-   "year": 2007,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2739153d8b12cbe36ea0ac72f10",
-   "preview": "https://p.scdn.co/mp3-preview/2bea1faab12f6d077387405bbd761504ffc19169?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 283040,
-   "isrc": "FRZ050700270",
-   "popularity": 30
-  },
-  {
-   "id": "spotify:track:3lALFEIbC2OxHCLbzNdzXx",
-   "title": "Dire que toutes ces meufs",
-   "displayTitle": "Dire que toutes ces meufs",
-   "artists": [
-    "Mala Malekal"
-   ],
-   "album": "B.O.S.S., Vol. 1",
-   "year": 1999,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273d332a25cb8e25782d7ae0a12",
-   "preview": "https://p.scdn.co/mp3-preview/89d3cb3b9c84990db97439e0ff5477c22db3279e?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 240493,
-   "isrc": "FRZ089900600",
+   "album": "Château de cartes",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273159b16e27173692e104ec9e0",
+   "preview": "https://p.scdn.co/mp3-preview/bb0f21968935ca804cb9c1181c549f7c84c30ff3?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 296472,
+   "isrc": "TCADD1788881",
    "popularity": 28
   },
   {
-   "id": "spotify:track:6z3U8B83zhfPoH0j9CTCz8",
-   "title": "Qui veut la peau de mon Crew ? (feat. Kool Shen & Salif)",
-   "displayTitle": "Qui veut la peau de mon Crew ?",
+   "id": "spotify:track:5G621EpYZkZUM4wfzKYGDo",
+   "title": "La routine",
+   "displayTitle": "La routine",
    "artists": [
-    "IV My People",
-    "Kool Shen",
-    "Salif"
+    "Scred Connexion",
+    "Haroun"
    ],
-   "album": "Le Clash (B.O.S.S. vs. IV My People)",
-   "year": 2001,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273484265f77cc6688c3c11a02a",
-   "preview": "https://p.scdn.co/mp3-preview/8577237dfb14a13abc6c94ee2c835fda41b171e7?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 195893,
-   "isrc": "FRZ080100760",
+   "album": "Scred Selexion 99/2000 (1)",
+   "year": 2000,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736eeb076b09987044ed63e9c5",
+   "preview": "https://p.scdn.co/mp3-preview/fd10d02f061341a10ee9912de7e6341e7af868cf?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 202960,
+   "isrc": "FR6V80371609",
+   "popularity": 39
+  },
+  {
+   "id": "spotify:track:5ZRS9cj8wJ9tpWugkkPltY",
+   "title": "L'or de sa vapeur rouge",
+   "displayTitle": "L'or de sa vapeur rouge",
+   "artists": [
+    "Georgio"
+   ],
+   "album": "Héra",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737a244aadd50c45757b2f72bc",
+   "preview": "https://p.scdn.co/mp3-preview/f6587121fbbeef8350390e4d4982d775cdba052d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 249920,
+   "isrc": "FR7O51600170",
+   "popularity": 40
+  },
+  {
+   "id": "spotify:track:7kkfEaxsxcT7KwEyMKBwb7",
+   "title": "La belle endormie",
+   "displayTitle": "La belle endormie",
+   "artists": [
+    "Fayçal"
+   ],
+   "album": "Secrets de l'oubli",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a5b6ef59a5a47cee06d5d7f4",
+   "preview": "https://p.scdn.co/mp3-preview/856e223723e50f860148e254cb3e978dfe167ab2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 206160,
+   "isrc": "FR6V81431322",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5p9kj8hbofB2EIzwYAqjlb",
+   "title": "Inachevés",
+   "displayTitle": "Inachevés",
+   "artists": [
+    "Casseurs Flowters"
+   ],
+   "album": "Comment c'est loin",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736e069ce557898f321fd403ef",
+   "preview": "https://p.scdn.co/mp3-preview/cc836b891facbdfcd3e8c40bf2edde5452f9ef9a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 215786,
+   "isrc": "FR6F31511530",
+   "popularity": 56
+  },
+  {
+   "id": "spotify:track:668q2NrwYwDkDxpPfYZGaC",
+   "title": "Avoir de l'argent",
+   "displayTitle": "Avoir de l'argent",
+   "artists": [
+    "Youssoupha"
+   ],
+   "album": "Polaroid experience",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2733263da2e31f0a644a5ce1589",
+   "preview": "https://p.scdn.co/mp3-preview/a33c07818319d2163fc5246e22bf82ad885bb361?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 253573,
+   "isrc": "FRU781800020",
+   "popularity": 44
+  },
+  {
+   "id": "spotify:track:7b29GatsRLmKXWxh23u6Up",
+   "title": "Fort comme ton père",
+   "displayTitle": "Fort comme ton père",
+   "artists": [
+    "Guizmo"
+   ],
+   "album": "Renard",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738edfd59f5a32bc75c0c982f8",
+   "preview": "https://p.scdn.co/mp3-preview/8ffa4c26f3aa4360ffbe8d1a0250aa1db9bae803?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 223733,
+   "isrc": "FR5GK1800140",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:6v44tCrWqlc9sKJnyLXOeb",
+   "title": "Là-haut",
+   "displayTitle": "Là-haut",
+   "artists": [
+    "Hugo TSR"
+   ],
+   "album": "Là-haut",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2732ce9bba3f1287eb60bffb331",
+   "preview": "https://p.scdn.co/mp3-preview/6bdd0c8c1f709cbc60babb1d1486936c9dd892af?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 237965,
+   "isrc": "FR26V1636097",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1gQTKXQ9xAsu0O0lHRnFBN",
+   "title": "Souvenir",
+   "displayTitle": "Souvenir",
+   "artists": [
+    "Demi Portion"
+   ],
+   "album": "2 chez moi",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f0553e9883c30d1adec4a40a",
+   "preview": "https://p.scdn.co/mp3-preview/4817287850261f8cd3ba722e57634496657d5528?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 166347,
+   "isrc": "FR0U91601597",
+   "popularity": 36
+  },
+  {
+   "id": "spotify:track:3LsDP50GSAmy98p18mQkYM",
+   "title": "Le monde est à mes pieds",
+   "displayTitle": "Le monde est à mes pieds",
+   "artists": [
+    "Scylla",
+    "Sofiane Pamart"
+   ],
+   "album": "Le monde est à mes pieds",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273aea07cb6eaf5fe06dc4c461a",
+   "preview": "https://p.scdn.co/mp3-preview/04211351dc3047ff5984ade8e809152ee4e463e5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 213293,
+   "isrc": "BER721800017",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7syABtsvHvD3nO7OG91Ani",
+   "title": "Tout l'monde s'en fout",
+   "displayTitle": "Tout l'monde s'en fout",
+   "artists": [
+    "Sofiane"
+   ],
+   "album": "JesuispasséchezSo",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2732e844a7ba85d67ccf1f2d4d4",
+   "preview": "https://p.scdn.co/mp3-preview/c38724df8835e3e990942187ed22396684c0a978?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 148280,
+   "isrc": "FRPJW1601030",
+   "popularity": 64
+  },
+  {
+   "id": "spotify:track:2rYDG7Jkq285swAVFfDZOg",
+   "title": "Entre Les Mots : Du Local Au Global",
+   "displayTitle": "Entre Les Mots : Du Local Au Global",
+   "artists": [
+    "Keny Arkana"
+   ],
+   "album": "Victoria",
+   "year": 2007,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27327a59f17e7415b650a0c3d19",
+   "preview": "https://p.scdn.co/mp3-preview/aa22c6eb5d7314339bcb0aac83c8126562762532?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 217066,
+   "isrc": "FR6P10601820",
+   "popularity": 10
+  },
+  {
+   "id": "spotify:track:3CX0F5pBiDp4TsaTwqnx1K",
+   "title": "Madame rêve",
+   "displayTitle": "Madame rêve",
+   "artists": [
+    "Swift Guad"
+   ],
+   "album": "The Narvalow Tape",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a14d8c30b2867e1f3d7a5f92",
+   "preview": "https://p.scdn.co/mp3-preview/4748fd99fc536cd90f4e8e27fae020406953ac46?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 221146,
+   "isrc": "FR6V81491878",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5woxfBbLFG4FJoasxL52fc",
+   "title": "Victoria",
+   "displayTitle": "Victoria",
+   "artists": [
+    "Keny Arkana"
+   ],
+   "album": "Entre Ciment Et Belle Etoile",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273eb13ed2bd35251a0654d4e6b",
+   "preview": "https://p.scdn.co/mp3-preview/aa22c6eb5d7314339bcb0aac83c8126562762532?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 217066,
+   "isrc": "FR6P10601820",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:6uojjiJX8d8tj0Z1VAzebj",
+   "title": "Planète Rash",
+   "displayTitle": "Planète Rash",
+   "artists": [
+    "Demi Portion",
+    "Scylla",
+    "Davodka",
+    "Youssef Swatt's",
+    "Sprinter",
+    "Jeff Le Nerf",
+    "Swift Guad",
+    "JP Manova",
+    "Hexaler",
+    "Monotof",
+    "Dooz Kawa"
+   ],
+   "album": "2 chez moi",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f0553e9883c30d1adec4a40a",
+   "preview": "https://p.scdn.co/mp3-preview/539d845be77c356e741b291f926bbfa64baa9d28?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 277333,
+   "isrc": "FR0U91601608",
+   "popularity": 38
+  },
+  {
+   "id": "spotify:track:1pYfrzLm2xApoYwi7DaPrW",
+   "title": "La mythologie au microphone",
+   "displayTitle": "La mythologie au microphone",
+   "artists": [
+    "L'Hexaler",
+    "Abrazif"
+   ],
+   "album": "Cuatro estaciones",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735312787177d38ac96537f531",
+   "preview": "https://p.scdn.co/mp3-preview/aa572fd6af0edb8575534e60cd2aa0d6504b3c3b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 248346,
+   "isrc": "FR8GV1832100",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5egr4ahdeddVLQyxMketNk",
+   "title": "Reflets d'esprits",
+   "displayTitle": "Reflets d'esprits",
+   "artists": [
+    "La Smala"
+   ],
+   "album": "Poudre aux yeux",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735ba421a84cb83f49d13cda9f",
+   "preview": "https://p.scdn.co/mp3-preview/6f4ecd30b66aa07b0e7c21d46961c0dba053b8e8?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 233120,
+   "isrc": "BEEI51300051",
+   "popularity": 41
+  },
+  {
+   "id": "spotify:track:5HiuGdqTbZw8KgBau8B3KU",
+   "title": "Portaits (feat. DJ Fly)",
+   "displayTitle": "Portaits",
+   "artists": [
+    "Lucio Bukowski",
+    "Oster Lapwass",
+    "Anton Serra",
+    "DJ Fly"
+   ],
+   "album": "La Plume Et Le Brise Glace",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736c67c305a03b0b456b848b4f",
+   "preview": "https://p.scdn.co/mp3-preview/da036508644dd19a05c512cb0ad3f03a270907b6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 221077,
+   "isrc": "FR96X1510703",
+   "popularity": 30
+  },
+  {
+   "id": "spotify:track:0rsaPgRwku7xyE8Xlb85tt",
+   "title": "Les vieux de mon âge",
+   "displayTitle": "Les vieux de mon âge",
+   "artists": [
+    "Hugo TSR"
+   ],
+   "album": "Tant qu'on est là",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738597441fd03488bf52cd6fcb",
+   "preview": "https://p.scdn.co/mp3-preview/45f1ffc83085599507a30863ca68f5c2d0b9aeac?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 244440,
+   "isrc": "FRX851700854",
+   "popularity": 54
+  },
+  {
+   "id": "spotify:track:3UEqwreb2cUV8kKzCCo1B0",
+   "title": "Ma gueule",
+   "displayTitle": "Ma gueule",
+   "artists": [
+    "Swift Guad",
+    "Mani Deïz",
+    "Davodka"
+   ],
+   "album": "Masterpiece",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27396fbada59e9c95764d7aab38",
+   "preview": "https://p.scdn.co/mp3-preview/a7357c83d5b0d5c74a360b4e22f6fb39a4a041ec?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 205705,
+   "isrc": "FR96X1649947",
+   "popularity": 23
+  },
+  {
+   "id": "spotify:track:1EQ3Vtp3x9iOcNGnXWwPjr",
+   "title": "Demi paix",
+   "displayTitle": "Demi paix",
+   "artists": [
+    "Demi Portion"
+   ],
+   "album": "Dragon Rash",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e3c81a0149ad0439f1fb1d5e",
+   "preview": "https://p.scdn.co/mp3-preview/bcfe52cf7448e3f1195be1d615e3f28fa8198df5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 169038,
+   "isrc": "FR0U91402707",
+   "popularity": 36
+  },
+  {
+   "id": "spotify:track:4AMF9s5sYpdlPNvymgibuf",
+   "title": "Rétro",
+   "displayTitle": "Rétro",
+   "artists": [
+    "Demi Portion"
+   ],
+   "album": "Rétro",
+   "year": 2019,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730d6de49560af2d1d1bc71ad4",
+   "preview": "https://p.scdn.co/mp3-preview/337b4ea9b88c09e681d50ee3f3e123a472ab810d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 234164,
+   "isrc": "FR9W11908488",
+   "popularity": 15
+  },
+  {
+   "id": "spotify:track:4eTSzM8ycAj1CXaDFZhzaE",
+   "title": "Qui suis-je?",
+   "displayTitle": "Qui suis-je?",
+   "artists": [
+    "Scylla"
+   ],
+   "album": "Masque de chair",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d8844e550a7dc44eb5f6e5fd",
+   "preview": "https://p.scdn.co/mp3-preview/b5712f44b9c30d15ffaf51e9012a77a31c57fc27?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 260399,
+   "isrc": "BER721600001",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1nEUJ4vRPwL2y4wrolp0WX",
+   "title": "Le commander",
+   "displayTitle": "Le commander",
+   "artists": [
+    "Furax Barbarossa"
+   ],
+   "album": "Black Album",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d4a71345ecfe4ac0b45b5209",
+   "preview": "https://p.scdn.co/mp3-preview/879af2e27d0ea2e23d3db4fd020f1bb13da1c424?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 229694,
+   "isrc": "FR8GV1708700",
+   "popularity": 14
+  },
+  {
+   "id": "spotify:track:6kIBwQRuP4S6TagLlMB6xL",
+   "title": "Noyé dans mes rêves",
+   "displayTitle": "Noyé dans mes rêves",
+   "artists": [
+    "Guizmo"
+   ],
+   "album": "Amicalement Vôtre",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273fccb6c6fa90ce4d7b5acb7aa",
+   "preview": "https://p.scdn.co/mp3-preview/b66a9b218b9f06f882000d27bbe81dd3f1c8c83c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 223880,
+   "isrc": "FR5GK1700750",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7MiLzhkj3IhHy3FoyXyRgz",
+   "title": "Vagabond",
+   "displayTitle": "Vagabond",
+   "artists": [
+    "Guizmo"
+   ],
+   "album": "Amicalement Vôtre",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f4f8f9ce485bfd701191e241",
+   "preview": "https://p.scdn.co/mp3-preview/c18b58a2e9a8225123fda9c63a8e6d87bd4796ab?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 263933,
+   "isrc": "FR5GK1700780",
+   "popularity": 34
+  },
+  {
+   "id": "spotify:track:4KtTRfUjHZW45L0aaDORqW",
+   "title": "Amicalement Vôtre",
+   "displayTitle": "Amicalement Vôtre",
+   "artists": [
+    "Guizmo"
+   ],
+   "album": "Amicalement Vôtre",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f4f8f9ce485bfd701191e241",
+   "preview": "https://p.scdn.co/mp3-preview/61a4522ebb292a1ca94d352a1e0308920e5281bd?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 238293,
+   "isrc": "FR5GK1700810",
+   "popularity": 38
+  },
+  {
+   "id": "spotify:track:0H9zExwnvpUf71eVpXHSlA",
+   "title": "La mémoire des jours",
+   "displayTitle": "La mémoire des jours",
+   "artists": [
+    "Greenfinch",
+    "Melan",
+    "Tekilla",
+    "D.Ace",
+    "Zippo",
+    "Davodka",
+    "Le Bon Nob",
+    "Ywil",
+    "Oprim",
+    "Saknes",
+    "Lautrec",
+    "Dooz Kawa",
+    "Guilty",
+    "Frimsa",
+    "Fhat.R",
+    "Ganjre The Giant",
+    "Dj Venum"
+   ],
+   "album": "From Soul To Souls",
+   "year": 2019,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739cb3d886c9853417e4c1932b",
+   "preview": "https://p.scdn.co/mp3-preview/73cabbfab7a08889681bb19a288a746379aafa4d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 469213,
+   "isrc": "FR8GV1909350",
+   "popularity": 34
+  },
+  {
+   "id": "spotify:track:0v2cSbA4bBrY82wDYjk1Vt",
+   "title": "Undaground connexion",
+   "displayTitle": "Undaground connexion",
+   "artists": [
+    "Assassin",
+    "Supernatural"
+   ],
+   "album": "Perles rares (1989 - 2002)",
+   "year": 2002,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734d8251ed6dded2e9b884f4c8",
+   "preview": "https://p.scdn.co/mp3-preview/f7f15b653b08259871a24b0e4e91352ef2be250c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 372773,
+   "isrc": "SR8W10500070",
+   "popularity": 49,
+   "annee_corrigee": 1996
+  },
+  {
+   "id": "spotify:track:3ay0XgydYx8mSaq3X8hnmn",
+   "title": "Ras l'bol",
+   "displayTitle": "Ras l'bol",
+   "artists": [
+    "Paco",
+    "Ham",
+    "B-Lel"
+   ],
+   "album": "Baraka Feat",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730dcb38a4a74189c74f37be10",
+   "preview": "https://p.scdn.co/mp3-preview/18684ee016f95333ef83a8149acd76cfa2354d5a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 202857,
+   "isrc": "FR2X41629851",
+   "popularity": 4
+  },
+  {
+   "id": "spotify:track:6eOR4V6axGi0JfccyKnaiX",
+   "title": "Porteur saint",
+   "displayTitle": "Porteur saint",
+   "artists": [
+    "Médine"
+   ],
+   "album": "Prose élite",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d17e6fd83fb2e380a8e40b1d",
+   "preview": "https://p.scdn.co/mp3-preview/29aecfc60d489f7164fd477c7e2681aff574e41c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 297818,
+   "isrc": "FR7HV1600350",
+   "popularity": 38
+  },
+  {
+   "id": "spotify:track:3r8lviDYBzNDFj2VQpZY27",
+   "title": "Mona Lisa",
+   "displayTitle": "Mona Lisa",
+   "artists": [
+    "Furax Barbarossa"
+   ],
+   "album": "Mona Lisa",
+   "year": 2019,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273756222bf42b9bae55bb8ee21",
+   "preview": "https://p.scdn.co/mp3-preview/5fdab735516facd2bcf0411683f057614440829f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 244556,
+   "isrc": "FR8GV1915590",
    "popularity": 37
   },
   {
-   "id": "spotify:track:4NKDSXHZNktcbOnSbw62aL",
-   "title": "Tout c'que t'as",
-   "displayTitle": "Tout c'que t'as",
+   "id": "spotify:track:1BHf2gOD5Mjcmoaa91YGwN",
+   "title": "Racailles",
+   "displayTitle": "Racailles",
    "artists": [
-    "Lord Kossity"
+    "Kery James"
    ],
-   "album": "B.O.S.S., Vol. 1",
-   "year": 1999,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273d332a25cb8e25782d7ae0a12",
-   "preview": "https://p.scdn.co/mp3-preview/7b97a6cc85d4472dd700eb69daf146049b1b2923?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 216266,
-   "isrc": "FRZ089900180",
-   "popularity": 29
+   "album": "Racailles",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27317d5279c5cc5e71bbd6d0c35",
+   "preview": "https://p.scdn.co/mp3-preview/60809af1c84d79dcf74299eb0df99580cff32264?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 389050,
+   "isrc": "FRPJW1601060",
+   "popularity": 25
   },
   {
-   "id": "spotify:track:36y6mIAOCB1MmzJlLhPeSR",
-   "title": "Emporté par l'élan (feat. Mino & Akhenaton)",
-   "displayTitle": "Emporté par l'élan",
+   "id": "spotify:track:2GCYIr0BtttD8rp8DuEnyb",
+   "title": "J'arrive à pic",
+   "displayTitle": "J'arrive à pic",
    "artists": [
-    "Imhotep",
-    "Mino",
-    "Akhenaton"
+    "Inglourious Bastardz",
+    "Jeff Le Nerf",
+    "L'Hexaler",
+    "10vers"
    ],
-   "album": "Chroniques de Mars (Volume 2)",
-   "year": 2007,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2739153d8b12cbe36ea0ac72f10",
-   "preview": "https://p.scdn.co/mp3-preview/d54a67e5152f0d002a04cb50d1b62ef33993aa4e?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 212026,
-   "isrc": "FRZ050700283",
+   "album": "Inglourious Bastardz",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c74c37f5530694e41b3e8c39",
+   "preview": "https://p.scdn.co/mp3-preview/d242ee54a6a80285e9f2e337c985e6304661ef59?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 218666,
+   "isrc": "FR8GV1918920",
+   "popularity": 6
+  },
+  {
+   "id": "spotify:track:5guzubXT5lWkYkeqYYN7g5",
+   "title": "Relève la tête",
+   "displayTitle": "Relève la tête",
+   "artists": [
+    "Kery James"
+   ],
+   "album": "Savoir & vivre ensemble",
+   "year": 2004,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739be7fa76b2f92cfbdf2f02fb",
+   "preview": "https://p.scdn.co/mp3-preview/4cfd8fb4c2d6c608bd01d788c08831e9419c0280?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 450800,
+   "isrc": "FR47Q0401250",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3fTArZLO4lGoe9q3gwocWv",
+   "title": "L'état assassine",
+   "displayTitle": "L'état assassine",
+   "artists": [
+    "Assassin"
+   ],
+   "album": "Rap Français 100% Classic",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27329c07303dd24288b14fc6656",
+   "preview": "https://p.scdn.co/mp3-preview/ad24478845959b95b98c5488bdaec31b311f5e00?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 388026,
+   "isrc": "FR6V81314713",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4S0LWtzCfV9RXo8T0F0lcu",
+   "title": "7ème sens",
+   "displayTitle": "7ème sens",
+   "artists": [
+    "ATK"
+   ],
+   "album": "Heptagone",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e4e8201d2fe3de281363c7e8",
+   "preview": "https://p.scdn.co/mp3-preview/4d0c8922871cf6a960f29d95477200e3a5bb964d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 242506,
+   "isrc": "FRX201705292",
+   "popularity": 2
+  },
+  {
+   "id": "spotify:track:1q5NkScvxyWUS2rjZ0epc6",
+   "title": "C'est pour",
+   "displayTitle": "C'est pour",
+   "artists": [
+    "Melan",
+    "10vers",
+    "Anton Serra",
+    "Demi Portion"
+   ],
+   "album": "La vingtaine",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273dc2770c2edbbc9d7c82d6257",
+   "preview": "https://p.scdn.co/mp3-preview/7e0e0fd333a7023248d422f5dcba3436076cf843?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 311000,
+   "isrc": "FR8GV1729150",
+   "popularity": 19
+  },
+  {
+   "id": "spotify:track:73MblwNoMVnszKbtthVBYp",
+   "title": "Urgences musicales (feat. Greenfinch, Swift Guad, Saligo, Dah Conectah, Nano, Dooz Kawa, Davodka, Demi Portion & Degiheugi)",
+   "displayTitle": "Urgences musicales",
+   "artists": [
+    "Dooz Kawa",
+    "Swift Guad",
+    "Demi Portion",
+    "Davodka",
+    "Dah Conectah"
+   ],
+   "album": "Urgences musicales (feat. Greenfinch, Swift Guad, Saligo, Dah Conectah, Nano, Dooz Kawa, Davodka, Demi Portion & Degiheugi)",
+   "year": 2020,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27326303fc056c7df9e0f566ae5",
+   "preview": "https://p.scdn.co/mp3-preview/1ce6161e6139dd5db3688eb035a9c8947c4eadf5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 508719,
+   "isrc": "FR5R00911018",
+   "popularity": 30
+  },
+  {
+   "id": "spotify:track:76KpOd8tx5NONt6KsMkTGl",
+   "title": "On en revient au même",
+   "displayTitle": "On en revient au même",
+   "artists": [
+    "Demi Portion"
+   ],
+   "album": "Petit bonhomme",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273964f20d6766b80227b94943c",
+   "preview": "https://p.scdn.co/mp3-preview/49eef021473675fdf795e5ca7e65cc26911e45a3?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 183943,
+   "isrc": "FR6V81862838",
+   "popularity": 30
+  },
+  {
+   "id": "spotify:track:2QMvwxSEIrUAnRiSi3OYQn",
+   "title": "Ca fait mal (feat. Soprano & Sefyu) - Remix Album Version",
+   "displayTitle": "Ca fait mal - Remix Album Version",
+   "artists": [
+    "La Fouine",
+    "Soprano",
+    "Sefyu"
+   ],
+   "album": "Mes Repères",
+   "year": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27366258ab58e57f7565f52d56b",
+   "preview": "https://p.scdn.co/mp3-preview/60bdca3af76f1431dc2691e54402a1883e6a4228?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 272066,
+   "isrc": "FRZ080802230",
+   "popularity": 46
+  },
+  {
+   "id": "spotify:track:1jVjs2dvohgYRyZVcJ1Omp",
+   "title": "Le couteau dans la paix",
+   "displayTitle": "Le couteau dans la paix",
+   "artists": [
+    "Davodka"
+   ],
+   "album": "La mise au poing",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739c4776a74520542c0540d7c4",
+   "preview": "https://p.scdn.co/mp3-preview/c3368e76abf5d76fd1dae6c50e6f0acf9558d479?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 166400,
+   "isrc": "FR26V1557395",
+   "popularity": 43
+  },
+  {
+   "id": "spotify:track:2gXb8yxysesJlvyoFr60eY",
+   "title": "Hippopotomonstrosesquippedaliophobie",
+   "displayTitle": "Hippopotomonstrosesquippedaliophobie",
+   "artists": [
+    "Vald",
+    "DF",
+    "Gab"
+   ],
+   "album": "NQNTMQMQMB",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27396ad3d432bc3b9ff260cf706",
+   "preview": "https://p.scdn.co/mp3-preview/af25cb8561de14a1cbdcf5bb9a01abfa1edecefd?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 279176,
+   "isrc": "FRPET1500540",
+   "popularity": 25
+  },
+  {
+   "id": "spotify:track:1DxXY6LG6rs5NWWrT2tmnR",
+   "title": "Je m'en sors bien",
+   "displayTitle": "Je m'en sors bien",
+   "artists": [
+    "Saké",
+    "Swift Guad",
+    "Matthieu Venot"
+   ],
+   "album": "La clef de la cave",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737a99ddae7b8470191b235b37",
+   "preview": "https://p.scdn.co/mp3-preview/c6ae53e01dd326460a3b95e2c7a16af3e2123500?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 267690,
+   "isrc": "FR6V81208010",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1HCZaQmYvAuE3lT12xHqlg",
+   "title": "Bonne Humeur",
+   "displayTitle": "Bonne Humeur",
+   "artists": [
+    "Petitcopek",
+    "Seiya",
+    "Dab Rozer",
+    "ESTHR",
+    "Bois Vert",
+    "Rovazio",
+    "Lou",
+    "Treizeight",
+    "Gio",
+    "NØ",
+    "Modest",
+    "Trek",
+    "L'anomalie",
+    "Ekloz",
+    "Carbonne"
+   ],
+   "album": "Tout simplement",
+   "year": 2020,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736f3abea5e750c9575994a7ec",
+   "preview": "https://p.scdn.co/mp3-preview/e2ad889f18156676f51cb6f17c7533fc4a4b17b7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 337932,
+   "isrc": "TCAEO1916175",
+   "popularity": 13
+  },
+  {
+   "id": "spotify:track:2UN77EnUMXbzRwMRMyjhUT",
+   "title": "Pièce d'orfèvre",
+   "displayTitle": "Pièce d'orfèvre",
+   "artists": [
+    "Saké",
+    "Mani Deïz"
+   ],
+   "album": "Pièce d'orfèvre",
+   "year": 2020,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730daa53a019172ab66c372456",
+   "preview": "https://p.scdn.co/mp3-preview/648ce4c8c96a02b23cdd6c2d58943040be82b847?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 228480,
+   "isrc": "FRX202003839",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4uQfjC83N7qg0GqQsus2u2",
+   "title": "L'impasse",
+   "displayTitle": "L'impasse",
+   "artists": [
+    "I.n.c.h",
+    "Hugo TSR",
+    "Swift Guad",
+    "Omry TSR",
+    "DJ Low Cut"
+   ],
+   "album": "Nappage nocturne",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27337d8d49ad8fd6b05e97fbcd3",
+   "preview": "https://p.scdn.co/mp3-preview/8805adeb1f31ad323e804590202449a4591e72b1?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 188000,
+   "isrc": "FR2X41622641",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:269B4DwWg4YdWiQQKqz6BM",
+   "title": "J'ai pas les mots",
+   "displayTitle": "J'ai pas les mots",
+   "artists": [
+    "Fanny Polly",
+    "Demi Portion"
+   ],
+   "album": "Toute une histoire",
+   "year": 2019,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738b3fd1c80d359e45833e3b4e",
+   "preview": "https://p.scdn.co/mp3-preview/f8c1c8aa5aa306eec80b4059001dc61a34b60a29?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 197466,
+   "isrc": "FR2X41971267",
+   "popularity": 28
+  },
+  {
+   "id": "spotify:track:33KAR41DriHmMo3PFafP66",
+   "title": "Destins croisés",
+   "displayTitle": "Destins croisés",
+   "artists": [
+    "La Boussole"
+   ],
+   "album": "Le savoir est une arme",
+   "year": 2004,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2732aad80143684ecf524a751de",
+   "preview": "https://p.scdn.co/mp3-preview/e350d92acedd11c4e8cbbf4097f38e22e5c7114f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 336822,
+   "isrc": "FR6V80377186",
    "popularity": 26
   },
   {
-   "id": "spotify:track:6PPN045WQmsLEvAYLeaQ7H",
-   "title": "Arrête-ca",
-   "displayTitle": "Arrête-ca",
+   "id": "spotify:track:5wAU53B5ZllczY22O5rliT",
+   "title": "C'est Nous les Reustas",
+   "displayTitle": "C'est Nous les Reustas",
    "artists": [
-    "Mafia Trece"
+    "Zoxea",
+    "Busta Flex"
    ],
-   "album": "L' Envers Du Décor",
-   "year": 1999,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2735bd9852adf14ada5dcb3f9fb",
-   "preview": "https://p.scdn.co/mp3-preview/b0aa7a09f8abada54b14a109760c584cf49d23ac?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 288533,
-   "isrc": "FRZ089901770",
+   "album": "Tout dans la tête",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736c22bcc8a06af68a3ae402ac",
+   "preview": "https://p.scdn.co/mp3-preview/318bc62a2a33f388b4ef30a745c489a9c4f5c6f9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 255426,
+   "isrc": "FR4W91100008",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5VJ184sAVCYIVwZeGPfvp2",
+   "title": "Entre temps",
+   "displayTitle": "Entre temps",
+   "artists": [
+    "Béni (La Chronik)",
+    "Will LCK"
+   ],
+   "album": "Rien à Personne",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734fc7566fc202cdece5289a10",
+   "preview": "https://p.scdn.co/mp3-preview/c9f38c96402b8ca1ad410b6d85e91eabf10987e3?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 199497,
+   "isrc": "FRX851801390",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:66ktdkNMAV0I2SicG0StuZ",
+   "title": "35 mm",
+   "displayTitle": "35 mm",
+   "artists": [
+    "Fayçal"
+   ],
+   "album": "35 mm",
+   "year": 2019,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27397bff98505004eb2454d1330",
+   "preview": "https://p.scdn.co/mp3-preview/53825793bc4059b242b0a688bf828f83138ff697?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 196403,
+   "isrc": "CH6541642221",
+   "popularity": 18
+  },
+  {
+   "id": "spotify:track:6Jg5LdEHSGcRtoUDvsD9Xd",
+   "title": "La mémoire des jours, Vol.2",
+   "displayTitle": "La mémoire des jours, Vol.2",
+   "artists": [
+    "Greenfinch",
+    "Furax",
+    "Abrazif",
+    "Lucio Bukowski",
+    "Swift Guad",
+    "Tupan",
+    "Euphonik",
+    "Fanny Polly",
+    "Dah Conectah",
+    "Billie Brelok",
+    "Boss One",
+    "L'Hexaler",
+    "Will is chillin",
+    "Grant flows",
+    "Saligo"
+   ],
+   "album": "La mémoire des jours, Vol.2",
+   "year": 2022,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27362fc20ffb04334c418bffaa1",
+   "preview": "https://p.scdn.co/mp3-preview/63e44b9a66984e5c8a2aaffd03fd7bc132a0d997?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 395324,
+   "isrc": "FR8GV2210430",
+   "popularity": 12
+  },
+  {
+   "id": "spotify:track:3thn4SErNTt8F2SdIQRxyW",
+   "title": "Porcelaine",
+   "displayTitle": "Porcelaine",
+   "artists": [
+    "Furax Barbarossa",
+    "Sofiane Pamart"
+   ],
+   "album": "Caravelle",
+   "year": 2022,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2733da321f7026de05aab740ed1",
+   "preview": "https://p.scdn.co/mp3-preview/65a004711b2539f6cfda1a1e8c4bb4b0a3d7f0e5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 238480,
+   "isrc": "FR96X2285885",
+   "popularity": 32
+  },
+  {
+   "id": "spotify:track:43mZUAFGFmeBb5ZQGqpXOq",
+   "title": "Calypso II",
+   "displayTitle": "Calypso II",
+   "artists": [
+    "Furax Barbarossa"
+   ],
+   "album": "Caravelle",
+   "year": 2022,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2733da321f7026de05aab740ed1",
+   "preview": "https://p.scdn.co/mp3-preview/189f3401559aaa4150853c26d762c8643c27396d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 164573,
+   "isrc": "FR96X2285892",
+   "popularity": 29
+  },
+  {
+   "id": "spotify:track:1FcjrOs0juOiztpUZ1PNCw",
+   "title": "Hier encore",
+   "displayTitle": "Hier encore",
+   "artists": [
+    "Nefaste"
+   ],
+   "album": "Dans mon monde",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b6e4920fb7cc695fcf0c75c6",
+   "preview": "https://p.scdn.co/mp3-preview/f5d3b37e2f3002fee2114e16fbabc72e2699f2ab?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 212093,
+   "isrc": "TCADG1773765",
+   "popularity": 19
+  },
+  {
+   "id": "spotify:track:3VCYFr5TCcXYus2Dx6lG32",
+   "title": "Aimez moi",
+   "displayTitle": "Aimez moi",
+   "artists": [
+    "La Smala"
+   ],
+   "album": "Hors du temps",
+   "year": 2022,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27381f5bd264bf00a75f0ef4cfc",
+   "preview": "https://p.scdn.co/mp3-preview/5b0266cb235ac5733e7ffee35541911bebf4990b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 222315,
+   "isrc": "TCAFZ2103756",
+   "popularity": 25
+  },
+  {
+   "id": "spotify:track:0QZAmwo7O9uxjVbdpeyc64",
+   "title": "Remonter le temps",
+   "displayTitle": "Remonter le temps",
+   "artists": [
+    "Youssef Swatt's"
+   ],
+   "album": "Pour que les étoiles brillent",
+   "year": 2022,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273fb03d6bf335c89bc607f187f",
+   "preview": "https://p.scdn.co/mp3-preview/b396f8271c15516d4bde95714a64adf1026da99e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 218266,
+   "isrc": "FRPDK2100080",
+   "popularity": 16
+  },
+  {
+   "id": "spotify:track:5kN85zd8D5OUws2UZe52K6",
+   "title": "Comme à l'ancienne",
+   "displayTitle": "Comme à l'ancienne",
+   "artists": [
+    "Rémy",
+    "Mac Tyer"
+   ],
+   "album": "C'est Rémy",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737742d2bfe45463b751d94833",
+   "preview": "https://p.scdn.co/mp3-preview/bdcf28bdb557ca788c24e24c1eb4084508b08de6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 303880,
+   "isrc": "FRUM71702066",
+   "popularity": 40
+  },
+  {
+   "id": "spotify:track:427AxPwQgMFSvx4kOw4T6G",
+   "title": "Passions tristes",
+   "displayTitle": "Passions tristes",
+   "artists": [
+    "Dooz Kawa"
+   ],
+   "album": "Nomad's Land",
+   "year": 2020,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730748ed6d444b137291c13bab",
+   "preview": "https://p.scdn.co/mp3-preview/c0a23c64e459da8c6d4a12eefeb3dcfdd0ebf891?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 259934,
+   "isrc": "FR5R00910562",
+   "popularity": 41
+  },
+  {
+   "id": "spotify:track:5EF9f0fdkh9Ocgs1Fb5BRq",
+   "title": "Seuls et vaincus",
+   "displayTitle": "Seuls et vaincus",
+   "artists": [
+    "Gaël Faye",
+    "Melissa Laveaux"
+   ],
+   "album": "Lundi Méchant",
+   "year": 2020,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c841d82a16d61dc342ad5f6e",
+   "preview": "https://p.scdn.co/mp3-preview/afd596bbd932d4adfc0ff0f430f58ff7326fc7d9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 182661,
+   "isrc": "FRPDK2000130",
+   "popularity": 47
+  },
+  {
+   "id": "spotify:track:1ThaPy4W188i5SFdjXl64J",
+   "title": "Casablanca",
+   "displayTitle": "Casablanca",
+   "artists": [
+    "Demi Portion",
+    "ElGrandeToto"
+   ],
+   "album": "Mots croisés",
+   "year": 2022,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27341ad01a986e813bac27579cf",
+   "preview": "https://p.scdn.co/mp3-preview/e4cdc8f9e97ddfb7746de65a1954b3fe77854711?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 193657,
+   "isrc": "FR59R2209748",
+   "popularity": 50
+  },
+  {
+   "id": "spotify:track:6YHnhfw8yMCx4vZvsgem3D",
+   "title": "Hasta la vista",
+   "displayTitle": "Hasta la vista",
+   "artists": [
+    "PNL"
+   ],
+   "album": "Deux frères",
+   "year": 2019,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736c3966c4dd0eb2273696fe16",
+   "preview": "https://p.scdn.co/mp3-preview/df2726c682b7a108998912685455d20193887388?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 216284,
+   "isrc": "FR8JU1900070",
+   "popularity": 71
+  },
+  {
+   "id": "spotify:track:1ymSLeLpfPYKzqJarzkq79",
+   "title": "Mangeur de pierres",
+   "displayTitle": "Mangeur de pierres",
+   "artists": [
+    "ATK",
+    "Freko"
+   ],
+   "album": "Heptagone",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e4e8201d2fe3de281363c7e8",
+   "preview": "https://p.scdn.co/mp3-preview/6b21b9c2716e2f8bfa3a18555d7c17957d50f779?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 200266,
+   "isrc": "FRX201705278",
+   "popularity": 1
+  },
+  {
+   "id": "spotify:track:63YwrifESNOz5dbuUdbfLM",
+   "title": "158",
+   "displayTitle": "158",
+   "artists": [
+    "Sorah",
+    "Spoke"
+   ],
+   "album": "158",
+   "year": 2023,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273daedcc2ffcda02094b8a671b",
+   "preview": "https://p.scdn.co/mp3-preview/298e257740460bef05d3b98bbbbb1ff7887e4483?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 171753,
+   "isrc": "QZFZ72379358",
+   "popularity": 4
+  },
+  {
+   "id": "spotify:track:4kEQnLX7ursihQm2gm3trP",
+   "title": "Oh soleil",
+   "displayTitle": "Oh soleil",
+   "artists": [
+    "Paco",
+    "Sarbacane"
+   ],
+   "album": "Désoeuvrés",
+   "year": 2022,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f6daedda8322543d36ac3d4b",
+   "preview": "https://p.scdn.co/mp3-preview/a957836ccee3a142d07326e9cd66efc50ce837da?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 181272,
+   "isrc": "FRPIW2003170",
+   "popularity": 8
+  },
+  {
+   "id": "spotify:track:42oIZpHeRts2OBHvQbCdNn",
+   "title": "Froidement",
+   "displayTitle": "Froidement",
+   "artists": [
+    "Saké",
+    "Crown",
+    "Soundsizer"
+   ],
+   "album": "Pièce d'orfèvre",
+   "year": 2020,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730daa53a019172ab66c372456",
+   "preview": "https://p.scdn.co/mp3-preview/11367c83387b4a5cc5712405ab6b2319567cd640?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 229403,
+   "isrc": "FRX202003836",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:51Ub5bIUrRNrOtxtQ4EWj0",
+   "title": "Bleu blanc rouge",
+   "displayTitle": "Bleu blanc rouge",
+   "artists": [
+    "Saké",
+    "Grödash",
+    "Nizi",
+    "Matthieu Venot"
+   ],
+   "album": "La clef de la cave",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737a99ddae7b8470191b235b37",
+   "preview": "https://p.scdn.co/mp3-preview/0026304d876ba3dc199410518f35469e2ca7ab0d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 266729,
+   "isrc": "FR6V81207997",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5i0XTwPa84BuyXBmooqK4Z",
+   "title": "Paname est triste",
+   "displayTitle": "Paname est triste",
+   "artists": [
+    "Mr Kayz",
+    "Swift Guad",
+    "Eech"
+   ],
+   "album": "BOR2RLINE",
+   "year": 2023,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27339d5507d775655f08e3f930f",
+   "preview": "https://p.scdn.co/mp3-preview/82d2e825505299f23902035737f1ecdd690792de?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 231933,
+   "isrc": "FRX852306070",
+   "popularity": 5
+  },
+  {
+   "id": "spotify:track:5Jigbkdz2GpJ9rybUtIqWp",
+   "title": "Au summum",
+   "displayTitle": "Au summum",
+   "artists": [
+    "113"
+   ],
+   "album": "113 dans l'urgence",
+   "year": 2003,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c940f28d90968cb2dcc7cedb",
+   "preview": "https://p.scdn.co/mp3-preview/7a3a928ec935cb28662370ede3eab957af1cdec0?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 291226,
+   "isrc": "FRZ080300035",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:7Mj9wSDVRnMICFd5RLqepP",
+   "title": "Me Revoilà (avec Jacky Brown)",
+   "displayTitle": "Me Revoilà (avec Jacky Brown)",
+   "artists": [
+    "Diam's",
+    "Jacky Brown"
+   ],
+   "album": "Dans Ma Bulle",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730c945348847382dde8622c17",
+   "preview": "https://p.scdn.co/mp3-preview/2c5076c36b59931689239afb33df1e4852aa8bed?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 286346,
+   "isrc": "FRZ110500433",
    "popularity": 35
   },
   {
-   "id": "spotify:track:4psJWxcTTXdW05ncFPwAfR",
-   "title": "Le monde de demain",
-   "displayTitle": "Le monde de demain",
+   "id": "spotify:track:3mgFUpTSGwwyZL11YTu8cw",
+   "title": "Respect (feat. Vinia Mojica)",
+   "displayTitle": "Respect",
    "artists": [
-    "Suprême NTM"
+    "Alliance Ethnik",
+    "Vinia Mojica"
    ],
-   "album": "Authentik (25 ans Deluxe)",
-   "year": 1991,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2737b5e39eda1b2b15b462a1b56",
-   "preview": "https://p.scdn.co/mp3-preview/cbdce32e5342501c64bc177538227e7f0003401a?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 238626,
-   "isrc": "FRZ089000220",
-   "popularity": 36,
-   "annee_corrigee": 1990
+   "album": "Simple et funky (Edition Deluxe)",
+   "year": 1995,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f05438406a5201bb8cedba3b",
+   "preview": "https://p.scdn.co/mp3-preview/2f109e0eab33fde38e65783fab5e58a6f689d27d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 274533,
+   "isrc": "FRZ119511392",
+   "popularity": 54
   },
   {
-   "id": "spotify:track:0vIDmQVcdN5xoKXCTzTciu",
-   "title": "L'ombre sur la mesure",
-   "displayTitle": "L'ombre sur la mesure",
+   "id": "spotify:track:0C9qil6cXEEJ8AzrMUEHv6",
+   "title": "Confessions Nocturnes",
+   "displayTitle": "Confessions Nocturnes",
    "artists": [
-    "La Rumeur"
+    "Diam's",
+    "Vitaa"
    ],
-   "album": "L'ombre sur la mesure",
-   "year": 2002,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273a830a9d93f7603c3cbdbe672",
-   "preview": "https://p.scdn.co/mp3-preview/4db5b036b25540c7452ed825b9ca7f561c07b7f0?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 198613,
-   "isrc": "FRZ110100683",
+   "album": "Dans Ma Bulle",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730c945348847382dde8622c17",
+   "preview": "https://p.scdn.co/mp3-preview/002fde09bf14212b55534a3b8aeb5d3283dd180b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 360120,
+   "isrc": "FRZ110500399",
+   "popularity": 63
+  },
+  {
+   "id": "spotify:track:5UzeEdYpIwLOtUnnrPk7qD",
+   "title": "79 à 97",
+   "displayTitle": "79 à 97",
+   "artists": [
+    "Passi",
+    "JMI SISSOKO",
+    "Jacky Brown"
+   ],
+   "album": "Les tentations",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27358c6170dd6620f205d7ac206",
+   "preview": "https://p.scdn.co/mp3-preview/1537bb0ede6028f2eae080dd03e3a6083f07c28e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 281603,
+   "isrc": "FRV649700001",
+   "popularity": 47
+  },
+  {
+   "id": "spotify:track:00X2yv2vrtritPt2CZnUTZ",
+   "title": "Bené",
+   "displayTitle": "Bené",
+   "artists": [
+    "PNL"
+   ],
+   "album": "Dans la légende",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273034f85da463faf79527d1fe0",
+   "preview": "https://p.scdn.co/mp3-preview/ff8f30ba5fcab474a5da12d8953737a1c3783d75?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 190066,
+   "isrc": "FR0U91601096",
+   "popularity": 71
+  },
+  {
+   "id": "spotify:track:2iC595GPZjt28Ubpq3lLWE",
+   "title": "Le Duc de Boulogne",
+   "displayTitle": "Le Duc de Boulogne",
+   "artists": [
+    "Booba"
+   ],
+   "album": "Ouest Side",
+   "year": 2006,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730629318fc3855cd75c5664b2",
+   "preview": "https://p.scdn.co/mp3-preview/f45f6c8f3393389d52dd9bb8da40c027d7ce0922?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 218666,
+   "isrc": "FR8R60580020",
+   "popularity": 48
+  },
+  {
+   "id": "spotify:track:6gw8l2Kc2WpVcxgC0BiZ3y",
+   "title": "Gloire à la reine",
+   "displayTitle": "Gloire à la reine",
+   "artists": [
+    "Furax Barbarossa"
+   ],
+   "album": "Libérable",
+   "year": 2023,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27324c3ecfb7a81c7b66c4d3e05",
+   "preview": "https://p.scdn.co/mp3-preview/c4ea463a3b0fb2fb06d7c991c6e4393a045930d2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 208586,
+   "isrc": "TCAHB2318331",
+   "popularity": 35
+  },
+  {
+   "id": "spotify:track:4FR38aBvNOaGrIl2qMEVxi",
+   "title": "Je porte plainte",
+   "displayTitle": "Je porte plainte",
+   "artists": [
+    "Tunisiano"
+   ],
+   "album": "Le regard des gens (Edition Deluxe)",
+   "year": 2008,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f1a477cfe6f0df8005bfa746",
+   "preview": "https://p.scdn.co/mp3-preview/6a1c8714b5bce6580cccf191ed2dfa5d05ba775c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 269293,
+   "isrc": "FR29U0700380",
+   "popularity": 44
+  },
+  {
+   "id": "spotify:track:3RNNhBXsiSvg6fH6QOj0fx",
+   "title": "Ménélik",
+   "displayTitle": "Ménélik",
+   "artists": [
+    "Demi Portion",
+    "Itam"
+   ],
+   "album": "Poids plume",
+   "year": 2024,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e79f7b7ec8488238d2e7810a",
+   "preview": "https://p.scdn.co/mp3-preview/5e1274b7ec439f470629ef91de6183d5d1002813?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 192400,
+   "isrc": "DGA0P2360467",
+   "popularity": 15
+  },
+  {
+   "id": "spotify:track:5rGR9ZkYOl19nq66PVaY84",
+   "title": "Mémoire",
+   "displayTitle": "Mémoire",
+   "artists": [
+    "Demi Portion",
+    "Furax Barbarossa",
+    "Mehsah"
+   ],
+   "album": "Poids plume",
+   "year": 2024,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e79f7b7ec8488238d2e7810a",
+   "preview": "https://p.scdn.co/mp3-preview/b664eb90889305bddb8536d251885f63b504008b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 184596,
+   "isrc": "DGA0P2360466",
+   "popularity": 31
+  },
+  {
+   "id": "spotify:track:3kKalceD8teCndyyE3Gh7M",
+   "title": "22h22",
+   "displayTitle": "22h22",
+   "artists": [
+    "YG Pablo",
+    "Sofiane Pamart",
+    "Josman"
+   ],
+   "album": "DIAMOND TEARS",
+   "year": 2023,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e5504f03517a59925b6ccae1",
+   "preview": "https://p.scdn.co/mp3-preview/9c06e950f467050f4d99c9e80a56568893b6fa68?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 191066,
+   "isrc": "FR9W12312702",
+   "popularity": 56
+  },
+  {
+   "id": "spotify:track:0dlSTSgnQQoe6xJA5cO0IM",
+   "title": "Ayo Mba",
+   "displayTitle": "Ayo Mba",
+   "artists": [
+    "Yamê"
+   ],
+   "album": "ELOWI",
+   "year": 2023,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273187be6515ab459925bef5d03",
+   "preview": "https://p.scdn.co/mp3-preview/8067470045557419e6894fd5efafa54f1b2e11b4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 207586,
+   "isrc": "FRPZ92338820",
+   "popularity": 50
+  },
+  {
+   "id": "spotify:track:424utU9OlUcB7j2LRU9l6f",
+   "title": "Bécane",
+   "displayTitle": "Bécane",
+   "artists": [
+    "Yamê"
+   ],
+   "album": "ELOWI",
+   "year": 2023,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273187be6515ab459925bef5d03",
+   "preview": "https://p.scdn.co/mp3-preview/628b6dd58a51e5255f90276214f7c3607cd2a941?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 183120,
+   "isrc": "FRPZ92321830",
+   "popularity": 43
+  },
+  {
+   "id": "spotify:track:3GGyzt5MUaGXFDPcBKVAfe",
+   "title": "Millénaire",
+   "displayTitle": "Millénaire",
+   "artists": [
+    "One Shot"
+   ],
+   "album": "Un Signe Du Temps",
+   "year": 2001,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736738ab6a4bc362e384435fff",
+   "preview": "https://p.scdn.co/mp3-preview/9131279cff72f5572a9af1624df7543dee33ab5d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 233266,
+   "isrc": "FRY680006010",
+   "popularity": 53
+  },
+  {
+   "id": "spotify:track:18AgQ8ntZmrEe7ENxrAnhP",
+   "title": "3 lettres",
+   "displayTitle": "3 lettres",
+   "artists": [
+    "Will LCK",
+    "Kanaye",
+    "Mehsah"
+   ],
+   "album": "3 lettres",
+   "year": 2024,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273815513c5122a8a3360c52a36",
+   "preview": "https://p.scdn.co/mp3-preview/ebfceb85c01a3126fda3284786c70f0d44d9906b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 185033,
+   "isrc": "FRX852409111",
+   "popularity": 32
+  },
+  {
+   "id": "spotify:track:4DbosJ6sBVGSjDNlUqB1se",
+   "title": "LE NOM DU PÈRE",
+   "displayTitle": "LE NOM DU PÈRE",
+   "artists": [
+    "Relo",
+    "Furax Barbarossa",
+    "Shurik’n",
+    "Deejay Venum",
+    "Sako (Chiens de Paille)"
+   ],
+   "album": "DIEU MERCI ENCORE (Réédition)",
+   "year": 2024,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c62a30f258ae7909ce05a754",
+   "preview": "https://p.scdn.co/mp3-preview/23beffeb25343d8f7acccf114f321123df189f68?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 294648,
+   "isrc": "FRR642400490",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:2IjCOvzLad1YgzHwVrSGd2",
+   "title": "Croisades",
+   "displayTitle": "Croisades",
+   "artists": [
+    "Furax Barbarossa"
+   ],
+   "album": "En bas de l'échelle (Réédition arrangée)",
+   "year": 2015,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ac707bb9f2569b01d273a7d6",
+   "preview": "https://p.scdn.co/mp3-preview/a30b9cc7a4e7098ce61cf203d52861845bba724b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 377866,
+   "isrc": "FR8GV1719370",
+   "popularity": 20
+  },
+  {
+   "id": "spotify:track:4L0Iwsk1s8cbdBcEgdm8K5",
+   "title": "Feu de bois",
+   "displayTitle": "Feu de bois",
+   "artists": [
+    "Damso"
+   ],
+   "album": "Lithopédion",
+   "year": 2018,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27327b75c8f94720797618b890a",
+   "preview": "https://p.scdn.co/mp3-preview/cf37cd0007308dd1b0e86e87ee67feef73d485f9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 183306,
+   "isrc": "FRUM71801224",
+   "popularity": 69
+  },
+  {
+   "id": "spotify:track:76n2nry4TxtM3OTWpjcGC8",
+   "title": "Así es la vida",
+   "displayTitle": "Así es la vida",
+   "artists": [
+    "Dooz Kawa",
+    "Euphonik",
+    "Swift Guad"
+   ],
+   "album": "Vol de Nuit",
+   "year": 2024,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c55ad05cfc7325f836adaf64",
+   "preview": "https://p.scdn.co/mp3-preview/8ce626e2da34370345c83a3f42046b58408b719c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 232680,
+   "isrc": "FR5R02400766",
+   "popularity": 31
+  },
+  {
+   "id": "spotify:track:53h5g0u1yo5xQ7be1HAwC8",
+   "title": "Bizarre",
+   "displayTitle": "Bizarre",
+   "artists": [
+    "Yamê"
+   ],
+   "album": "ÉBĒM",
+   "year": 2025,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273153d9113264fb55b034f959c",
+   "preview": "https://p.scdn.co/mp3-preview/f2e4038e4117c30884a970bbc0f8b6d3890cb66b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 207306,
+   "isrc": "FREN42500060",
    "popularity": 37
   },
   {
-   "id": "spotify:track:7EObjNyHzq9xSvg3M7nGdN",
-   "title": "Face aux passions (feat. Keny Arkana & L'Algérino)",
-   "displayTitle": "Face aux passions",
+   "id": "spotify:track:5lJz9JzAbHALrtIJfGzu9a",
+   "title": "Trouve l’arme",
+   "displayTitle": "Trouve l’arme",
    "artists": [
-    "Imhotep",
-    "Keny Arkana",
-    "L'Algérino"
+    "Typhee"
    ],
-   "album": "Chroniques de Mars (Volume 2)",
-   "year": 2007,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2739153d8b12cbe36ea0ac72f10",
-   "preview": "https://p.scdn.co/mp3-preview/dcf6ac79fd3093c3d6f764b432eb053f9dedf498?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 282960,
-   "isrc": "FRZ050700278",
-   "popularity": 26
+   "album": "Vega",
+   "year": 2026,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273626e4e851963209e10bd06e3",
+   "preview": "https://p.scdn.co/mp3-preview/8753fb7fc66d40b2d9e2900a4bbe48b0d4f38a0e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 173608,
+   "isrc": "FR2MX2600560",
+   "popularity": 45
   },
   {
-   "id": "spotify:track:0T9QjpMwWYcsi9WyCjlJe6",
-   "title": "Pour toi le beur",
-   "displayTitle": "Pour toi le beur",
+   "id": "spotify:track:0B5qzEhmAF8TqGiY68eVOf",
+   "title": "Les monstres",
+   "displayTitle": "Les monstres",
    "artists": [
-    "Lionel D"
+    "Dooz Kawa",
+    "Demi Portion"
    ],
-   "album": "Y'a pas de problème",
-   "year": 1990,
-   "cover": "https://i.scdn.co/image/ab67616d0000b273ecfb5e96acc094bd9ec7afce",
-   "preview": "https://p.scdn.co/mp3-preview/219b3d182a479c78e927fec0d984e12e69685bf6?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 334640,
-   "isrc": "FRZ081900236",
-   "popularity": 29
+   "album": "Vol de Nuit",
+   "year": 2024,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c55ad05cfc7325f836adaf64",
+   "preview": "https://p.scdn.co/mp3-preview/3b0711297b117c58d15173a5893eb270dbefde76?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 181680,
+   "isrc": "FR5R02400765",
+   "popularity": 32
   },
   {
-   "id": "spotify:track:0VHpIkbqZPnIKfUqEz0HdB",
-   "title": "Jimmy Punchline",
-   "displayTitle": "Jimmy Punchline",
+   "id": "spotify:track:6oPyFMWpT0oDeShTjcneDK",
+   "title": "Légendaire",
+   "displayTitle": "Légendaire",
    "artists": [
-    "Orelsan"
+    "Le classico organisé",
+    "Jul",
+    "SCH",
+    "Rim'K",
+    "Soprano",
+    "Oxmo Puccino",
+    "Lino",
+    "R.E.D.K.",
+    "Calbo"
    ],
-   "album": "Perdu d'avance",
-   "year": 2009,
-   "cover": "https://i.scdn.co/image/ab67616d0000b2732abe5a5c92fcdca5d1ef9ce7",
-   "preview": "https://p.scdn.co/mp3-preview/60a882a727c5c14c7ec4059b51d464085603cd74?cid=9950ac751e34487dbbe027c4fd7f8e99",
-   "durationMs": 246265,
-   "isrc": "FR6F30900170",
-   "popularity": 51
+   "album": "Le classico organisé",
+   "year": 2021,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27395e2527023061d088736ed3d",
+   "preview": "https://p.scdn.co/mp3-preview/efc8af90ed248f8fabffbc846dae1eb8d3eb88cc?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 294173,
+   "isrc": "FRX762125242",
+   "popularity": 42
+  },
+  {
+   "id": "spotify:track:5KxA1UhOvAjlxHRIK716wY",
+   "title": "Lune 300",
+   "displayTitle": "Lune 300",
+   "artists": [
+    "L'Hexaler",
+    "Jeff Le Nerf",
+    "Templar",
+    "Aka Seul Two",
+    "Tupan",
+    "Abrazif",
+    "P-Pito",
+    "Sakage",
+    "Relo",
+    "Demi Portion",
+    "Sentin’l",
+    "Faf la rage",
+    "Boss One",
+    "Sear lui meme",
+    "Nozey",
+    "Faya",
+    "K-otik",
+    "Fak",
+    "Tekilla",
+    "El Gaouli"
+   ],
+   "album": "Croissant de lune",
+   "year": 2023,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ccb4bd8b15f911c7ec63a871",
+   "preview": "https://p.scdn.co/mp3-preview/11909f97ef3dcad6f9c80f4121f5aab7f69412fe?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 513417,
+   "isrc": "BE6MN2300019",
+   "popularity": 31
   }
  ]
 }
