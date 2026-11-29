@@ -170,7 +170,8 @@
    "preview": "https://p.scdn.co/mp3-preview/06108c447e27bea0c23e6be0c0121729f672dd58?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 294866,
    "isrc": "FR6V80002262",
-   "popularity": 30
+   "popularity": 30,
+   "annee_corrigee": 2001
   },
   {
    "id": "spotify:track:0t4J6vsfIb5wtYcSdht9yy",
@@ -200,7 +201,8 @@
    "preview": "https://p.scdn.co/mp3-preview/60ec6abd9c1c713e08f76104022b1f04cc9aaeb9?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 267240,
    "isrc": "FRY689310074",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 1993
   },
   {
    "id": "spotify:track:0fISZf2T8OpQvKxveIydfK",
@@ -215,7 +217,8 @@
    "preview": "https://p.scdn.co/mp3-preview/5c34e50dfeb73ed93850e3f9fe97bb03d1c7e8a7?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 220480,
    "isrc": "FRZ089801010",
-   "popularity": 16
+   "popularity": 16,
+   "annee_corrigee": 1998
   },
   {
    "id": "spotify:track:2dE3AXX2V8ceRiHJ4ykekk",
@@ -505,7 +508,8 @@
    "preview": "https://p.scdn.co/mp3-preview/8073e8aefd763694c400ff85a2f2440268731b87?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 350400,
    "isrc": "FR5U21101025",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 2010
   },
   {
    "id": "spotify:track:3SbsMN6BW4vM6AyuhVcfBM",
@@ -535,7 +539,8 @@
    "preview": "https://p.scdn.co/mp3-preview/ebfab62ae07ac059033a7d0dc449a15b92162969?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 176880,
    "isrc": "FR0U91000067",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 2008
   },
   {
    "id": "spotify:track:5LHKNYV7QdGoipgBAfW4PX",
@@ -668,7 +673,8 @@
    "preview": "https://p.scdn.co/mp3-preview/1bf8014ac5823fc31c752e72881be95a79de50ea?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 311840,
    "isrc": "FR6V81314720",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 1999
   },
   {
    "id": "spotify:track:6CMPyllTvT7MrlSNpSQBRm",
@@ -684,7 +690,8 @@
    "preview": "https://p.scdn.co/mp3-preview/2373fdc4981ae478ca4fa6b4c271021aafd219c2?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 276706,
    "isrc": "FR6F31234440",
-   "popularity": 45
+   "popularity": 45,
+   "annee_corrigee": 1999
   },
   {
    "id": "spotify:track:0nk1OmIi3oGHoOAQloHcwu",
@@ -699,7 +706,8 @@
    "preview": "https://p.scdn.co/mp3-preview/49db596942589119ee7fb88209bc5527cda7a96a?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 329800,
    "isrc": "FR6V81314731",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 2001
   },
   {
    "id": "spotify:track:4CQ7pfkrjDnOIGtWbrED3V",
@@ -747,7 +755,8 @@
    "preview": "https://p.scdn.co/mp3-preview/b2f53b1d447b04f0033b27a54fc9eaab12c286a1?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 281533,
    "isrc": "FRZ111001097",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 2010
   },
   {
    "id": "spotify:track:3XHt9uqqj5pmykYajQDJH4",
@@ -762,7 +771,8 @@
    "preview": "https://p.scdn.co/mp3-preview/ef3235e286e9e5a9f6cabcd5d620bd038d78ba3a?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 252440,
    "isrc": "FR6F31234210",
-   "popularity": 21
+   "popularity": 21,
+   "annee_corrigee": 2004
   },
   {
    "id": "spotify:track:56jLkunjfRBLTyerPw1jhH",
@@ -777,7 +787,8 @@
    "preview": "https://p.scdn.co/mp3-preview/22c2f40fd962b7ef9be36809789cc5c0c5096623?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 246640,
    "isrc": "FR29U0000030",
-   "popularity": 30
+   "popularity": 30,
+   "annee_corrigee": 2000
   },
   {
    "id": "spotify:track:1JxlvmHubUNOMYhF51WOQU",
@@ -792,7 +803,8 @@
    "preview": "https://p.scdn.co/mp3-preview/e4f0a90dafeefdaa68e4ac0b6fe9f0bedee9b3be?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 303333,
    "isrc": "FR29U0300012",
-   "popularity": 31
+   "popularity": 31,
+   "annee_corrigee": 2003
   },
   {
    "id": "spotify:track:2aZIupjUsoHo7NKlg8Fhro",
@@ -823,7 +835,8 @@
    "preview": "https://p.scdn.co/mp3-preview/5e9a272364e0d9db60b021a0da6d257cd8362b84?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 276440,
    "isrc": "FRY689510006",
-   "popularity": 16
+   "popularity": 16,
+   "annee_corrigee": 1995
   },
   {
    "id": "spotify:track:6D1BFB63wTQzNXAh2hut0U",
@@ -854,7 +867,8 @@
    "preview": "https://p.scdn.co/mp3-preview/00cd8d5887ea4c322695bcca5ef7af6e9e9609fc?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 540466,
    "isrc": "FRY689700620",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 1997
   },
   {
    "id": "spotify:track:4G01edX97eZlCmEbYewboU",
@@ -900,7 +914,8 @@
    "preview": "https://p.scdn.co/mp3-preview/cfe5030a83e9bf626358068c23b6307527da6670?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 321967,
    "isrc": "FR6V80841318",
-   "popularity": 8
+   "popularity": 8,
+   "annee_corrigee": 2008
   },
   {
    "id": "spotify:track:1yakLiNCGuUe1EgIHSFiva",
@@ -915,7 +930,8 @@
    "preview": "https://p.scdn.co/mp3-preview/aa460403f519aa46742a51c6653833988a8fe6e8?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 237120,
    "isrc": "FR6V80924238",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 2006
   },
   {
    "id": "spotify:track:6GmjEkiJGS5kiWrVfqKaLU",
@@ -945,7 +961,8 @@
    "preview": "https://p.scdn.co/mp3-preview/2374e0a187082abbbd07b5ebd069c20853355b1b?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 157467,
    "isrc": "FR6V80951884",
-   "popularity": 30
+   "popularity": 30,
+   "annee_corrigee": 2005
   },
   {
    "id": "spotify:track:2Q8ILlRo4I7iFWpHbTjVnB",
@@ -1014,7 +1031,8 @@
    "preview": "https://p.scdn.co/mp3-preview/674a210b0de55c07b94b993a725f4cf967ac7f29?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 156169,
    "isrc": "FR9W11413258",
-   "popularity": 15
+   "popularity": 15,
+   "annee_corrigee": 2012
   },
   {
    "id": "spotify:track:2jqSdEo7mRu7yYamQilkQ8",
@@ -1076,7 +1094,8 @@
    "preview": "https://p.scdn.co/mp3-preview/6c6479411f0660a7f6d66fcd1e6dd677f46a6acc?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 220280,
    "isrc": "FR17T0000090",
-   "popularity": 17
+   "popularity": 17,
+   "annee_corrigee": 2000
   },
   {
    "id": "spotify:track:6N3X1xtvpHISuanHELzgLi",
@@ -1188,7 +1207,8 @@
    "preview": "https://p.scdn.co/mp3-preview/ae1b6061eacd376528720b796179a5a5104045c9?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 274823,
    "isrc": "FRPET1500550",
-   "popularity": 30
+   "popularity": 30,
+   "annee_corrigee": 2012
   },
   {
    "id": "spotify:track:5kpqjjwrI3GIVR2qMBqr3D",
@@ -1266,7 +1286,8 @@
    "preview": "https://p.scdn.co/mp3-preview/41bbdfaf811486fda08c46673df4864054e52a2a?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 228306,
    "isrc": "FRZ111001090",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 2010
   },
   {
    "id": "spotify:track:5EQC1jTWrQyE8KvCItcdfc",
@@ -1296,7 +1317,8 @@
    "preview": "https://p.scdn.co/mp3-preview/0658ff8c554f16a786ed56eecad3ae364055a476?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 98809,
    "isrc": "FRPET1500400",
-   "popularity": 45
+   "popularity": 45,
+   "annee_corrigee": 2012
   },
   {
    "id": "spotify:track:5BPQH2bD2mNNXgvrtQS5zO",
@@ -1557,7 +1579,8 @@
    "preview": "https://p.scdn.co/mp3-preview/dfbb4145ae616b086e9fb9ef3855418bc95e2d09?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 218175,
    "isrc": "FR6V80989038",
-   "popularity": 3
+   "popularity": 3,
+   "annee_corrigee": 2001
   },
   {
    "id": "spotify:track:6Qku7tQdLiYsh31kFbTtId",
@@ -1602,7 +1625,8 @@
    "preview": "https://p.scdn.co/mp3-preview/db89e4b4ff4e4e3eb0f46384f73872136c8295d2?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 228320,
    "isrc": "FRZ180200022",
-   "popularity": 14
+   "popularity": 14,
+   "annee_corrigee": 2002
   },
   {
    "id": "spotify:track:7sIo6PV0QhGdla38aeWFaK",
@@ -1620,7 +1644,8 @@
    "preview": "https://p.scdn.co/mp3-preview/85acc35004bb5c1519ab0ae688a924aa8651d03b?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 292000,
    "isrc": "FR6V80258143",
-   "popularity": 43
+   "popularity": 43,
+   "annee_corrigee": 1998
   },
   {
    "id": "spotify:track:2GNBYQiy8RbcA2hPWueQjs",
@@ -1635,7 +1660,8 @@
    "preview": "https://p.scdn.co/mp3-preview/97851a4d421f3ba4161053fd23f3c7d738f9e31b?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 303600,
    "isrc": "FRZ180100002",
-   "popularity": 16
+   "popularity": 16,
+   "annee_corrigee": 2001
   },
   {
    "id": "spotify:track:2oQWf24UUoGVdvBlzBTstR",
@@ -1650,7 +1676,8 @@
    "preview": "https://p.scdn.co/mp3-preview/8aeb03df608296297595ef749a5f9362a5c49916?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 246426,
    "isrc": "FR29U0000120",
-   "popularity": 22
+   "popularity": 22,
+   "annee_corrigee": 2001
   },
   {
    "id": "spotify:track:4MFIHAhEJVxcPfZ9uNObUm",
@@ -1680,7 +1707,8 @@
    "preview": "https://p.scdn.co/mp3-preview/d1b29fb21597ec18222921acc9e9e750a2001884?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 203320,
    "isrc": "FR6V80304771",
-   "popularity": 12
+   "popularity": 12,
+   "annee_corrigee": 2003
   },
   {
    "id": "spotify:track:2oBs7JdJwrHcUftaCNjs8Q",
@@ -1696,7 +1724,8 @@
    "preview": "https://p.scdn.co/mp3-preview/e71fa43e77455ecc1aeffc00060413fa2359bf4a?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 260826,
    "isrc": "FR6V81843926",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 2000
   },
   {
    "id": "spotify:track:7E79j7GW10SavKPcTaglkM",
@@ -1712,7 +1741,8 @@
    "preview": "https://p.scdn.co/mp3-preview/342377b0412227c9764803615fcf313ebafc8cc0?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 246800,
    "isrc": "FR6V81502679",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 1999
   },
   {
    "id": "spotify:track:62hSNpjX8Sbym7zku3O69r",
@@ -2447,7 +2477,8 @@
    "preview": "https://p.scdn.co/mp3-preview/223ceabc53870e38d4e358464d4a9a26e220791c?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 278152,
    "isrc": "FR6V80951878",
-   "popularity": 34
+   "popularity": 34,
+   "annee_corrigee": 2005
   },
   {
    "id": "spotify:track:7jpLgxyW8XRrDXl33FJHa8",
@@ -2632,7 +2663,8 @@
    "preview": "https://p.scdn.co/mp3-preview/fd10d02f061341a10ee9912de7e6341e7af868cf?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 202960,
    "isrc": "FR6V80371609",
-   "popularity": 39
+   "popularity": 39,
+   "annee_corrigee": 1999
   },
   {
    "id": "spotify:track:5ZRS9cj8wJ9tpWugkkPltY",
@@ -2783,7 +2815,8 @@
    "preview": "https://p.scdn.co/mp3-preview/aa22c6eb5d7314339bcb0aac83c8126562762532?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 217066,
    "isrc": "FR6P10601820",
-   "popularity": 10
+   "popularity": 10,
+   "annee_corrigee": 2006
   },
   {
    "id": "spotify:track:3CX0F5pBiDp4TsaTwqnx1K",
@@ -2854,7 +2887,8 @@
    "preview": "https://p.scdn.co/mp3-preview/aa572fd6af0edb8575534e60cd2aa0d6504b3c3b?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 248346,
    "isrc": "FR8GV1832100",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 2017
   },
   {
    "id": "spotify:track:5egr4ahdeddVLQyxMketNk",
@@ -3182,7 +3216,8 @@
    "preview": "https://p.scdn.co/mp3-preview/ad24478845959b95b98c5488bdaec31b311f5e00?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 388026,
    "isrc": "FR6V81314713",
-   "popularity": 0
+   "popularity": 0,
+   "annee_corrigee": 1995
   },
   {
    "id": "spotify:track:4S0LWtzCfV9RXo8T0F0lcu",
@@ -3215,7 +3250,8 @@
    "preview": "https://p.scdn.co/mp3-preview/7e0e0fd333a7023248d422f5dcba3436076cf843?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 311000,
    "isrc": "FR8GV1729150",
-   "popularity": 19
+   "popularity": 19,
+   "annee_corrigee": 2015
   },
   {
    "id": "spotify:track:73MblwNoMVnszKbtthVBYp",
@@ -3266,7 +3302,8 @@
    "preview": "https://p.scdn.co/mp3-preview/60bdca3af76f1431dc2691e54402a1883e6a4228?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 272066,
    "isrc": "FRZ080802230",
-   "popularity": 46
+   "popularity": 46,
+   "annee_corrigee": 2008
   },
   {
    "id": "spotify:track:1jVjs2dvohgYRyZVcJ1Omp",
@@ -3298,7 +3335,8 @@
    "preview": "https://p.scdn.co/mp3-preview/af25cb8561de14a1cbdcf5bb9a01abfa1edecefd?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 279176,
    "isrc": "FRPET1500540",
-   "popularity": 25
+   "popularity": 25,
+   "annee_corrigee": 2012
   },
   {
    "id": "spotify:track:1DxXY6LG6rs5NWWrT2tmnR",
@@ -3896,7 +3934,8 @@
    "preview": "https://p.scdn.co/mp3-preview/5e1274b7ec439f470629ef91de6183d5d1002813?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 192400,
    "isrc": "DGA0P2360467",
-   "popularity": 15
+   "popularity": 15,
+   "annee_corrigee": 2023
   },
   {
    "id": "spotify:track:5rGR9ZkYOl19nq66PVaY84",
@@ -3913,7 +3952,8 @@
    "preview": "https://p.scdn.co/mp3-preview/b664eb90889305bddb8536d251885f63b504008b?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 184596,
    "isrc": "DGA0P2360466",
-   "popularity": 31
+   "popularity": 31,
+   "annee_corrigee": 2023
   },
   {
    "id": "spotify:track:3kKalceD8teCndyyE3Gh7M",
@@ -3975,7 +4015,8 @@
    "preview": "https://p.scdn.co/mp3-preview/9131279cff72f5572a9af1624df7543dee33ab5d?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 233266,
    "isrc": "FRY680006010",
-   "popularity": 53
+   "popularity": 53,
+   "annee_corrigee": 2000
   },
   {
    "id": "spotify:track:18AgQ8ntZmrEe7ENxrAnhP",
@@ -4026,7 +4067,8 @@
    "preview": "https://p.scdn.co/mp3-preview/a30b9cc7a4e7098ce61cf203d52861845bba724b?cid=9950ac751e34487dbbe027c4fd7f8e99",
    "durationMs": 377866,
    "isrc": "FR8GV1719370",
-   "popularity": 20
+   "popularity": 20,
+   "annee_corrigee": 2008
   },
   {
    "id": "spotify:track:4L0Iwsk1s8cbdBcEgdm8K5",

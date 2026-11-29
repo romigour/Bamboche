@@ -76,6 +76,11 @@ test.each([
   ['Belsunce Breakdown', 2000],
   ['Dans la sono', 1997],
   ['Angela', 1999],
+  ['Je danse le Mia', 1993],
+  ['Pose ton Gun', 1998],
+  ['La colombe', 2004],
+  ['Animalement votre', 1999],
+  ['Toubab', 2005],
 ])('« rap-fr » : « %s » garde son année d’origine (%i)', (title, year) => {
   const t = playlistById('rap-fr')!.tracks.find((x) => x.displayTitle.startsWith(title))!;
   expect(shownYear(t)).toBe(year);
