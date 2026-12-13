@@ -8,7 +8,7 @@
   /** « Quelle musique ? » : choix de la playlist. */
   let { onback, onstart }: { onback: () => void; onstart: (playlistId: string) => void } = $props();
 
-  const SOON = ['Années 80'];
+  const SOON: string[] = [];
   let selected = $state(playlists[0].id);
   const decade = (years: (number | null)[]) => {
     const ys = years.filter((y): y is number => !!y);
@@ -30,7 +30,7 @@
       <span class="art"><Icon name="music" size={34} /></span>
       <span class="txt">
         <span class="name">{p.name}</span>
-        <span class="meta">{p.tracks.length} titres · {decade(p.tracks.map((t) => t.year))}</span>
+        <span class="meta">{p.tracks.length} titres · {decade(p.tracks.map((t) => t.annee_corrigee ?? t.year))}</span>
       </span>
       {#if p.id === selected}<span class="check"><Icon name="check" size={18} stroke={3.2} /></span>{/if}
     </button>

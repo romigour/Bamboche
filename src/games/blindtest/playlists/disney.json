@@ -1,0 +1,700 @@
+{
+ "id": "disney",
+ "name": "Disney",
+ "description": "Les chansons des films Disney en VF",
+ "color": "blindtest",
+ "tracks": [
+  {
+   "id": "spotify:track:4KjjXgEekMqrCD2tphOLNP",
+   "title": "L'histoire de la vie - De \"Le Roi Lion\"/Bande Originale Française du Film",
+   "displayTitle": "L'histoire de la vie (Le Roi Lion)",
+   "artists": [
+    "Debbie Davis"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/9a17d76fe4d3c3d0d5003650b11d8ae1df7035d3?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 238280,
+   "isrc": "USWD10524304",
+   "popularity": 30
+  },
+  {
+   "id": "spotify:track:6oPUEaJpEHRlhuLvdX6YwF",
+   "title": "Prince Ali - De \"Aladdin\"/Bande Originale Française du Film",
+   "displayTitle": "Prince Ali (Aladdin)",
+   "artists": [
+    "Richard Darbois"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1992,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/d98c26b70c5386bb7e92864fea1a7e0db850a653?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 171080,
+   "isrc": "USWD10525930",
+   "popularity": 32
+  },
+  {
+   "id": "spotify:track:2f4xm60XyV2SLy4fLhROmd",
+   "title": "Chanson Magique - De \"Cendrillon\"",
+   "displayTitle": "Chanson magique (Cendrillon)",
+   "artists": [
+    "Claude Chantal"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1950,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/13f8e13543b0449ddc53b5575eb4bfbb12fd2f8f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 229866,
+   "isrc": "USWD10526911",
+   "popularity": 39
+  },
+  {
+   "id": "spotify:track:7H3vN4DmP9DogJvwxA9oRp",
+   "title": "Sous l'océan - De \"La Petite Sirène\"/Bande Originale Française du Film",
+   "displayTitle": "Sous l'océan (La Petite Sirène)",
+   "artists": [
+    "Henri Salvador"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1989,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/e576acdcb462e7d7bc33a0e9d27c8970ec75adf6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 194293,
+   "isrc": "USWD10629607",
+   "popularity": 27
+  },
+  {
+   "id": "spotify:track:0angg3EaI9BA77mpAdYfFp",
+   "title": "Au Bout du Rêve - De \"La Princesse et la Grenouille\"/Bande Originale Française du Film",
+   "displayTitle": "Au bout du rêve (La Princesse et la Grenouille)",
+   "artists": [
+    "China Moses"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 2009,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/cd0c131d12be177a54125ea0cded4251fcd0ed7c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 144306,
+   "isrc": "USWD10937416",
+   "popularity": 24
+  },
+  {
+   "id": "spotify:track:6AtWEEXdy42fGf5Sjxineo",
+   "title": "Jamais Je N'avouerai - De \"Hercule\"/Bande Originale Française du Film",
+   "displayTitle": "Jamais je n'avouerai (Hercule)",
+   "artists": [
+    "Mimi Félixine",
+    "Assitan Dembele",
+    "Norma Ray",
+    "Jessica Parker",
+    "Debbie Davis"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/719a4b9b66d42ee42c4783fd297531addc43bc08?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 139146,
+   "isrc": "USWD10526089",
+   "popularity": 25
+  },
+  {
+   "id": "spotify:track:3hrlTxfyYD5IhzAFnbUDOw",
+   "title": "Où est la vraie vie? - De \"Raiponce\"/Bande Originale Française du Film",
+   "displayTitle": "Où est la vraie vie ? (Raiponce)",
+   "artists": [
+    "Maéva Méline"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 2010,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/fd40f3e883f97fa383ebce2c698fd1ee13c0e6db?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 152000,
+   "isrc": "USWD11055157",
+   "popularity": 25
+  },
+  {
+   "id": "spotify:track:76myzPFcsmPHQhp7pr2ptA",
+   "title": "L' air Du Vent - De \"Pocahontas, Une Légende Indienne\"/Bande Originale Française du Film",
+   "displayTitle": "L'air du vent (Pocahontas)",
+   "artists": [
+    "Laura Mayne"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1995,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/be41911d5a0c2923bf4d70b19a6aafc8054d4778?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 213333,
+   "isrc": "USWD10526239",
+   "popularity": 28
+  },
+  {
+   "id": "spotify:track:4wxRR2lnYeKF8oHVcvTvR0",
+   "title": "Ce rêve bleu - De \"Aladdin\"/Bande Originale Française du Film",
+   "displayTitle": "Ce rêve bleu (Aladdin)",
+   "artists": [
+    "Karine Costa",
+    "Paolo Domingo"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1992,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/dce2149ba87d004fe77efb79cbf4448059f6d795?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 160146,
+   "isrc": "USWD10526592",
+   "popularity": 28
+  },
+  {
+   "id": "spotify:track:542gKgCt46uHV2dyroGfRk",
+   "title": "Histoire éternelle - De \"La Belle et la Bête\"/Bande Originale Française du Film",
+   "displayTitle": "Histoire éternelle (La Belle et la Bête)",
+   "artists": [
+    "Lucie Dolene"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1991,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/e0a550792a73ff46d4e57d6daf479fd7c7caf016?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 164586,
+   "isrc": "USWD10526951",
+   "popularity": 25
+  },
+  {
+   "id": "spotify:track:4cBmOih7nNKp5THBYWN6dT",
+   "title": "Il en faut peu pour être heureux - De \"Le Livre de la Jungle\"/Bande Originale Française du Film",
+   "displayTitle": "Il en faut peu pour être heureux (Le Livre de la Jungle)",
+   "artists": [
+    "Pascal Bressy",
+    "Jean Stout"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1967,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/2a304098a4f342b7d60a62a5f2a3a0bbcb07c162?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 280466,
+   "isrc": "USWD10935834",
+   "popularity": 26
+  },
+  {
+   "id": "spotify:track:4XfPyb9qVMMN8rwEUE41Qg",
+   "title": "Je Voudrais Déjà être Roi - De \"Le Roi Lion\"/Bande Originale Française du Film",
+   "displayTitle": "Je voudrais déjà être roi (Le Roi Lion)",
+   "artists": [
+    "Dimitri Rougeul",
+    "Melinda Attia",
+    "Michel Prudhomme"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/b51cd9000941ff9dd4d042fa7725848ddbf56980?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 170520,
+   "isrc": "USWD10524305",
+   "popularity": 29
+  },
+  {
+   "id": "spotify:track:2Yw9wanpy9xBy67OjSQPKg",
+   "title": "Tout le monde veut devenir un cat - De \"Les Aristochats\" / Bande Originale Française du Film",
+   "displayTitle": "Tout le monde veut devenir un cat (Les Aristochats)",
+   "artists": [
+    "José Germain"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1970,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/f075534c32c4521642decc9423f6d3d493f2ff75?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 353080,
+   "isrc": "USWD10525941",
+   "popularity": 23
+  },
+  {
+   "id": "spotify:track:59F5fUIeqpfHK4DZ6i6y7G",
+   "title": "Je Suis Ton Ami - De \"Toy Story\"/Bande Originale Française du Film",
+   "displayTitle": "Je suis ton ami (Toy Story)",
+   "artists": [
+    "Charl Elie Couture"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1995,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/b42e922c396727628aa8f6511aafeae0e0ff7db4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 124533,
+   "isrc": "USWD10527973",
+   "popularity": 24
+  },
+  {
+   "id": "spotify:track:3JdR95CnxkVv6VRQUbQK8J",
+   "title": "Je suis ton meilleur ami - De \"Aladdin\"/Bande Originale Française du Film",
+   "displayTitle": "Je suis ton meilleur ami (Aladdin)",
+   "artists": [
+    "Richard Darbois"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1992,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/3843a9ed85e565aa4630436187f7453fcd2a06e4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 147760,
+   "isrc": "USWD10526414",
+   "popularity": 25
+  },
+  {
+   "id": "spotify:track:4lxlhbc0EY6MbfwRbbpDeA",
+   "title": "Heigh-Ho! - De \"Blanche Neige et les Septs Nains\"/Bande Originale Française du Film",
+   "displayTitle": "Heigh-Ho ! (Blanche-Neige et les Sept Nains)",
+   "artists": [
+    "Jean-Claude Donda",
+    "Gérard Rinaldi",
+    "Michel Mella",
+    "Bernard Alane",
+    "Jean-Loup Horwitz"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1937,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/bc55106e6dc3571291aa055f6c443fc5eb8a210b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 165200,
+   "isrc": "USWD10527874",
+   "popularity": 24
+  },
+  {
+   "id": "spotify:track:6083czS9O48XjvrvhODzZ5",
+   "title": "Belle nuit - De \"La Belle et le Clochard\"",
+   "displayTitle": "Belle nuit (La Belle et le Clochard)",
+   "artists": [
+    "Chœurs - La Belle et le Clochard"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1955,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/69618788b53c4abea75de8292a9f2d963f88d9cf?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 152400,
+   "isrc": "USWD10526419",
+   "popularity": 39
+  },
+  {
+   "id": "spotify:track:426Flq1Gh3xbd9uI3NDd6D",
+   "title": "L'amour brille sous les étoiles - De \"Le Roi Lion\"/Bande Originale Française du Film",
+   "displayTitle": "L'amour brille sous les étoiles (Le Roi Lion)",
+   "artists": [
+    "Emmanuel Curtil",
+    "Jean-Philippe Puymartin",
+    "Michel Elias",
+    "Maïdi Roth",
+    "Mimi Felinie"
+   ],
+   "album": "Disney: Les 50 Plus Belles Chansons (3 Vol.)",
+   "year": 2014,
+   "annee_corrigee": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273baa68d35d86c819914860434",
+   "preview": "https://p.scdn.co/mp3-preview/510cb4248d8c4e22fd6ac36e68382b87812131b0?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 176560,
+   "isrc": "USWD10524308",
+   "popularity": 24
+  },
+  {
+   "id": "spotify:track:16TPtk65LzaqSKtNoZvCNC",
+   "title": "Comme un homme",
+   "displayTitle": "Comme un homme (Mulan)",
+   "artists": [
+    "Patrick Fiori",
+    "Jose Garcia",
+    "Thierry Ragueneau",
+    "Pierre Francois Pistorio",
+    "Michel Vigné",
+    "Chorus - Mulan"
+   ],
+   "album": "Mulan Original Soundtrack",
+   "year": 2002,
+   "annee_corrigee": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d783f63d4825d1f616d7e156",
+   "preview": "https://p.scdn.co/mp3-preview/72dd4e0083ccde872b803b242467dd9fe864a696?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 201760,
+   "isrc": "USWD10526260",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:5ZYc1Zwqzvs53l8qrQQLHs",
+   "title": "De Zéro En Héros",
+   "displayTitle": "De zéro en héros (Hercule)",
+   "artists": [
+    "Mimi Félixine",
+    "Assitan Dembele",
+    "Norma Ray",
+    "Jessica Parker",
+    "Debbie Davis",
+    "Chorus"
+   ],
+   "album": "Hercules Original Soundtrack",
+   "year": 2002,
+   "annee_corrigee": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273968f9cadd9102361895b91e9",
+   "preview": "https://p.scdn.co/mp3-preview/5f50d941c5e2728b2521a43350bfeceec42c4887?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 140160,
+   "isrc": "USWD10526088",
+   "popularity": 54
+  },
+  {
+   "id": "spotify:track:0SaLO4BBaUdf4URMOrGeG6",
+   "title": "Soyez Prêtes",
+   "displayTitle": "Soyez prêtes (Le Roi Lion)",
+   "artists": [
+    "Jean Piat",
+    "Marie-Christine Darah",
+    "Michel Mella"
+   ],
+   "album": "The Lion King: Special Edition Original Soundtrack (French Version)",
+   "year": 2003,
+   "annee_corrigee": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27369113161c36fff0c82dc5fe0",
+   "preview": "https://p.scdn.co/mp3-preview/2b867425ada0a77d4e2610600acce88b4bafe6bf?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 219946,
+   "isrc": "USWD10524306",
+   "popularity": 48
+  },
+  {
+   "id": "spotify:track:1xE4tktV0FNIEsh7Tt4th7",
+   "title": "Embrasse-la",
+   "displayTitle": "Embrasse-la (La Petite Sirène)",
+   "artists": [
+    "Henri Salvador"
+   ],
+   "album": "La Magie De Disney",
+   "year": 2009,
+   "annee_corrigee": 1989,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27396db9432604cafc2d255da9c",
+   "preview": "https://p.scdn.co/mp3-preview/94e0f8f19e084dbcfb73351366eecb80bf3fc331?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 163840,
+   "isrc": "USWD10629611",
+   "popularity": 45
+  },
+  {
+   "id": "spotify:track:0honGFnWnGhXBj7Avc5OxZ",
+   "title": "Je Voudrais un Bonhomme de Neige - De \"La Reine des Neiges\"/Bande Originale Française",
+   "displayTitle": "Je voudrais un bonhomme de neige (La Reine des Neiges)",
+   "artists": [
+    "Coralie Thuilier",
+    "Issia Lorrain",
+    "Emmylou Homs"
+   ],
+   "album": "La Reine des Neiges (Bande Originale Française du Film)",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bc1684ff9b818ebdccd52427",
+   "preview": "https://p.scdn.co/mp3-preview/b37dacd4035fb0116c6d1d38834333da8ee3b128?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 206586,
+   "isrc": "USWD11366435",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:0BgBu6soMXaV74TnJc5elb",
+   "title": "Partir là-bas",
+   "displayTitle": "Partir là-bas (La Petite Sirène)",
+   "artists": [
+    "Claire Guyot"
+   ],
+   "album": "La Magie De Disney",
+   "year": 2009,
+   "annee_corrigee": 1989,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27396db9432604cafc2d255da9c",
+   "preview": "https://p.scdn.co/mp3-preview/2505bb6237041639dcc78a2fa0615484479d74a2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 195373,
+   "isrc": "USWD10629606",
+   "popularity": 45
+  },
+  {
+   "id": "spotify:track:1noNg85wzbtrn0LGotBkVK",
+   "title": "Des gammes et des arpèges",
+   "displayTitle": "Des gammes et des arpèges (Les Aristochats)",
+   "artists": [
+    "Cast - Aristocats"
+   ],
+   "album": "The Aristocats Original Soundtrack",
+   "year": 2002,
+   "annee_corrigee": 1970,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d7554d2b12d4260f9d0c96ee",
+   "preview": "https://p.scdn.co/mp3-preview/589200ce9ca16f5aa2a9e6011a1dabae8adb7138?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 103920,
+   "isrc": "USWD10525939",
+   "popularity": 49
+  },
+  {
+   "id": "spotify:track:3p0p3nyqF0dAXndMG7uIkQ",
+   "title": "Belle",
+   "displayTitle": "Belle (La Belle et la Bête)",
+   "artists": [
+    "Bénédicte Lecroard",
+    "Jean Claude Corbel",
+    "Francois Le Roux"
+   ],
+   "album": "Beauty And The Beast Original Soundtrack Special Edition",
+   "year": 2002,
+   "annee_corrigee": 1991,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27341148b9b126badb73a93dc8e",
+   "preview": "https://p.scdn.co/mp3-preview/7650ba0c6f0e0243cd7ac43371d612a33a0c42e5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 308640,
+   "isrc": "USWD10526944",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:6JeYEihWIUMPtvjIOVZkml",
+   "title": "Le Renouveau - De \"La Reine des Neiges\"/Bande Originale Française",
+   "displayTitle": "Le renouveau (La Reine des Neiges)",
+   "artists": [
+    "Emmylou Homs",
+    "Anaïs Delva"
+   ],
+   "album": "La Reine des Neiges (Bande Originale Française du Film / Edition Deluxe)",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f69de5c04b570961ca76d6f1",
+   "preview": "https://p.scdn.co/mp3-preview/fea9787c9ab9b8ffd3c6c1eb5e3776608c5dda8e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 224533,
+   "isrc": "USWD11366436",
+   "popularity": 41
+  },
+  {
+   "id": "spotify:track:62j7eQ0sw6abpz87MaCqX5",
+   "title": "Il Vit En Toi - He Lives In You",
+   "displayTitle": "Il vit en toi (Le Roi Lion 2)",
+   "artists": [
+    "François Mpondo"
+   ],
+   "album": "Le Roi Lion (Deluxe Collection - Lion King)",
+   "year": 2011,
+   "annee_corrigee": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27363ac0074287567ea482bd683",
+   "preview": "https://p.scdn.co/mp3-preview/a84ebed446567ff0be2c9a775a0dcfa57501e6e2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 184040,
+   "isrc": "USWD10423795",
+   "popularity": 50
+  },
+  {
+   "id": "spotify:track:72dPcAOz9LhCU8worolozP",
+   "title": "J’ai un rêve",
+   "displayTitle": "J'ai un rêve (Raiponce)",
+   "artists": [
+    "Emmanuel Dahl",
+    "Xavier Fagnon",
+    "David Krüger",
+    "Maéva Méline"
+   ],
+   "album": "Raiponce OST",
+   "year": 2010,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27364bb653d13e09a7437545783",
+   "preview": "https://p.scdn.co/mp3-preview/7ff6132d28af9fb96e1c33178a91277a8e8d6e4d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 192066,
+   "isrc": "USWD11055161",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:1QkUvAmhw9rF5bXzIavlsS",
+   "title": "L’Amour Est un Cadeau",
+   "displayTitle": "L'amour est un cadeau (La Reine des Neiges)",
+   "artists": [
+    "Guillaume Beaujolais",
+    "Emmylou Homs"
+   ],
+   "album": "La Reine des Neiges (Bande Originale Française du Film / Edition Deluxe)",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f69de5c04b570961ca76d6f1",
+   "preview": "https://p.scdn.co/mp3-preview/f98ed89e68c92bb017f4f82eaeb7c90bf9940423?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 124600,
+   "isrc": "USWD11366437",
+   "popularity": 26
+  },
+  {
+   "id": "spotify:track:4uTMszau2pl25o9yrAM9sf",
+   "title": "En Été",
+   "displayTitle": "En été (La Reine des Neiges)",
+   "artists": [
+    "Emmanuel Curtil"
+   ],
+   "album": "La Reine des Neiges (Bande Originale Française du Film / Edition Deluxe)",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f69de5c04b570961ca76d6f1",
+   "preview": "https://p.scdn.co/mp3-preview/7e58aadb3408224cca99e2a952496f078cb580f1?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 111200,
+   "isrc": "USWD11366440",
+   "popularity": 19
+  },
+  {
+   "id": "spotify:track:3gcCYTyBHp5b0lc71rxU5t",
+   "title": "C'est la Fête",
+   "displayTitle": "C'est la fête (La Belle et la Bête)",
+   "artists": [
+    "Daniel Beretta",
+    "Lucie Dolene"
+   ],
+   "album": "Beauty And The Beast Original Soundtrack Special Edition",
+   "year": 2002,
+   "annee_corrigee": 1991,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27341148b9b126badb73a93dc8e",
+   "preview": "https://p.scdn.co/mp3-preview/3782ee02a1f667ccc76fcc0058e7d1ea141ca553?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 224240,
+   "isrc": "USWD10526948",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3nDYsVPkvQub6mcq8dSPri",
+   "title": "À la file indienne",
+   "displayTitle": "À la file indienne (Peter Pan)",
+   "artists": [
+    "Chœurs - Peter Pan"
+   ],
+   "album": "Peter Pan Original Soundtrack (French Version)",
+   "year": 2002,
+   "annee_corrigee": 1953,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27366a5f709f77ca4dbd5f001de",
+   "preview": "https://p.scdn.co/mp3-preview/841ad72ae7d3d1cce3cba0d3382599bff99d8e52?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 102880,
+   "isrc": "USWD10423602",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4ZO3Mu6FEIoRLeHgJuHgjs",
+   "title": "Le bleu lumière",
+   "displayTitle": "Le bleu lumière (Vaiana)",
+   "artists": [
+    "Cerise Calixte"
+   ],
+   "album": "Vaiana - La Légende du Bout du Monde (Bande Originale Française du Film)",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273460fc9b0c79ed8ce87b5bcd6",
+   "preview": "https://p.scdn.co/mp3-preview/b0af42a8324dcc1a3178e133eee9fe75f8ddb229?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 164733,
+   "isrc": "USWD11677976",
+   "popularity": 59
+  },
+  {
+   "id": "spotify:track:180f6yuE1mPjD2hs5fdxLm",
+   "title": "Notre terre",
+   "displayTitle": "Notre terre (Vaiana)",
+   "artists": [
+    "Jean-Luc Guizonne",
+    "Méry Lanzafame",
+    "Alice Déry",
+    "Élisa Bardeau",
+    "Cerise Calixte",
+    "Johanne Garneau"
+   ],
+   "album": "Vaiana - La Légende du Bout du Monde (Bande Originale Française du Film)",
+   "year": 2016,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273460fc9b0c79ed8ce87b5bcd6",
+   "preview": "https://p.scdn.co/mp3-preview/cb3bf296179d59cbc9bac5bf2cb1d8e4734dfc4f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 212706,
+   "isrc": "USWD11677975",
+   "popularity": 53
+  },
+  {
+   "id": "spotify:track:5pqhqSdrxLXDZY9eeCAtSJ",
+   "title": "Libérée, Délivrée - De \"La Reine des Neiges\"/Bande Originale Française",
+   "displayTitle": "Libérée, délivrée (La Reine des Neiges)",
+   "artists": [
+    "Anaïs Delva"
+   ],
+   "album": "La Reine des Neiges (Bande Originale Française du Film)",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bc1684ff9b818ebdccd52427",
+   "preview": "https://p.scdn.co/mp3-preview/e21e98892945a6615d0b61a757f79bebcdbd9332?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 224040,
+   "isrc": "USWD11366438",
+   "popularity": 62
+  },
+  {
+   "id": "spotify:track:0xLn7sPM74iigWnF8w9t80",
+   "title": "Hakuna Matata",
+   "displayTitle": "Hakuna Matata (Le Roi Lion)",
+   "artists": [
+    "Dimitri Rougeul",
+    "Emmanuel Curtil",
+    "Jean-Philippe Puymartin",
+    "Michel Elias"
+   ],
+   "album": "The Lion King: Special Edition Original Soundtrack (French Version)",
+   "year": 2003,
+   "annee_corrigee": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27369113161c36fff0c82dc5fe0",
+   "preview": "https://p.scdn.co/mp3-preview/cc29302c846d4c14b2ed498b466925158c70f248?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 212800,
+   "isrc": "USWD10524296",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:1HDkxGw8sAfydklcW0lBsE",
+   "title": "Nul N’est Parfait",
+   "displayTitle": "Nul n'est parfait (La Reine des Neiges)",
+   "artists": [
+    "Cast - Frozen"
+   ],
+   "album": "La Reine des Neiges (Bande Originale Française du Film)",
+   "year": 2013,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bc1684ff9b818ebdccd52427",
+   "preview": "https://p.scdn.co/mp3-preview/11077d31a0dd13e3c474c7a5a9e2f31345bc4418?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 179026,
+   "isrc": "USWD11366442",
+   "popularity": 45
+  },
+  {
+   "id": "spotify:track:11Y4C0HbhIIJUK6TS9Jn9P",
+   "title": "Tendre Rêve",
+   "displayTitle": "Tendre rêve (Cendrillon)",
+   "artists": [
+    "The Cast Of 'Cinderella'"
+   ],
+   "album": "Cendrillon (Bande Originale Française du Film)",
+   "year": 2005,
+   "annee_corrigee": 1950,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2731300e80318fe2ec49fd9ed0e",
+   "preview": "https://p.scdn.co/mp3-preview/d78f3cf88767f6ab4708a3d569c3df6a6969d70b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 274826,
+   "isrc": "USWD10527512",
+   "popularity": 44
+  },
+  {
+   "id": "spotify:track:1v5cqJEwR8Nfvrst0qDVjd",
+   "title": "Un Poco Loco",
+   "displayTitle": "Un poco loco (Coco)",
+   "artists": [
+    "Andrea Santamaria",
+    "Damien Ferrette"
+   ],
+   "album": "Coco (Bande Originale Française du Film)",
+   "year": 2017,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273eac891164d266ad6a323ddc8",
+   "preview": "https://p.scdn.co/mp3-preview/64288fdbbd96468a5fe004e7f81db3896e5d06e4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 112213,
+   "isrc": "USWD11783978",
+   "popularity": 58
+  },
+  {
+   "id": "spotify:track:13wzxrJgrcrazfDdB4VtN3",
+   "title": "Vers le Ciel",
+   "displayTitle": "Vers le ciel (Rebelle)",
+   "artists": [
+    "Maéva Méline"
+   ],
+   "album": "Rebelle",
+   "year": 2012,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ade6371f211e35ef4fd59823",
+   "preview": "https://p.scdn.co/mp3-preview/7b35ce5e2b2cd12f7ac151d57a22006d66a0b455?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 149680,
+   "isrc": "USWD11264451",
+   "popularity": 0
+  }
+ ]
+}

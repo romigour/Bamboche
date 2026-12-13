@@ -1,0 +1,2317 @@
+{
+ "id": "annees-80-90-fr",
+ "name": "Années 80-90 FR",
+ "description": "La variété française des années 80 et 90",
+ "color": "blindtest",
+ "tracks": [
+  {
+   "id": "spotify:track:2d8D7uk3tbAThjRkdfrx9c",
+   "title": "Voyage voyage",
+   "displayTitle": "Voyage voyage",
+   "artists": [
+    "Desireless"
+   ],
+   "album": "François",
+   "year": 1989,
+   "annee_corrigee": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738f5813c842cb115f3cf1fecd",
+   "preview": "https://p.scdn.co/mp3-preview/5f8f9c070c43b1ed4772dbb148b6c59ed6900415?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 266600,
+   "isrc": "DEQ858600201",
+   "popularity": 78
+  },
+  {
+   "id": "spotify:track:0Wr98MVkENZXddiLB3bPb0",
+   "title": "J't'emmène au vent",
+   "displayTitle": "J't'emmène au vent",
+   "artists": [
+    "Louise Attaque"
+   ],
+   "album": "Louise Attaque",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730197f123ed91c8f333920ff1",
+   "preview": "https://p.scdn.co/mp3-preview/8b3dc52d01050be4e12fd946d18d1b085faaa725?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 184173,
+   "isrc": "FR5E79700050",
+   "popularity": 69
+  },
+  {
+   "id": "spotify:track:2UC5XnHA1Wn9FjQmbjNca9",
+   "title": "L'aventurier",
+   "displayTitle": "L'aventurier",
+   "artists": [
+    "Indochine"
+   ],
+   "album": "L'aventurier",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f80fe67d0f4293be5b8f5251",
+   "preview": "https://p.scdn.co/mp3-preview/b7d4161992a52362b36ba0134f5e681ae8a0712c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 231960,
+   "isrc": "FRZ058200040",
+   "popularity": 67
+  },
+  {
+   "id": "spotify:track:64gCM9yZv2jpNflclKUnXu",
+   "title": "La tribu de Dana",
+   "displayTitle": "La tribu de Dana",
+   "artists": [
+    "Manau"
+   ],
+   "album": "Panique Celtique",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273548e29326422f7ab62fc4fe5",
+   "preview": "https://p.scdn.co/mp3-preview/254eba0087afa04069f06d4fee35233f499b4bdc?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 287240,
+   "isrc": "FRZ029800880",
+   "popularity": 67
+  },
+  {
+   "id": "spotify:track:67CfbIKKTCKFqmQLJwUftX",
+   "title": "Ella, elle l'a - Remasterisé en 2004",
+   "displayTitle": "Ella, elle l'a",
+   "artists": [
+    "France Gall"
+   ],
+   "album": "Babacar (Remasterisé en 2004)",
+   "year": 1987,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738cb3917fce65d031cb168868",
+   "preview": "https://p.scdn.co/mp3-preview/fb8e3b8e8071c6a142511d6fbde47d4666e3ca1a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 291400,
+   "isrc": "FRZ041200402",
+   "popularity": 66
+  },
+  {
+   "id": "spotify:track:2W4ZxAHZAXOf6r65pCskGR",
+   "title": "Foule sentimentale",
+   "displayTitle": "Foule sentimentale",
+   "artists": [
+    "Alain Souchon"
+   ],
+   "album": "C'est déjà ça",
+   "year": 1993,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a037c1b32a26b4bcaa88b937",
+   "preview": "https://p.scdn.co/mp3-preview/8de86861b43512362a32d9e5afb72ae98a9a6a14?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 324906,
+   "isrc": "FRZ189310003",
+   "popularity": 66
+  },
+  {
+   "id": "spotify:track:0S4dVpqBLnBFj4wdB4UDMd",
+   "title": "Partenaire Particulier",
+   "displayTitle": "Partenaire Particulier",
+   "artists": [
+    "Partenaire Particulier"
+   ],
+   "album": "Le son des années 80",
+   "year": 2009,
+   "annee_corrigee": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bd656516296878641c69a7d3",
+   "preview": "https://p.scdn.co/mp3-preview/03745c9f1c374b065a326670e23b5d613a2e1ae3?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 246440,
+   "isrc": "FRZ788500001",
+   "popularity": 65
+  },
+  {
+   "id": "spotify:track:3GfUHAoOSGy3hhEaTU34WV",
+   "title": "Il jouait du piano debout - Remasterisé en 2004",
+   "displayTitle": "Il jouait du piano debout",
+   "artists": [
+    "France Gall"
+   ],
+   "album": "Paris, France (Remasterisé en 2004)",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27336b3cc1f1e3e0a06916bc2ba",
+   "preview": "https://p.scdn.co/mp3-preview/7bc83bd8726ffe8c866001c347d934555e360c6c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 273626,
+   "isrc": "FRZ041200370",
+   "popularity": 64
+  },
+  {
+   "id": "spotify:track:1fU9wVDi3yZrawv1Rc4vcS",
+   "title": "Elle a les yeux revolver",
+   "displayTitle": "Elle a les yeux revolver",
+   "artists": [
+    "Marc Lavoine"
+   ],
+   "album": "Marc Lavoine",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273060b57fc4508ac71bf0fc55c",
+   "preview": "https://p.scdn.co/mp3-preview/a0c9249a679223228d49e6611fecf6058c36db00?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 219973,
+   "isrc": "FR04F8500110",
+   "popularity": 64
+  },
+  {
+   "id": "spotify:track:3cqLrAhTy0JYcYmGe6Dvje",
+   "title": "Je te promets",
+   "displayTitle": "Je te promets",
+   "artists": [
+    "Johnny Hallyday"
+   ],
+   "album": "Gang",
+   "year": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734cc0fe6a5bf4577fa070cce9",
+   "preview": "https://p.scdn.co/mp3-preview/91668fb2aa7ce1702289a24ce66d7ce6ec6eecd5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 275906,
+   "isrc": "FRZ808680050",
+   "popularity": 64
+  },
+  {
+   "id": "spotify:track:6ri4yWOtcfGpTcigL2YeBe",
+   "title": "Sensualité",
+   "displayTitle": "Sensualité",
+   "artists": [
+    "Axelle Red"
+   ],
+   "album": "Sans plus attendre",
+   "year": 1993,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27366eefd04cd68dfa56ee6b445",
+   "preview": "https://p.scdn.co/mp3-preview/17855192e24e9a930c589d09e66c203677c01f8a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 232000,
+   "isrc": "BEV019800211",
+   "popularity": 64
+  },
+  {
+   "id": "spotify:track:5zvrDC409YAzhLjgMiDTy4",
+   "title": "S'il suffisait d'aimer",
+   "displayTitle": "S'il suffisait d'aimer",
+   "artists": [
+    "Céline Dion"
+   ],
+   "album": "S'il suffisait d'aimer",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273653f242069c202ac439e3399",
+   "preview": "https://p.scdn.co/mp3-preview/d313ce620c7801665f6c613f5ad6e64bb42118c4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 214826,
+   "isrc": "CAC229800092",
+   "popularity": 64
+  },
+  {
+   "id": "spotify:track:1cmuoWb5txCMqd3CmRMfvU",
+   "title": "Elle est d'ailleurs",
+   "displayTitle": "Elle est d'ailleurs",
+   "artists": [
+    "Pierre Bachelet"
+   ],
+   "album": "Elle est d'ailleurs",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2733c1b8714f1bb0722f9ea7441",
+   "preview": "https://p.scdn.co/mp3-preview/3e73c58472023a855bd413df20e9938fe268a2ac?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 238040,
+   "isrc": "FR04F8000020",
+   "popularity": 64
+  },
+  {
+   "id": "spotify:track:3X9XJLwQPWqRnsNaL9z6ss",
+   "title": "Trois nuits par semaine",
+   "displayTitle": "Trois nuits par semaine",
+   "artists": [
+    "Indochine"
+   ],
+   "album": "3",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737e0eff6f9a10fe75705c2174",
+   "preview": "https://p.scdn.co/mp3-preview/fd11dd102f5127cdd22fff94d9818d3d3a6c3ab4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 312533,
+   "isrc": "FRZ058500180",
+   "popularity": 63
+  },
+  {
+   "id": "spotify:track:2KzUa9x2TNzHVsx4sVuHsx",
+   "title": "Encore et encore - Remastered",
+   "displayTitle": "Encore et encore",
+   "artists": [
+    "Francis Cabrel"
+   ],
+   "album": "Photos de voyages (Remastered)",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a5577a3b41b8fcbf38de4d72",
+   "preview": "https://p.scdn.co/mp3-preview/dc5b33eb446f66dd409e51816909ed49700adea4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 273680,
+   "isrc": "FRG951300060",
+   "popularity": 63
+  },
+  {
+   "id": "spotify:track:51BbACodhBnd9lBs2TI0YT",
+   "title": "Résiste - Remasterisé en 2004",
+   "displayTitle": "Résiste",
+   "artists": [
+    "France Gall"
+   ],
+   "album": "Tout pour la musique (Remasterisé en 2004)",
+   "year": 1981,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d4a0615205d2d8a97abec8b1",
+   "preview": "https://p.scdn.co/mp3-preview/3360bf7d464f20c32fa1f503d1321e0b9e7604ed?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 274626,
+   "isrc": "FRZ041200384",
+   "popularity": 63
+  },
+  {
+   "id": "spotify:track:496eQC5FPo3dmfNRXPcmps",
+   "title": "La groupie du pianiste - Remasterisé en 2002",
+   "displayTitle": "La groupie du pianiste",
+   "artists": [
+    "Michel Berger"
+   ],
+   "album": "Beauséjour (Remasterisé en 2002)",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27388a725ebf74ad89579d49952",
+   "preview": "https://p.scdn.co/mp3-preview/d4ebe6ef365c343df0f1eaed042a688607234d65?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 282813,
+   "isrc": "FRZ041200292",
+   "popularity": 63
+  },
+  {
+   "id": "spotify:track:0Wh6e5EkmQseBGVeJqzC9X",
+   "title": "Quand la musique est bonne",
+   "displayTitle": "Quand la musique est bonne",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Quand la musique est bonne",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736b2847cc0ee2671d82426eac",
+   "preview": "https://p.scdn.co/mp3-preview/6c4865d8528b9133d3c511b2d7bb5b9c2efaabde?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 232440,
+   "isrc": "FRZ088200250",
+   "popularity": 62
+  },
+  {
+   "id": "spotify:track:57zabaqzfjZVhxJeb0UZsP",
+   "title": "L'envie",
+   "displayTitle": "L'envie",
+   "artists": [
+    "Johnny Hallyday"
+   ],
+   "album": "Gang",
+   "year": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734cc0fe6a5bf4577fa070cce9",
+   "preview": "https://p.scdn.co/mp3-preview/6791e4d254555def99f3cc093ee78791352f80bc?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 230426,
+   "isrc": "FRZ808680010",
+   "popularity": 62
+  },
+  {
+   "id": "spotify:track:0tZdYg6Tf2aGq2C4FyNzwN",
+   "title": "Mon fils ma bataille",
+   "displayTitle": "Mon fils ma bataille",
+   "artists": [
+    "Daniel Balavoine"
+   ],
+   "album": "Un autre monde (Remastered)",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273cba48ad121b8131c89d0c1c2",
+   "preview": "https://p.scdn.co/mp3-preview/30dc29079fc77868e10c5734f691a3201af42cdb?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 248748,
+   "isrc": "FRZ018000280",
+   "popularity": 62
+  },
+  {
+   "id": "spotify:track:7MFWYTlrC81IGpb0Jwgdu7",
+   "title": "On va s'aimer",
+   "displayTitle": "On va s'aimer",
+   "artists": [
+    "Gilbert Montagné"
+   ],
+   "album": "Liberté",
+   "year": 2001,
+   "annee_corrigee": 1983,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27373bff44ca801066e98eba059",
+   "preview": "https://p.scdn.co/mp3-preview/db80647d85f06b16073efcacedbe28741e2dd27f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 246826,
+   "isrc": "FRZ068401780",
+   "popularity": 62
+  },
+  {
+   "id": "spotify:track:55mXuPsEm6aboDIM68RM74",
+   "title": "Je te donne",
+   "displayTitle": "Je te donne",
+   "artists": [
+    "Jean-Jacques Goldman",
+    "Michael Jones"
+   ],
+   "album": "Non homologué",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273faabb26835b3326341ded4a7",
+   "preview": "https://p.scdn.co/mp3-preview/573009d5e55ea0475eae0855947b60091444be73?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 265400,
+   "isrc": "FRZ088500020",
+   "popularity": 62
+  },
+  {
+   "id": "spotify:track:1xsRqL4cvEaOQ5TbXpqaAV",
+   "title": "Ton invitation",
+   "displayTitle": "Ton invitation",
+   "artists": [
+    "Louise Attaque"
+   ],
+   "album": "Louise Attaque",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730197f123ed91c8f333920ff1",
+   "preview": "https://p.scdn.co/mp3-preview/1f66d6eb80138a343a7e62aaf7ab74943251b218?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 159866,
+   "isrc": "FR5E79700070",
+   "popularity": 62
+  },
+  {
+   "id": "spotify:track:1MOSRjdAbUhvLNnHCdUEL5",
+   "title": "Mistral gagnant",
+   "displayTitle": "Mistral gagnant",
+   "artists": [
+    "Renaud"
+   ],
+   "album": "Mistral gagnant",
+   "year": 2010,
+   "annee_corrigee": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273dd3a17393ca3f47e4c523c26",
+   "preview": "https://p.scdn.co/mp3-preview/4673ee2bd0a8bc15789628e1b400ecee13eb8a2e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 165933,
+   "isrc": "FRZ618500040",
+   "popularity": 61
+  },
+  {
+   "id": "spotify:track:6QSwxzWUeF0w4N7qRxonbb",
+   "title": "Au bout de mes rêves",
+   "displayTitle": "Au bout de mes rêves",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Quand la musique est bonne",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736b2847cc0ee2671d82426eac",
+   "preview": "https://p.scdn.co/mp3-preview/933bb4ee9382e1c4b9dd1331c91f033e6248c2f6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 234986,
+   "isrc": "FRZ088200280",
+   "popularity": 61
+  },
+  {
+   "id": "spotify:track:3vHswuqTNO0hIiW6am0tKB",
+   "title": "Les lacs du Connemara",
+   "displayTitle": "Les lacs du Connemara",
+   "artists": [
+    "Michel Sardou"
+   ],
+   "album": "Les Lacs Du Connemara",
+   "year": 2004,
+   "annee_corrigee": 1981,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738ce9b85d2c378387883c6cc0",
+   "preview": "https://p.scdn.co/mp3-preview/d17cb32d3ee2ec8aea8f31cad8ab146f6c12281c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 363533,
+   "isrc": "FR25F8100050",
+   "popularity": 61
+  },
+  {
+   "id": "spotify:track:6qfjUmIxPluNISxBgJfvM3",
+   "title": "Confidence pour confidence - Version originale 1981",
+   "displayTitle": "Confidence pour confidence",
+   "artists": [
+    "Jean Schultheis"
+   ],
+   "album": "Abracadabra",
+   "year": 1981,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27396af7918a4952aef500f934c",
+   "preview": "https://p.scdn.co/mp3-preview/10775a253bfe3110859a2ea475f3579263fa4656?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 286533,
+   "isrc": "FR6V88100299",
+   "popularity": 61
+  },
+  {
+   "id": "spotify:track:0x8GIrcAO8msuslNoTKIXM",
+   "title": "Savoir aimer",
+   "displayTitle": "Savoir aimer",
+   "artists": [
+    "Florent Pagny"
+   ],
+   "album": "Savoir Aimer",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27363f58f54f8c6598dad01ddc9",
+   "preview": "https://p.scdn.co/mp3-preview/560cc8939c34ad4ad50e38a8eeb195d86c951366?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 281213,
+   "isrc": "FRZ039701480",
+   "popularity": 61
+  },
+  {
+   "id": "spotify:track:4msnxiNpg9Mvm6f0NMYFKx",
+   "title": "Le pouvoir des fleurs",
+   "displayTitle": "Le pouvoir des fleurs",
+   "artists": [
+    "Laurent Voulzy"
+   ],
+   "album": "Caché derrière",
+   "year": 1992,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273734614b05416860369468abb",
+   "preview": "https://p.scdn.co/mp3-preview/26154759dc6888b66a3af9fea48119833f544f2c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 215160,
+   "isrc": "FRT409200060",
+   "popularity": 60
+  },
+  {
+   "id": "spotify:track:6DFzpa0eHyEkvQ2oeewmA2",
+   "title": "Déjeuner en paix",
+   "displayTitle": "Déjeuner en paix",
+   "artists": [
+    "Stephan Eicher"
+   ],
+   "album": "Engelberg",
+   "year": 1991,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f24c702b9584183dd80813e2",
+   "preview": "https://p.scdn.co/mp3-preview/4dd25076f93af320c442ad23071d721df60df18c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 236840,
+   "isrc": "FRZ019100540",
+   "popularity": 60
+  },
+  {
+   "id": "spotify:track:1bIupoWqwPhmPbXekHD5QR",
+   "title": "Les corons",
+   "displayTitle": "Les corons",
+   "artists": [
+    "Pierre Bachelet"
+   ],
+   "album": "Les corons",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273351dc2c903cf344533f75593",
+   "preview": "https://p.scdn.co/mp3-preview/c2c3afedb43500a388b7fb7130618b941821dc71?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 254440,
+   "isrc": "FR04F8200010",
+   "popularity": 60
+  },
+  {
+   "id": "spotify:track:0DVC2pMTkDmkoAW3XyIdYe",
+   "title": "Envole-moi",
+   "displayTitle": "Envole-moi",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Positif",
+   "year": 1984,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735a062e451ad2c30df6451d9b",
+   "preview": "https://p.scdn.co/mp3-preview/6c24f400dffcc6d0ecb431324b99a25c59356589?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 306120,
+   "isrc": "FRZ088300040",
+   "popularity": 59
+  },
+  {
+   "id": "spotify:track:23YtNuZf92xMntIAUgQBV3",
+   "title": "En rouge et noir",
+   "displayTitle": "En rouge et noir",
+   "artists": [
+    "Jeanne Mas"
+   ],
+   "album": "Femmes d'aujourd'hui (Edition Deluxe)",
+   "year": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273fd6711de7d08932d0b136908",
+   "preview": "https://p.scdn.co/mp3-preview/7eac56081606dec9c888288fd35b050fb08170ae?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 268240,
+   "isrc": "FRZ118603583",
+   "popularity": 59
+  },
+  {
+   "id": "spotify:track:3uZyx7GfVWJh2Aum6xS6my",
+   "title": "Cendrillon - Remasterisé en 2015",
+   "displayTitle": "Cendrillon",
+   "artists": [
+    "Téléphone"
+   ],
+   "album": "Dure limite (Remasterisé en 2015)",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27366d63e400881e134337ead54",
+   "preview": "https://p.scdn.co/mp3-preview/a03ee7848cd8e0640518a6e49aac8e7a6e5a16d1?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 238546,
+   "isrc": "FRZ111500312",
+   "popularity": 59
+  },
+  {
+   "id": "spotify:track:709Vk4ahhCM6ENgRVTTYw6",
+   "title": "Léa",
+   "displayTitle": "Léa",
+   "artists": [
+    "Louise Attaque"
+   ],
+   "album": "Louise Attaque",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730197f123ed91c8f333920ff1",
+   "preview": "https://p.scdn.co/mp3-preview/4fff9e00ca26e856e8f1c3a8f2d11aba3af99398?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 197706,
+   "isrc": "FR5E79700140",
+   "popularity": 59
+  },
+  {
+   "id": "spotify:track:7i6VLLVRwLSXgqWlvjyyOy",
+   "title": "Comme toi",
+   "displayTitle": "Comme toi",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Quand la musique est bonne",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736b2847cc0ee2671d82426eac",
+   "preview": "https://p.scdn.co/mp3-preview/22a03ea474c93d61052fbd8936e1ae1bb3d22f0a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 259106,
+   "isrc": "FRZ088200260",
+   "popularity": 58
+  },
+  {
+   "id": "spotify:track:6tgOsCso6nMCRg5EtgixZ2",
+   "title": "Macumba",
+   "displayTitle": "Macumba",
+   "artists": [
+    "Jean-Pierre Mader"
+   ],
+   "album": "Macumba",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c9d1db037c454a475768ba09",
+   "preview": "https://p.scdn.co/mp3-preview/ea6989d7a8ddc7c3a4c077a1c056071df7bab5f9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 219835,
+   "isrc": "FR6F31500240",
+   "popularity": 58
+  },
+  {
+   "id": "spotify:track:226aaHSePv2kRAiGEmTlsz",
+   "title": "Vivre ou survivre",
+   "displayTitle": "Vivre ou survivre",
+   "artists": [
+    "Daniel Balavoine"
+   ],
+   "album": "Vendeurs de larmes (Remastered)",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273771dee11acaf6596a6b9b718",
+   "preview": "https://p.scdn.co/mp3-preview/865167a713e2b0dcb71dcd2ed75caad4d49987a7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 214285,
+   "isrc": "FRZ018200890",
+   "popularity": 58
+  },
+  {
+   "id": "spotify:track:3bHwuIcUkM1mc7c1u7vgbQ",
+   "title": "Je ne suis pas un héros",
+   "displayTitle": "Je ne suis pas un héros",
+   "artists": [
+    "Daniel Balavoine"
+   ],
+   "album": "Un autre monde (Remastered)",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273cba48ad121b8131c89d0c1c2",
+   "preview": "https://p.scdn.co/mp3-preview/ac82bbea099da454a3fe5ee43300a419d31ed35e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 313480,
+   "isrc": "FRZ018000940",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:41eW0sssMpqOmd3ZqbPeZ9",
+   "title": "Encore un matin",
+   "displayTitle": "Encore un matin",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Positif",
+   "year": 1984,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735a062e451ad2c30df6451d9b",
+   "preview": "https://p.scdn.co/mp3-preview/c072af180f3031b8af0743a2893979cfc01d6534?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 251600,
+   "isrc": "FRZ088300060",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:66oUD4UVvC2DsPaKzw8sJy",
+   "title": "Dès que le vent soufflera - 2013 Remaster",
+   "displayTitle": "Dès que le vent soufflera",
+   "artists": [
+    "Renaud"
+   ],
+   "album": "Morgane De Toi (2013 Remaster)",
+   "year": 1983,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735cf2b7b8dabe2f117b1ffeec",
+   "preview": "https://p.scdn.co/mp3-preview/ae84f1d737c5e397548708972b5ea1a12e1004f0?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 267213,
+   "isrc": "FRZ028301490",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:2oWt0SAy9XKwrCufC4yCwX",
+   "title": "Sauver l'amour",
+   "displayTitle": "Sauver l'amour",
+   "artists": [
+    "Daniel Balavoine"
+   ],
+   "album": "Sauver l'amour (Remastered)",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273999c81ce1ebf4260ecad31c0",
+   "preview": "https://p.scdn.co/mp3-preview/89f2db9b709fa8e846e35bf52ec10511ae3f031f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 263356,
+   "isrc": "FRZ018501000",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:7nWMVmzfodNQ5Ezj29yJ3S",
+   "title": "Le coup de folie",
+   "displayTitle": "Le coup de folie",
+   "artists": [
+    "Thierry Pastor"
+   ],
+   "album": "Le coup de folie",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736ba49d2362b19b398bbdc7dc",
+   "preview": "https://p.scdn.co/mp3-preview/8ab9025b2120658847166562dd7442f60a3df626?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 217135,
+   "isrc": "FR01F8602130",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:3YedumgdhKXi5MRAvvzNP2",
+   "title": "Il changeait la vie",
+   "displayTitle": "Il changeait la vie",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Entre gris clair et gris foncé",
+   "year": 1987,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2733a13ddfee30273b058cc643a",
+   "preview": "https://p.scdn.co/mp3-preview/941754225c09e586eefe5b3c6392cb6a65b5becc?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 239200,
+   "isrc": "FRZ088700020",
+   "popularity": 56
+  },
+  {
+   "id": "spotify:track:75rMuRwVOUQ6pyVJsUOY5C",
+   "title": "Je marche seul",
+   "displayTitle": "Je marche seul",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Non homologué",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273faabb26835b3326341ded4a7",
+   "preview": "https://p.scdn.co/mp3-preview/aee6960ffd227b1ecc6594894a22ff3ff7a33f5c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 243560,
+   "isrc": "FRZ088500060",
+   "popularity": 56
+  },
+  {
+   "id": "spotify:track:433cfaFqkZ6dfF1zRCitjt",
+   "title": "La vie par procuration",
+   "displayTitle": "La vie par procuration",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Non homologué",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273faabb26835b3326341ded4a7",
+   "preview": "https://p.scdn.co/mp3-preview/1956536cb8bfe8ad334453010fd9e4a4a66e5efb?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 253600,
+   "isrc": "FRZ081000584",
+   "popularity": 56
+  },
+  {
+   "id": "spotify:track:6qdFHfgUPmngzK7oTeflgs",
+   "title": "La vie ne m'apprend rien",
+   "displayTitle": "La vie ne m'apprend rien",
+   "artists": [
+    "Daniel Balavoine"
+   ],
+   "album": "Un autre monde (Remastered)",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273cba48ad121b8131c89d0c1c2",
+   "preview": "https://p.scdn.co/mp3-preview/276aa1f17aebd4c5a0e85fd09e7772a173f18662?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 258189,
+   "isrc": "FRZ018000730",
+   "popularity": 56
+  },
+  {
+   "id": "spotify:track:49l4Fv41jWi2TGCsPmseKY",
+   "title": "A nos actes manqués",
+   "displayTitle": "A nos actes manqués",
+   "artists": [
+    "Carole Fredericks",
+    "Jean-Jacques Goldman",
+    "Michael Jones"
+   ],
+   "album": "Fredericks, Goldman, Jones",
+   "year": 1990,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b0cf729afd8a2c2fe84e9137",
+   "preview": "https://p.scdn.co/mp3-preview/ced38f9cf593c2e4c9340e185e6f6cdcf7c6bb60?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 282400,
+   "isrc": "FRZ089000530",
+   "popularity": 56
+  },
+  {
+   "id": "spotify:track:1kYi6X7VMmU3rCiE2aWjV1",
+   "title": "Évidemment - Remasterisé en 2004",
+   "displayTitle": "Évidemment",
+   "artists": [
+    "France Gall"
+   ],
+   "album": "Babacar (Remasterisé en 2004)",
+   "year": 1987,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738cb3917fce65d031cb168868",
+   "preview": "https://p.scdn.co/mp3-preview/b8495df36d8e9b8efaf2e6fd146f68a60bd36f28?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 206626,
+   "isrc": "FRZ041200403",
+   "popularity": 56
+  },
+  {
+   "id": "spotify:track:60VNmTr9ox1PaCIOCprfIa",
+   "title": "Allumer le feu",
+   "displayTitle": "Allumer le feu",
+   "artists": [
+    "Johnny Hallyday"
+   ],
+   "album": "Ce que je sais",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bbfbf752e786c283ec85c845",
+   "preview": "https://p.scdn.co/mp3-preview/94a6dad8b87f4936151b782e0dca4b3c075bc7a2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 329200,
+   "isrc": "FRZ039702160",
+   "popularity": 55
+  },
+  {
+   "id": "spotify:track:4nkHvkwaYMzGxorVldkGd3",
+   "title": "Mourir sur scène",
+   "displayTitle": "Mourir sur scène",
+   "artists": [
+    "Dalida"
+   ],
+   "album": "40 succès en or",
+   "year": 1997,
+   "annee_corrigee": 1983,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736821567fcae84d4e59bdf217",
+   "preview": "https://p.scdn.co/mp3-preview/b96557ed7014db34bd947fa50f1703a4b3aba3a1?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 212800,
+   "isrc": "FRZ018301130",
+   "popularity": 55
+  },
+  {
+   "id": "spotify:track:1UZGVlCoNGQ6ps64QDvydQ",
+   "title": "Mon mec à moi",
+   "displayTitle": "Mon mec à moi",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "Mademoiselle Chante",
+   "year": 1988,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737afbb5cc6afdf1662f0cd34a",
+   "preview": "https://p.scdn.co/mp3-preview/60a1e25df20c67579cc91b98d6ecc6334e31fd13?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 253666,
+   "isrc": "FRZ028800510",
+   "popularity": 54
+  },
+  {
+   "id": "spotify:track:2pXzTDfEoA19Fqhtl08Hiw",
+   "title": "Nuit de folie - Version originale 1988",
+   "displayTitle": "Nuit de folie",
+   "artists": [
+    "Début De Soirée"
+   ],
+   "album": "Best of Début de Soirée (Le meilleur des années 80)",
+   "year": 2011,
+   "annee_corrigee": 1988,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737e7e16d043dea11ab6f70e2a",
+   "preview": "https://p.scdn.co/mp3-preview/4d548689c06cacc594c7b4add170141c6edf203f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 253786,
+   "isrc": "FR6V80496291",
+   "popularity": 54
+  },
+  {
+   "id": "spotify:track:0gNkBJ8M4S5pKaxEJuQEI5",
+   "title": "Le parking des anges",
+   "displayTitle": "Le parking des anges",
+   "artists": [
+    "Marc Lavoine"
+   ],
+   "album": "Marc Lavoine",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273060b57fc4508ac71bf0fc55c",
+   "preview": "https://p.scdn.co/mp3-preview/ea2435548ea68e23383dd1f3d09d85e1024a7d9f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 236106,
+   "isrc": "FR04F9500020",
+   "popularity": 53
+  },
+  {
+   "id": "spotify:track:0ZuHb82X30zwYP8TVnIi8K",
+   "title": "Il est libre Max",
+   "displayTitle": "Il est libre Max",
+   "artists": [
+    "Hervé Cristiani"
+   ],
+   "album": "Les inoubliables de Hervé Cristiani - Best Of",
+   "year": 1997,
+   "annee_corrigee": 1981,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27306de109c347d0c26e14e0c03",
+   "preview": "https://p.scdn.co/mp3-preview/d5afd1b97342895f644cbb9fc0a803af37ec7b99?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 194093,
+   "isrc": "FRX088320001",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:6GKfnB8wQhmCqsHmgDAkN4",
+   "title": "Casser la voix",
+   "displayTitle": "Casser la voix",
+   "artists": [
+    "Patrick Bruel"
+   ],
+   "album": "Alors regarde",
+   "year": 1989,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737b8420ca49fa8270c3cdd7c9",
+   "preview": "https://p.scdn.co/mp3-preview/71c20fbfd8f785d20a27b633651680511b10b240?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 279133,
+   "isrc": "FRZ058900070",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:5GUYWrfs8DTXbXBa7W6kwh",
+   "title": "Famille",
+   "displayTitle": "Famille",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Non homologué",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273faabb26835b3326341ded4a7",
+   "preview": "https://p.scdn.co/mp3-preview/50a9a52abb77a776078cea93fc8afffbb3aaf212?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 333733,
+   "isrc": "FRZ088500070",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:3WOFIGsCzse0Wa3kd1UGG8",
+   "title": "Canary Bay",
+   "displayTitle": "Canary Bay",
+   "artists": [
+    "Indochine"
+   ],
+   "album": "3",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737e0eff6f9a10fe75705c2174",
+   "preview": "https://p.scdn.co/mp3-preview/a4f0d2e40ffd3703f5ccb9e87a3f90f177733c41?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 322866,
+   "isrc": "FRZ058500070",
+   "popularity": 50
+  },
+  {
+   "id": "spotify:track:5GWJCFwVixJJBQS2gAcrt8",
+   "title": "C'est ta chance",
+   "displayTitle": "C'est ta chance",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "Entre gris clair et gris foncé",
+   "year": 1987,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2733a13ddfee30273b058cc643a",
+   "preview": "https://p.scdn.co/mp3-preview/1b3f831fff84464dfabcf3b1a7afcd9cd9c88d55?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 308706,
+   "isrc": "FRZ088700060",
+   "popularity": 49
+  },
+  {
+   "id": "spotify:track:0LlZsY7Cfa0uBlJjTkSzCE",
+   "title": "New-York avec toi",
+   "displayTitle": "New-York avec toi",
+   "artists": [
+    "Téléphone"
+   ],
+   "album": "La Totale",
+   "year": 2006,
+   "annee_corrigee": 1984,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27311d225dda9014db7ae574208",
+   "preview": "https://p.scdn.co/mp3-preview/7519b727dd46b1f4b84b923d9a2df423eff29e7b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 141440,
+   "isrc": "FRZ188410014",
+   "popularity": 48
+  },
+  {
+   "id": "spotify:track:37GPhL8WhzgqDym8ZZGTBF",
+   "title": "Les démons de minuit",
+   "displayTitle": "Les démons de minuit",
+   "artists": [
+    "Images"
+   ],
+   "album": "Années 80 - Deluxe (20 Hits of the Best 80's French Songs)",
+   "year": 2014,
+   "annee_corrigee": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f625dfd057d74e2b3193e835",
+   "preview": "https://p.scdn.co/mp3-preview/80e59fb544a39140b388cd1263aff724acf1a5d7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 231410,
+   "isrc": "FR6F31448430",
+   "popularity": 47
+  },
+  {
+   "id": "spotify:track:4tnPvwaN0aFPgqEV86NLJK",
+   "title": "Le temps des cathédrales - Extrait du spectacle «Notre Dame de Paris 1998» (Live)",
+   "displayTitle": "Le temps des cathédrales",
+   "artists": [
+    "Bruno Pelletier"
+   ],
+   "album": "Notre Dame de Paris - Live au Palais des Congrés 1998",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273926748ce45b64853ec2789bc",
+   "preview": "https://p.scdn.co/mp3-preview/0e95f3c39c5640939830785510a11c6fffac78c3?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 202733,
+   "isrc": "FRE089800150",
+   "popularity": 47
+  },
+  {
+   "id": "spotify:track:4x2qUYoy00RJtIJ73fLYio",
+   "title": "Un homme heureux",
+   "displayTitle": "Un homme heureux",
+   "artists": [
+    "William Sheller"
+   ],
+   "album": "Triple Best Of",
+   "year": 2008,
+   "annee_corrigee": 1991,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27342b88be733adb2d453f0969f",
+   "preview": "https://p.scdn.co/mp3-preview/fe51e3b78f1e04fdc873929a386659e1c02b6382?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 228080,
+   "isrc": "FRZ039105250",
+   "popularity": 45
+  },
+  {
+   "id": "spotify:track:0887w1SMEtcxVugTMjbB4i",
+   "title": "Aurore",
+   "displayTitle": "Aurore",
+   "artists": [
+    "Pierre Rapsat"
+   ],
+   "album": "Brasero",
+   "year": 1992,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27357aa3f4a9cb554a1139219b9",
+   "preview": "https://p.scdn.co/mp3-preview/ba86b9e103205dd5a7a9e5cf3abc0abb903393c7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 264080,
+   "isrc": "BE27E9200480",
+   "popularity": 44
+  },
+  {
+   "id": "spotify:track:3gn1nlBWbPEWOP0LYSOuoC",
+   "title": "L'enfant du 92ème - Version 1991",
+   "displayTitle": "L'enfant du 92ème",
+   "artists": [
+    "Pierre Rapsat"
+   ],
+   "album": "L'essentiel",
+   "year": 2017,
+   "annee_corrigee": 1991,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27355ed5e87731be2522c3e8402",
+   "preview": "https://p.scdn.co/mp3-preview/3814687eaeae8d1f3858a40e59d90a9ee23e960e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 247729,
+   "isrc": "BE27E9100010",
+   "popularity": 36
+  },
+  {
+   "id": "spotify:track:6qlpXtA29VcxCNgLWR5IWx",
+   "title": "Pour que tu m'aimes encore",
+   "displayTitle": "Pour que tu m'aimes encore",
+   "artists": [
+    "Céline Dion"
+   ],
+   "album": "D'Eux",
+   "year": 1995,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a33e2b9d221b420f2ab1d29f",
+   "preview": "https://p.scdn.co/mp3-preview/9b3c4bd6d640203eeb9a520d4c366f73a051a410?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 254093,
+   "isrc": "CAC229500002",
+   "popularity": 8
+  },
+  {
+   "id": "spotify:track:5MsDidV0aQ66l89nt6egrT",
+   "title": "Chacun fait (C'qui lui plaît)",
+   "displayTitle": "Chacun fait (C'qui lui plaît)",
+   "artists": [
+    "Chagrin D'amour"
+   ],
+   "album": "Années 80 - Deluxe (20 Hits of the Best 80's French Songs)",
+   "year": 2014,
+   "annee_corrigee": 1981,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f625dfd057d74e2b3193e835",
+   "preview": "https://p.scdn.co/mp3-preview/8d6cdd51e2f6e1ca0d52b2149bdd398fe87b49db?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 250264,
+   "isrc": "FR6F31448420",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:28LywwNxxlW1C9Q2bxzBMO",
+   "title": "Une autre histoire",
+   "displayTitle": "Une autre histoire",
+   "artists": [
+    "Gérard Blanc"
+   ],
+   "album": "Ailleurs pour un ailleurs",
+   "year": 2005,
+   "annee_corrigee": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273012f33d1c62bd9d9e051943c",
+   "preview": "https://p.scdn.co/mp3-preview/14d7726adaac8cccbbbd39a9a35936c46346b508?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 274080,
+   "isrc": "FRM568700001",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4YNig3AVQEPUjhJ7EcdTqH",
+   "title": "L'Aziza",
+   "displayTitle": "L'Aziza",
+   "artists": [
+    "Daniel Balavoine"
+   ],
+   "album": "Sauver L'Amour",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736be2e30a3fbbeb2fbfe32373",
+   "preview": "https://p.scdn.co/mp3-preview/44ba5c35937394d5aafa1c80a66dcc3fbac4f500?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 260106,
+   "isrc": "FRZ018500210",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4XiWkm4Ug9LlP8Kxt5QIeQ",
+   "title": "Tous les cris les S.O.S.",
+   "displayTitle": "Tous les cris les S.O.S.",
+   "artists": [
+    "Daniel Balavoine"
+   ],
+   "album": "Sauver L'Amour",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736be2e30a3fbbeb2fbfe32373",
+   "preview": "https://p.scdn.co/mp3-preview/3cbadae615595f18f823649de8fd1a04d25254c6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 305240,
+   "isrc": "FRZ018500200",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3ytDpbRg7dyb0OuR9CRjwh",
+   "title": "Le géant de papier - Version originale 1985",
+   "displayTitle": "Le géant de papier",
+   "artists": [
+    "Jean-Jacques Lafon"
+   ],
+   "album": "Club Music 80 (Le meilleur des années 80)",
+   "year": 2012,
+   "annee_corrigee": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f9aeb6e0d2e24c2bbfcdbded",
+   "preview": "https://p.scdn.co/mp3-preview/884aa3a1e41bd9d3778a20585b41c49dd46ea113?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 189813,
+   "isrc": "FR6V81342182",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:3MPmRgJHfD7CADCibQfNgG",
+   "title": "Eve lève-toi",
+   "displayTitle": "Eve lève-toi",
+   "artists": [
+    "Julie Pietri"
+   ],
+   "album": "Eve lève-toi",
+   "year": 2000,
+   "annee_corrigee": 1984,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2731ee39992e8efd858a5860e02",
+   "preview": "https://p.scdn.co/mp3-preview/1a68a7065d41cc0108b5aa7effcb0cf4a0444662?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 272160,
+   "isrc": "FRZ088700160",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7Deb4scGmEv4fY2CZcVnSb",
+   "title": "Je ne t'aime plus",
+   "displayTitle": "Je ne t'aime plus",
+   "artists": [
+    "Manu Chao"
+   ],
+   "album": "Clandestino",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27372c5875a8e4b49075978cd04",
+   "preview": "https://p.scdn.co/mp3-preview/74ac449c45e2d63acf1d813642e27eaefcda56ad?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 122760,
+   "isrc": "FRZ189800014",
+   "popularity": 68
+  },
+  {
+   "id": "spotify:track:6N6uTt8e1vLLgIZK5FgSYh",
+   "title": "Le paradis blanc - Remasterisé en 2002",
+   "displayTitle": "Le paradis blanc",
+   "artists": [
+    "Michel Berger"
+   ],
+   "album": "Ça ne tient pas debout (Remasterisé en 2002)",
+   "year": 1990,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273952a5747dc31c01872531c0b",
+   "preview": "https://p.scdn.co/mp3-preview/f9b28fc956398396e2d6cf8d6c640ff17d14555e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 396493,
+   "isrc": "FRF950200151",
+   "popularity": 63
+  },
+  {
+   "id": "spotify:track:05OmZz1tixVBtXMx3cb4oc",
+   "title": "Plus près des étoiles",
+   "displayTitle": "Plus près des étoiles",
+   "artists": [
+    "Gold"
+   ],
+   "album": "Le train de mes souvenirs",
+   "year": 1985,
+   "annee_corrigee": 1984,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27331073d39e3fe5274e4bfb97f",
+   "preview": "https://p.scdn.co/mp3-preview/9060ea7435cbedd02e5c7176324094dc1e26d1c9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 237826,
+   "isrc": "FRZ048400010",
+   "popularity": 63
+  },
+  {
+   "id": "spotify:track:0cYX51Hneb8qIOx0tHm7ng",
+   "title": "Aïcha - Version Mixte",
+   "displayTitle": "Aïcha",
+   "artists": [
+    "Khaled"
+   ],
+   "album": "Sahra",
+   "year": 1996,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e1b1864f0ac9fc86215c3c85",
+   "preview": "https://p.scdn.co/mp3-preview/48517b4149f3eeac70a929632474456b7b49742a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 259600,
+   "isrc": "FRZ019600990",
+   "popularity": 60
+  },
+  {
+   "id": "spotify:track:3I4ecHrrMuD8FFfFCVy4g5",
+   "title": "Un autre monde - Remasterisé en 2015",
+   "displayTitle": "Un autre monde",
+   "artists": [
+    "Téléphone"
+   ],
+   "album": "Un autre monde (Remasterisé en 2015)",
+   "year": 1984,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2731b1b30513f7158a6c77733d7",
+   "preview": "https://p.scdn.co/mp3-preview/6224d2ebee64c3a066be98df0e800efb254665ba?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 273920,
+   "isrc": "FRZ111500324",
+   "popularity": 60
+  },
+  {
+   "id": "spotify:track:3LCup59DMpM3r6fwQsZMYs",
+   "title": "Paris Latino - Original Version 1983",
+   "displayTitle": "Paris Latino",
+   "artists": [
+    "Bandolero"
+   ],
+   "album": "Best of Bandolero (Le meilleur des années 80)",
+   "year": 2011,
+   "annee_corrigee": 1983,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a9d768c1117bc71b3a85dd9a",
+   "preview": "https://p.scdn.co/mp3-preview/fd54ea8b23a74cbc7bf027c0d03e1bb49609be96?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 243560,
+   "isrc": "FR1OI8300160",
+   "popularity": 60
+  },
+  {
+   "id": "spotify:track:2mLFPvKfZ6LI9NaAtFDyUL",
+   "title": "L'encre de tes yeux - Remastered",
+   "displayTitle": "L'encre de tes yeux",
+   "artists": [
+    "Francis Cabrel"
+   ],
+   "album": "Fragile (Remastered)",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734ca9e9a4f174516c2646c650",
+   "preview": "https://p.scdn.co/mp3-preview/eb3afd6cd6b00bcc4ca25401529684caa8005b37?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 187866,
+   "isrc": "FRZ051300254",
+   "popularity": 59
+  },
+  {
+   "id": "spotify:track:7ycDyrJEPBwzy2uAvtTZyh",
+   "title": "Le Premier jour (Du reste de ta vie)",
+   "displayTitle": "Le Premier jour (Du reste de ta vie)",
+   "artists": [
+    "Étienne Daho"
+   ],
+   "album": "Le Premier Jour",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f8a8de38843c64c8700fc212",
+   "preview": "https://p.scdn.co/mp3-preview/fed3ad3c82274fe8a4aee4d8abbb00225deb13c2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 250413,
+   "isrc": "FRZ189800010",
+   "popularity": 58
+  },
+  {
+   "id": "spotify:track:0PHjhFcDWWtZeQBWC12V4l",
+   "title": "Couleur menthe à l'eau",
+   "displayTitle": "Couleur menthe à l'eau",
+   "artists": [
+    "Eddy Mitchell"
+   ],
+   "album": "Happy Birthday",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273159630ee7113cb4cc8cb20f7",
+   "preview": "https://p.scdn.co/mp3-preview/6b2f89a1481586b7b3beb9403457abbb70dd15db?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 210093,
+   "isrc": "FR12F8000110",
+   "popularity": 58
+  },
+  {
+   "id": "spotify:track:1ofu2qOdm9LN8TGXd003Kj",
+   "title": "Femme libérée",
+   "displayTitle": "Femme libérée",
+   "artists": [
+    "Cookie Dingler"
+   ],
+   "album": "Femme Libérée",
+   "year": 1984,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273be92bb85b8a75c9eaa35db90",
+   "preview": "https://p.scdn.co/mp3-preview/e256436f6c9a317b7e60724e1f09e4e26cd10a61?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 221440,
+   "isrc": "FR20F8400050",
+   "popularity": 58
+  },
+  {
+   "id": "spotify:track:2THUeP0bmT7Vgm58ZnsChY",
+   "title": "Fruit de la passion",
+   "displayTitle": "Fruit de la passion",
+   "artists": [
+    "Francky Vincent"
+   ],
+   "album": "Mon fest' of",
+   "year": 2009,
+   "annee_corrigee": 1991,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273988a10c00fe561929ce380a0",
+   "preview": "https://p.scdn.co/mp3-preview/c0bbcd1d5c7bd4ca36bdd169b5b732f76d53d894?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 238307,
+   "isrc": "FR9H49100050",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:0FHJcPgK7UBMUa6hdHLW6m",
+   "title": "Parce que c'est toi",
+   "displayTitle": "Parce que c'est toi",
+   "artists": [
+    "Axelle Red"
+   ],
+   "album": "Toujours moi",
+   "year": 1999,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f3bc2db49f2a796f801622ac",
+   "preview": "https://p.scdn.co/mp3-preview/65a89aa387b86e6cd11a4713ff5de26a95801d1d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 245973,
+   "isrc": "BEV019900027",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:3sxOptguVVowIbz3FMp5vF",
+   "title": "Fais-moi une place",
+   "displayTitle": "Fais-moi une place",
+   "artists": [
+    "Julien Clerc"
+   ],
+   "album": "Fais-moi une place",
+   "year": 1990,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f9948ef140c5b2cb78b6c039",
+   "preview": "https://p.scdn.co/mp3-preview/13ab1357f707ed42d998749055e0bec75f5d04e9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 216866,
+   "isrc": "FRR499000010",
+   "popularity": 57
+  },
+  {
+   "id": "spotify:track:6PJSivydXfVpPlJ0eocefx",
+   "title": "Femme que j'aime",
+   "displayTitle": "Femme que j'aime",
+   "artists": [
+    "Jean-Luc Lahaye"
+   ],
+   "album": "Appelle Moi Brando",
+   "year": 2003,
+   "annee_corrigee": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739e1eb6aba66f955107d4a2c5",
+   "preview": "https://p.scdn.co/mp3-preview/26d8a55c571836dcd94af0753e989af23b80140a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 223626,
+   "isrc": "FRZ038202330",
+   "popularity": 56
+  },
+  {
+   "id": "spotify:track:5AjA6G0HZYzrgE3b6SGJgG",
+   "title": "T'es OK, T'es Bath, T'es In - Version single",
+   "displayTitle": "T'es OK, T'es Bath, T'es In",
+   "artists": [
+    "Ottawan"
+   ],
+   "album": "T'es OK, t'es bath, t'es In",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27331987773e26e70304c3b3107",
+   "preview": "https://p.scdn.co/mp3-preview/06d56822a1ba66c2ec60979ee7fa45ecf74b56a9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 202400,
+   "isrc": "FR58F8000110",
+   "popularity": 55
+  },
+  {
+   "id": "spotify:track:6J8iEzFAr5Y3rlUWwCgvA0",
+   "title": "Les valses de Vienne",
+   "displayTitle": "Les valses de Vienne",
+   "artists": [
+    "François Feldman"
+   ],
+   "album": "Une Presence",
+   "year": 1989,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27380153ed2745a54c13a6d6881",
+   "preview": "https://p.scdn.co/mp3-preview/164626241a9d3b538155dd2e7f2b9768aa2af76d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 245626,
+   "isrc": "FRZ038900720",
+   "popularity": 55
+  },
+  {
+   "id": "spotify:track:1YXH5a44usvJyNKeMt8NMo",
+   "title": "Africa",
+   "displayTitle": "Africa",
+   "artists": [
+    "Rose Laurens"
+   ],
+   "album": "Africa - EP",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273d805eddf9a422619b954ca21",
+   "preview": "https://p.scdn.co/mp3-preview/2eeb5883e08119bad21c221b2ecaecc78921cb7e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 216125,
+   "isrc": "FR6F31500580",
+   "popularity": 55
+  },
+  {
+   "id": "spotify:track:19faTtoozaabdpDnj1rxZy",
+   "title": "Il me dit que je suis belle",
+   "displayTitle": "Il me dit que je suis belle",
+   "artists": [
+    "Patricia Kaas"
+   ],
+   "album": "Je Te Dis Vous",
+   "year": 1993,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b966967e6932cf8c135fe121",
+   "preview": "https://p.scdn.co/mp3-preview/bd8e0657b159b8eba5e40b81913f4cafe07a11e7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 321266,
+   "isrc": "FRZ089300240",
+   "popularity": 55
+  },
+  {
+   "id": "spotify:track:2qHYEIBD2g14bOT2YkZ2Ye",
+   "title": "L'amour à la machine",
+   "displayTitle": "L'amour à la machine",
+   "artists": [
+    "Alain Souchon"
+   ],
+   "album": "C'est déjà ça",
+   "year": 1993,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a037c1b32a26b4bcaa88b937",
+   "preview": "https://p.scdn.co/mp3-preview/e4d21a05f7bac6db553a5caab406e4ec6bb4a928?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 226800,
+   "isrc": "FRZ189310004",
+   "popularity": 55
+  },
+  {
+   "id": "spotify:track:5qcSLeAHIEQTtzGOSjYI9u",
+   "title": "Aller Plus Haut",
+   "displayTitle": "Aller Plus Haut",
+   "artists": [
+    "Tina Arena"
+   ],
+   "album": "In Deep",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273eadc70ce4a3df1321ca4964a",
+   "preview": "https://p.scdn.co/mp3-preview/1facfd722f65adcd1548fd34fd9e65a76ea3aacc?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 303493,
+   "isrc": "AUSM00000219",
+   "popularity": 54
+  },
+  {
+   "id": "spotify:track:0hUMKXGkWnvv7VP25otgMM",
+   "title": "Le lion est mort ce soir",
+   "displayTitle": "Le lion est mort ce soir",
+   "artists": [
+    "Pow Wow"
+   ],
+   "album": "Regagner Les Plaines",
+   "year": 1992,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273e048382cb76fc1ba7773b4f0",
+   "preview": "https://p.scdn.co/mp3-preview/8cbdf7cc13cc7efa2ec31198457a334aec7710ee?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 178133,
+   "isrc": "FRY959211181",
+   "popularity": 53
+  },
+  {
+   "id": "spotify:track:4O1JvKJX1rRjrtZUSoWrkr",
+   "title": "Sur la route",
+   "displayTitle": "Sur la route",
+   "artists": [
+    "De Palmas"
+   ],
+   "album": "la derniere annee",
+   "year": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739f45acc30bac049e3b371a43",
+   "preview": "https://p.scdn.co/mp3-preview/fa834251c3c485b9d96dfa3fc253e08f0772e3f3?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 221666,
+   "isrc": "FRZ119400620",
+   "popularity": 53
+  },
+  {
+   "id": "spotify:track:0YxdyPaSGBTOo2ebZzIrif",
+   "title": "Nuit magique",
+   "displayTitle": "Nuit magique",
+   "artists": [
+    "Catherine Lara"
+   ],
+   "album": "Nuit Magique",
+   "year": 2004,
+   "annee_corrigee": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2732d89a204b0eada08a026af20",
+   "preview": "https://p.scdn.co/mp3-preview/3c7a1b962b13fd4c43cb59ab4473d5057ec7f741?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 287800,
+   "isrc": "FR25F8500780",
+   "popularity": 53
+  },
+  {
+   "id": "spotify:track:4mII9EfvzMukROnehYgqG3",
+   "title": "L'amour à la plage",
+   "displayTitle": "L'amour à la plage",
+   "artists": [
+    "Niagara"
+   ],
+   "album": "Encore un dernier baiser",
+   "year": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273600057c91d5f2f6fb766ac32",
+   "preview": "https://p.scdn.co/mp3-preview/43b44219b05901edbc520d45e25f22667f9769ea?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 203293,
+   "isrc": "FRZ028600630",
+   "popularity": 53
+  },
+  {
+   "id": "spotify:track:6Brbc2UE0tfnC07tErI0qo",
+   "title": "Tu ne m'as pas laissé le temps",
+   "displayTitle": "Tu ne m'as pas laissé le temps",
+   "artists": [
+    "David Hallyday"
+   ],
+   "album": "Un Paradis Un Enfer",
+   "year": 1999,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27306959aa05884a284e9ea56a5",
+   "preview": "https://p.scdn.co/mp3-preview/5560e947fe75cad6464f9fc05356c6b046c88412?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 269293,
+   "isrc": "FRZ039900550",
+   "popularity": 53
+  },
+  {
+   "id": "spotify:track:4JhUljpTRmzjzlXGXNpt76",
+   "title": "Vertige de l'amour",
+   "displayTitle": "Vertige de l'amour",
+   "artists": [
+    "Alain Bashung"
+   ],
+   "album": "Pizza",
+   "year": 1981,
+   "annee_corrigee": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bfb1900bda9615d0afac8a91",
+   "preview": "https://p.scdn.co/mp3-preview/9c4496c2b86d6a9d754839251b16fa494a48148b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 196440,
+   "isrc": "FRZ018100240",
+   "popularity": 52
+  },
+  {
+   "id": "spotify:track:6YLqn80B9AoFnUFUBG1JId",
+   "title": "Bye Bye - Refugee Camp Band Remix",
+   "displayTitle": "Bye bye",
+   "artists": [
+    "Ménélik"
+   ],
+   "album": "Je me souviens",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273aa008a14499c9ce1c0d8ab14",
+   "preview": "https://p.scdn.co/mp3-preview/7057624469b16625468018b77ee92033a9817ea9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 239133,
+   "isrc": "FRZ089801670",
+   "popularity": 52
+  },
+  {
+   "id": "spotify:track:0qnN7RceovLP58nCY0fdME",
+   "title": "Si j'étais un homme",
+   "displayTitle": "Si j'étais un homme",
+   "artists": [
+    "Diane Tell"
+   ],
+   "album": "En flèche",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c5bd2b4411385c913724f06f",
+   "preview": "https://p.scdn.co/mp3-preview/5ae649e45f198046783ff3d2ac6b1ea62796633a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 289013,
+   "isrc": "FR60F8000090",
+   "popularity": 52
+  },
+  {
+   "id": "spotify:track:0U3suYDEdBqYVAG01bsswj",
+   "title": "On ira",
+   "displayTitle": "On ira",
+   "artists": [
+    "Jean-Jacques Goldman"
+   ],
+   "album": "En passant",
+   "year": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739e4a83b7bd4ce083aa4fcefd",
+   "preview": "https://p.scdn.co/mp3-preview/f5b48c41f4dc30f5945781d5d513f14d7f227a98?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 264840,
+   "isrc": "FRX939700190",
+   "popularity": 52
+  },
+  {
+   "id": "spotify:track:38AQOQqEZEGkUtjK9IuHCW",
+   "title": "Je serai là",
+   "displayTitle": "Je serai là",
+   "artists": [
+    "Teri Moïse"
+   ],
+   "album": "Teri Moïse (Edition Deluxe)",
+   "year": 1996,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734d8b25b9e0fad622f4d2d06f",
+   "preview": "https://p.scdn.co/mp3-preview/c50075b4803557ebe492622c3674a335733d7e48?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 275933,
+   "isrc": "FRS639600013",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:7DvDkxLvsvpjGXAtF1yWJH",
+   "title": "Destinée",
+   "displayTitle": "Destinée",
+   "artists": [
+    "Vladimir Cosma",
+    "Guy Marchand"
+   ],
+   "album": "Les sous-doués en vacances (Bande originale du film de Claude Zidi)",
+   "year": 2014,
+   "annee_corrigee": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a260f20c3f4db9b10536a329",
+   "preview": "https://p.scdn.co/mp3-preview/aa00428135f4cfe1b4f0cb45ecd819ddea6b59c5?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 279533,
+   "isrc": "NLF360900030",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:77qA7VUqdhaAmq1YLznI0I",
+   "title": "Chacun sa route",
+   "displayTitle": "Chacun sa route",
+   "artists": [
+    "KOD"
+   ],
+   "album": "Chacun sa route",
+   "year": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b37bbd7fbe3ead2b6851debf",
+   "preview": "https://p.scdn.co/mp3-preview/df74d15315dd77cbb8aed598c892bacfadb1d391?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 181346,
+   "isrc": "FRZ180100360",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:51RD98yan4wrm8mQnfN7gd",
+   "title": "Je Vis Pour Elle",
+   "displayTitle": "Je Vis Pour Elle",
+   "artists": [
+    "Andrea Bocelli",
+    "Hélène Ségara"
+   ],
+   "album": "Coeur De Verre",
+   "year": 2007,
+   "annee_corrigee": 1996,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273603bbf47d0e9b414e0243e06",
+   "preview": "https://p.scdn.co/mp3-preview/896b51fb7a58e2d26d7705b7f4d8185ea8bedeea?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 265160,
+   "isrc": "NLA319700201",
+   "popularity": 51
+  },
+  {
+   "id": "spotify:track:1jO4l4FhDK46ccYxBlSf4h",
+   "title": "Antisocial",
+   "displayTitle": "Antisocial",
+   "artists": [
+    "TRUST"
+   ],
+   "album": "Antisocial - Le Meilleur Des Années CBS",
+   "year": 2004,
+   "annee_corrigee": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273883ef56c4d7df36bfd02ef80",
+   "preview": "https://p.scdn.co/mp3-preview/4c82d261cf385bc0328eeeb5ceafd84a720257f7?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 309453,
+   "isrc": "FRZ088000250",
+   "popularity": 50
+  },
+  {
+   "id": "spotify:track:0NVZyMTuIbzuENpsmQH3pR",
+   "title": "Au Nom De La Rose - Extended",
+   "displayTitle": "Au nom de la rose",
+   "artists": [
+    "Moos"
+   ],
+   "album": "Le Crabe Est Erotique",
+   "year": 1999,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c61e35bb0e475daf78ccd40c",
+   "preview": "https://p.scdn.co/mp3-preview/c26ce5473e020d7fa03eca7c967a134abe4a1d4c?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 268866,
+   "isrc": "FRZ039901160",
+   "popularity": 49
+  },
+  {
+   "id": "spotify:track:0XrmPFVFpZy9ty4Rx6CG6f",
+   "title": "Cœur de loup",
+   "displayTitle": "Cœur de loup",
+   "artists": [
+    "Philippe Lafontaine"
+   ],
+   "album": "Best of Philippe Lafontaine (Le meilleur des années 80)",
+   "year": 1989,
+   "annee_corrigee": 1988,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27334ac3d2ff963a9c8694b0e5f",
+   "preview": "https://p.scdn.co/mp3-preview/b4eba9e004b1a9d457741258cfe7898b39a7d554?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 223312,
+   "isrc": "BEX258800001",
+   "popularity": 49
+  },
+  {
+   "id": "spotify:track:61vUa5Xpm5Gtsk7ZAGPN5N",
+   "title": "Ma Benz (feat. Lord Kossity)",
+   "displayTitle": "Ma Benz",
+   "artists": [
+    "Suprême NTM",
+    "Lord Kossity"
+   ],
+   "album": "L'intégrale",
+   "year": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27329f191a8b944b3b3f15672f7",
+   "preview": "https://p.scdn.co/mp3-preview/71a12065b91bf47202aea9a9f6bb49c3f7eadd0d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 247093,
+   "isrc": "FRZ089801090",
+   "popularity": 48
+  },
+  {
+   "id": "spotify:track:0JcNVnY8njNEI0L5s5quQZ",
+   "title": "Soirée disco",
+   "displayTitle": "Soirée disco",
+   "artists": [
+    "Boris"
+   ],
+   "album": "Boris",
+   "year": 1995,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736d8ae76d2710dcb6eba84767",
+   "preview": "https://p.scdn.co/mp3-preview/4f590ab606341c6e36b698048d3da2593b39bf07?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 223826,
+   "isrc": "BEE039500320",
+   "popularity": 48
+  },
+  {
+   "id": "spotify:track:3UbjLaV37WezwuvT2pdsIL",
+   "title": "Pour le plaisir",
+   "displayTitle": "Pour le plaisir",
+   "artists": [
+    "Herbert Léonard"
+   ],
+   "album": "Best of Herbert Léonard",
+   "year": 2014,
+   "annee_corrigee": 1981,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2731c113e46149770a9692bb42d",
+   "preview": "https://p.scdn.co/mp3-preview/40ac65df9066e3ee3e50420b210f4b1068e4aeb9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 228360,
+   "isrc": "FRZ728145098",
+   "popularity": 48
+  },
+  {
+   "id": "spotify:track:5FmknnkNLdiGeDndWfuxON",
+   "title": "Voyage en Italie",
+   "displayTitle": "Voyage en Italie",
+   "artists": [
+    "Lilicub"
+   ],
+   "album": "Lilicub",
+   "year": 1996,
+   "annee_corrigee": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b39be434c2949efa1ff0c57d",
+   "preview": "https://p.scdn.co/mp3-preview/4ccfe0df22f2f4953f113a240e89634d97dd0a6d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 235466,
+   "isrc": "FRY389400040",
+   "popularity": 47
+  },
+  {
+   "id": "spotify:track:5ZhLMUNyZWRjVWwHKDNF6H",
+   "title": "Elle préfère l'amour en mer",
+   "displayTitle": "Elle préfère l'amour en mer",
+   "artists": [
+    "Philippe Lavil"
+   ],
+   "album": "Nonchalances",
+   "year": 1986,
+   "annee_corrigee": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2735af58ff7796a3285d3973eed",
+   "preview": "https://p.scdn.co/mp3-preview/105aad67fb7f3129dfeec797645da062ca5455df?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 179333,
+   "isrc": "FRZ418510000",
+   "popularity": 47
+  },
+  {
+   "id": "spotify:track:70uAATa6l9BHWfAMYFV28u",
+   "title": "Chante",
+   "displayTitle": "Chante",
+   "artists": [
+    "Les Forbans"
+   ],
+   "album": "La Megacompil Des Forbans",
+   "year": 1990,
+   "annee_corrigee": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273be6f5d9b5debb8e5e940b5a5",
+   "preview": "https://p.scdn.co/mp3-preview/79484abe40944c4bb38dbeed2e2fe78971d5fc2f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 178400,
+   "isrc": "FRZ028201980",
+   "popularity": 47
+  },
+  {
+   "id": "spotify:track:230WQfgxWrDowOttZT7Lhq",
+   "title": "Mon papa à moi est un gangster",
+   "displayTitle": "Mon papa à moi est un gangster",
+   "artists": [
+    "Stomy Bugsy"
+   ],
+   "album": "Le calibre qu'il te faut",
+   "year": 1996,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737b28476ee66bf6d3b086ec03",
+   "preview": "https://p.scdn.co/mp3-preview/4dadc2db017fd67505da9ba5b54f7270e7590f6e?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 361240,
+   "isrc": "FRZ089602640",
+   "popularity": 47
+  },
+  {
+   "id": "spotify:track:1kAl7tpw3oKnK1seYQ9PIh",
+   "title": "Au café des délices",
+   "displayTitle": "Au café des délices",
+   "artists": [
+    "Patrick Bruel"
+   ],
+   "album": "Juste avant",
+   "year": 1999,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273323be5370a026e44d6a9eb35",
+   "preview": "https://p.scdn.co/mp3-preview/521cf51b5c7d932d35388d3240ea0532f87f4262?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 283546,
+   "isrc": "FRR069900010",
+   "popularity": 46
+  },
+  {
+   "id": "spotify:track:5wwcuzze9fCy8rgVd1Sb9t",
+   "title": "Aimons-Nous Vivants",
+   "displayTitle": "Aimons-Nous Vivants",
+   "artists": [
+    "François Valéry"
+   ],
+   "album": "François Valéry 1987 - 1991",
+   "year": 2008,
+   "annee_corrigee": 1989,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a7b8a9efbecb21a4af7cfdf8",
+   "preview": "https://p.scdn.co/mp3-preview/20fdfaa00e42765efe9ae69bb7cb868475ef6a1b?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 233226,
+   "isrc": "FR6V80818834",
+   "popularity": 46
+  },
+  {
+   "id": "spotify:track:5CsO52MwxKrkgEMYBueBKB",
+   "title": "La danse des canards - Original Radio Edit 1980",
+   "displayTitle": "La danse des canards - Original Radio Edit 1980",
+   "artists": [
+    "Jj Lionel"
+   ],
+   "album": "La danse des canards (Original Radio Edit 1980)",
+   "year": 1980,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273334c17e29d3bc32a2aa62375",
+   "preview": "https://p.scdn.co/mp3-preview/5ef8871ff0259072392acabeb0ac35aa53040909?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 162066,
+   "isrc": "FR6V88000031",
+   "popularity": 46
+  },
+  {
+   "id": "spotify:track:0Kr57gzJjexm8TF0l0JPLD",
+   "title": "J'aime la vie",
+   "displayTitle": "J'aime la vie",
+   "artists": [
+    "Sandra Kim"
+   ],
+   "album": "J'aime la vie (Expanded Edition)",
+   "year": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273c59a6fda476754432d52c161",
+   "preview": "https://p.scdn.co/mp3-preview/e07f6e071c2b3b58afdb727c48ff8947fbeb557d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 184794,
+   "isrc": "BEU768600010",
+   "popularity": 46
+  },
+  {
+   "id": "spotify:track:34cT8Qvq2IYoqCQ3dlNvrW",
+   "title": "Mangez-moi ! Mangez-moi ! - Ragga Mix",
+   "displayTitle": "Mangez-moi ! Mangez-moi !",
+   "artists": [
+    "Billy Ze Kick et Les Gamins En Folie"
+   ],
+   "album": "Billy Ze Kick Et Les Gamins En Folie",
+   "year": 1994,
+   "annee_corrigee": 1993,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273ae783edabd2ee31393932f3d",
+   "preview": "https://p.scdn.co/mp3-preview/b05822e92b29793d9c64a66d0be15b6e97406f6f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 232333,
+   "isrc": "FRY149300180",
+   "popularity": 46
+  },
+  {
+   "id": "spotify:track:0zti3ngibwJFUDvKBcFSyS",
+   "title": "Chanter pour ceux qui sont loin de chez eux",
+   "displayTitle": "Chanter pour ceux qui sont loin de chez eux",
+   "artists": [
+    "Lââm"
+   ],
+   "album": "Persévérance",
+   "year": 1999,
+   "annee_corrigee": 1998,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2739c9c60f00ab8458a48b1f393",
+   "preview": "https://p.scdn.co/mp3-preview/906bc7267c7273f8a711c71ec109ed550d5fef6d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 261239,
+   "isrc": "FRW939800001",
+   "popularity": 45
+  },
+  {
+   "id": "spotify:track:4AAwQy6zMT18yh73S4CZvU",
+   "title": "Suzette",
+   "displayTitle": "Suzette",
+   "artists": [
+    "Dany Brillant"
+   ],
+   "album": "C'est ça qui est bon",
+   "year": 1991,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273376787a510186718220f077c",
+   "preview": "https://p.scdn.co/mp3-preview/4ed11874b69c19bfa9416ebae8cb81ec7f99c906?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 231266,
+   "isrc": "FRT209100060",
+   "popularity": 44
+  },
+  {
+   "id": "spotify:track:0N5CYWRhlWxh2YCAQA2t5r",
+   "title": "Est-ce que tu viens pour les vacances ?",
+   "displayTitle": "Est-ce que tu viens pour les vacances ?",
+   "artists": [
+    "David et Jonathan"
+   ],
+   "album": "Coeur de gosse",
+   "year": 1988,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2731c53a06a7e35fcd9ee58c659",
+   "preview": "https://p.scdn.co/mp3-preview/e2f30490def95b78bcbc883f0d0ce83ea42db5ad?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 269493,
+   "isrc": "FRG968800050",
+   "popularity": 44
+  },
+  {
+   "id": "spotify:track:14GOypK5KehW4KXSCG9T1Y",
+   "title": "J'aurais voulu te dire",
+   "displayTitle": "J'aurais voulu te dire",
+   "artists": [
+    "Caroline Legrand"
+   ],
+   "album": "J'aurais voulu te dire",
+   "year": 2019,
+   "annee_corrigee": 1989,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27394f203226b6d9eed973cedd0",
+   "preview": "https://p.scdn.co/mp3-preview/73e314bd980df000e07ea235dcf2c5ae87b1cccb?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 227065,
+   "isrc": "FRP2A8800010",
+   "popularity": 44
+  },
+  {
+   "id": "spotify:track:3nYFDd5TLhBkj3bJtqqK5X",
+   "title": "C'est bon pour le moral",
+   "displayTitle": "C'est bon pour le moral",
+   "artists": [
+    "La Compagnie Créole"
+   ],
+   "album": "Vive le Douanier Rousseau",
+   "year": 1983,
+   "annee_corrigee": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27327777e98d8f9eb1dea4421d2",
+   "preview": "https://p.scdn.co/mp3-preview/ec8218a387ba13e967b2be2cd83c1a5ffc8595f2?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 259293,
+   "isrc": "FR58F8300300",
+   "popularity": 43
+  },
+  {
+   "id": "spotify:track:463seeNOygIQDoj1W7kGEr",
+   "title": "Sûr et certain",
+   "displayTitle": "Sûr et certain",
+   "artists": [
+    "Tonton David"
+   ],
+   "album": "Allez leur dire",
+   "year": 1994,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27380225c3ca989468326940b1f",
+   "preview": "https://p.scdn.co/mp3-preview/5facc806b205254f4aea568c7c6a4a81330588dd?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 235626,
+   "isrc": "FRY689400330",
+   "popularity": 43
+  },
+  {
+   "id": "spotify:track:4SUywsuljKsUnFm0sE63Mq",
+   "title": "T'as le look coco - Version originale 1984",
+   "displayTitle": "T'as le look coco",
+   "artists": [
+    "Laroche Valmont"
+   ],
+   "album": "T'as le look coco & co, vol. 1 (Best of versions originales, covers et remixes)",
+   "year": 2020,
+   "annee_corrigee": 1984,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273fca7be11cf5426f5bf07c201",
+   "preview": "https://p.scdn.co/mp3-preview/30667e55dc5fcc6406e491045e79aa97b2fe18a6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 204395,
+   "isrc": "GB45U8414700",
+   "popularity": 41
+  },
+  {
+   "id": "spotify:track:4USWUIz0DkIU6Qg9TesJkd",
+   "title": "Du rhum, des femmes",
+   "displayTitle": "Du rhum, des femmes",
+   "artists": [
+    "Soldat Louis"
+   ],
+   "album": "Première bordée",
+   "year": 1988,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273bdd36c9afe1eb8d7f9281b1c",
+   "preview": "https://p.scdn.co/mp3-preview/53efd6654ef79028fa81afcfd035ceeca3e92090?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 179933,
+   "isrc": "FRF468800100",
+   "popularity": 41
+  },
+  {
+   "id": "spotify:track:2ZYjUp1JiVpqdi4sP9EfOL",
+   "title": "Hou la menteuse",
+   "displayTitle": "Hou la menteuse",
+   "artists": [
+    "Dorothée"
+   ],
+   "album": "Hou ! La menteuse",
+   "year": 1982,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273eb0b61d1df0031ae75d13cee",
+   "preview": "https://p.scdn.co/mp3-preview/9cab11a3eaca85b0b3e42f2c1ba0a96a961ebfe6?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 154840,
+   "isrc": "FRE428200020",
+   "popularity": 40
+  },
+  {
+   "id": "spotify:track:2cK1DW6Od3BylERFN6QHqx",
+   "title": "Nouveau western",
+   "displayTitle": "Nouveau western",
+   "artists": [
+    "MC Solaar"
+   ],
+   "album": "Nouveau western",
+   "year": 1994,
+   "annee_corrigee": 1993,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737a9ca169cc10cbd02f9f5a8d",
+   "preview": "https://p.scdn.co/mp3-preview/28068a16d5b553fb1bf6711a75b87f27e1b43bff?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 274026,
+   "isrc": "FRZ029302610",
+   "popularity": 39
+  },
+  {
+   "id": "spotify:track:1hSfy2mQ4UGy93eVU4wrKP",
+   "title": "Tout simplement (tout doucement)",
+   "displayTitle": "Tout simplement (tout doucement)",
+   "artists": [
+    "Bibie"
+   ],
+   "album": "Les années 80 en France",
+   "year": 2021,
+   "annee_corrigee": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273a13b1d8a82ce99f98bb68e3f",
+   "preview": "https://p.scdn.co/mp3-preview/fa9cf4680d18c837622017b4185746234778e901?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 251533,
+   "isrc": "FR25F8600970",
+   "popularity": 39
+  },
+  {
+   "id": "spotify:track:4r2HwSAerK0TNpqWsJeeH0",
+   "title": "Mets de l'huile !",
+   "displayTitle": "Mets de l'huile !",
+   "artists": [
+    "Regg'Lyss"
+   ],
+   "album": "Regg'Lyss... Mets de l'huile !",
+   "year": 1992,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273353439219540fc4d33236b1e",
+   "preview": "https://p.scdn.co/mp3-preview/09fa4dafdfe01764c215472e9623c638a05ea31f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 247640,
+   "isrc": "FR6F31924920",
+   "popularity": 39
+  },
+  {
+   "id": "spotify:track:6SrpzGCbDVuuJ9ruApUKRQ",
+   "title": "Un roman d'amitié",
+   "displayTitle": "Un roman d'amitié",
+   "artists": [
+    "Elsa Lunghini",
+    "Glenn Medeiros"
+   ],
+   "album": "L'essentiel",
+   "year": 1997,
+   "annee_corrigee": 1988,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b48a0f52cda0d9e9ce02fc71",
+   "preview": "https://p.scdn.co/mp3-preview/75a9a99b2213846ff8fe98194703ef193a296a1d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 264133,
+   "isrc": "FR10F8800080",
+   "popularity": 39
+  },
+  {
+   "id": "spotify:track:4UxNT9V52AYVpPzPI7599s",
+   "title": "Emmène-Moi",
+   "displayTitle": "Emmène-Moi",
+   "artists": [
+    "Allan Theo"
+   ],
+   "album": "Emmène-Moi (Deluxe edition)",
+   "year": 2022,
+   "annee_corrigee": 1997,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736e56c150b4429dbbdcfb8f32",
+   "preview": "https://p.scdn.co/mp3-preview/54597d60272099812aef1f74bf0da0997938c863?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 223830,
+   "isrc": "FR9W12234741",
+   "popularity": 38
+  },
+  {
+   "id": "spotify:track:4ifM8vo1hvdAWoF6Mn0PMn",
+   "title": "Un amour de vacances",
+   "displayTitle": "Un amour de vacances",
+   "artists": [
+    "Christophe Rippert"
+   ],
+   "album": "Un amour de vacances",
+   "year": 1993,
+   "annee_corrigee": 1992,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2738bf4ca5d9bd98a5e66a14d3f",
+   "preview": "https://p.scdn.co/mp3-preview/b146ce9b9a8b770b09ce4662b51539859d5ffe3f?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 210333,
+   "isrc": "FRE429300450",
+   "popularity": 36
+  },
+  {
+   "id": "spotify:track:6SbQwxU6ZPLqAWAgLx6tdv",
+   "title": "À toutes les filles",
+   "displayTitle": "À toutes les filles",
+   "artists": [
+    "Didier Barbelivien",
+    "Félix Gray"
+   ],
+   "album": "Les amours cassées",
+   "year": 1991,
+   "annee_corrigee": 1990,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273066308ab96bf5a0d8a14ae3a",
+   "preview": "https://p.scdn.co/mp3-preview/a0d621569bf8827a5a7eb715fcf59d87d8a541ce?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 254720,
+   "isrc": "FRG939100120",
+   "popularity": 35
+  },
+  {
+   "id": "spotify:track:7BSHykSC5uTxPgcGSCveSN",
+   "title": "Vous êtes fous - Single edit",
+   "displayTitle": "Vous êtes fous",
+   "artists": [
+    "Benny B",
+    "DJ Daddy K"
+   ],
+   "album": "Vous êtes fous ! (feat. Daddy K)",
+   "year": 2012,
+   "annee_corrigee": 1990,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f021f461080ffac2a48fbfe2",
+   "preview": "https://p.scdn.co/mp3-preview/bca6c649200f1c43dbb102e12d7ca31caaf737ac?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 199040,
+   "isrc": "BEZ441210038",
+   "popularity": 33
+  },
+  {
+   "id": "spotify:track:3LrOPsejwqPlz5gQyQMJFv",
+   "title": "Raide Dingue De Toi - Radio Edit",
+   "displayTitle": "Raide Dingue De Toi",
+   "artists": [
+    "G Squad"
+   ],
+   "album": "G. Squad",
+   "year": 1996,
+   "cover": "https://i.scdn.co/image/ab67616d0000b27386fb38a2a3a2b5371b7dcbfe",
+   "preview": "https://p.scdn.co/mp3-preview/e68f4c5fb7889ecf38325d3852cf9c6cf87e8bb0?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 192666,
+   "isrc": "FRZ059600160",
+   "popularity": 31
+  },
+  {
+   "id": "spotify:track:5RVxj4kzOBCHqsTPsLFUqY",
+   "title": "Je m'appelle Hélène",
+   "displayTitle": "Je m'appelle Hélène",
+   "artists": [
+    "Helene"
+   ],
+   "album": "Hélène",
+   "year": 1993,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273dabd4abd8d71e60c25a454c1",
+   "preview": "https://p.scdn.co/mp3-preview/cf1a46c9cb60b3cfe5971cc861510bce3e0ad3f0?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 229293,
+   "isrc": "FRE429300890",
+   "popularity": 28
+  },
+  {
+   "id": "spotify:track:6VUw1TBkg9QNOzLtP4jmhw",
+   "title": "Toi mon toit - Extended Version",
+   "displayTitle": "Toi mon toit",
+   "artists": [
+    "Elli Medeiros"
+   ],
+   "album": "Bom Bom",
+   "year": 1987,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273527283df0635abccc21cc0ff",
+   "preview": "https://p.scdn.co/mp3-preview/3fce7f6d31f10522baef1f571c0e7c090905a6e3?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 383973,
+   "isrc": "FRZ018701600",
+   "popularity": 26
+  },
+  {
+   "id": "spotify:track:467ctvtA07SWvCmjrE95gw",
+   "title": "La queuleuleu",
+   "displayTitle": "La queuleuleu",
+   "artists": [
+    "Bézu"
+   ],
+   "album": "Bézu chante les plus grands tubes d'ambiance (Le disque d'or de la fête)",
+   "year": 2006,
+   "annee_corrigee": 1987,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273eb6912d16ace78da129f97a7",
+   "preview": "https://p.scdn.co/mp3-preview/6fa5946f6edd719a3508d138bf7c008f0dc05cc8?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 251013,
+   "isrc": "FR6V80618651",
+   "popularity": 17
+  },
+  {
+   "id": "spotify:track:5In3pvQJM6E1ckhsZS4vzM",
+   "title": "Viens boire un p'tit coup à la maison",
+   "displayTitle": "Viens boire un p'tit coup à la maison",
+   "artists": [
+    "Licence IV"
+   ],
+   "album": "Génération Top 50 spécial chanson française",
+   "year": 2021,
+   "annee_corrigee": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2737daa30183a945dc66867e867",
+   "preview": "https://p.scdn.co/mp3-preview/a95384ff5b1067e2c699eecd87167cefc2423da1?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 208044,
+   "isrc": "FRG918700020",
+   "popularity": 14
+  },
+  {
+   "id": "spotify:track:4DyI5W9u1mM3vmXtqWq2wC",
+   "title": "Ouragan",
+   "displayTitle": "Ouragan",
+   "artists": [
+    "Stephanie"
+   ],
+   "album": "Ouragan",
+   "year": 2020,
+   "annee_corrigee": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273442be594256638f27301b87b",
+   "preview": "https://p.scdn.co/mp3-preview/a050a3b2b7fbd683f43594565ec138d360ddbb17?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 280840,
+   "isrc": "GBBXS2100157",
+   "popularity": 2
+  },
+  {
+   "id": "spotify:track:5lgjlZSujTErTw7FUoCxj9",
+   "title": "Lucie",
+   "displayTitle": "Lucie",
+   "artists": [
+    "Pascal Obispo"
+   ],
+   "album": "Superflu",
+   "year": 1996,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273b4930c0c18e453f60eb330d9",
+   "preview": "https://p.scdn.co/mp3-preview/938a8e2f732fd272699e43ac94bd99c24e5cb7e4?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 255573,
+   "isrc": "FRZ089602160",
+   "popularity": 2
+  },
+  {
+   "id": "spotify:track:4avt9wdU3AuLGSu4GFTsu0",
+   "title": "C'est l'amour (Version originale)",
+   "displayTitle": "C'est l'amour",
+   "artists": [
+    "Léopold Nord & Vous"
+   ],
+   "album": "C'est l'amour",
+   "year": 2007,
+   "annee_corrigee": 1987,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273f0e10154cc9ffbd5f77efb10",
+   "preview": "https://p.scdn.co/mp3-preview/47eae40121465281e03f887a9bca52e95e33a71a?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 204600,
+   "isrc": "BEB018766601",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:4XxsxKcIdc16s6FwS6A09A",
+   "title": "Une femme avec une femme",
+   "displayTitle": "Une femme avec une femme",
+   "artists": [
+    "Mecano"
+   ],
+   "album": "Descanso Dominical / Une Femme Avec Une Femme",
+   "year": 1988,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2734831b30e1e2f02b49450dbcd",
+   "preview": "https://p.scdn.co/mp3-preview/2b95df514dc26c057dd876b33ae7600e0b487370?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 246053,
+   "isrc": "ES5028800053",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:0Mysw4Rzf33PbpEfccKEBB",
+   "title": "Boule de flipper",
+   "displayTitle": "Boule de flipper",
+   "artists": [
+    "Corynne Charby"
+   ],
+   "album": "Toi",
+   "year": 1987,
+   "annee_corrigee": 1986,
+   "cover": "https://i.scdn.co/image/ab67616d0000b273eec099f05dea85fad1ef90cb",
+   "preview": "https://p.scdn.co/mp3-preview/a9fd55fe458f039e33d246e87449bdc79e885ba9?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 206973,
+   "isrc": "FR6V80464187",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:60WiEteADDUQKn62YIrlBx",
+   "title": "Cargo - 2024 Remaster",
+   "displayTitle": "Cargo",
+   "artists": [
+    "Axel Bauer"
+   ],
+   "album": "Cargo - EP (2024 Remaster)",
+   "year": 1984,
+   "annee_corrigee": 1983,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2732f1d02be6ce61ce2f5feabdd",
+   "preview": "https://p.scdn.co/mp3-preview/99fb36b8d9148ad1fbad5191cdd97bf591866571?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 290600,
+   "isrc": "FR2F48300090",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:7F3O4ogouBKl7rBFBOfa1T",
+   "title": "Les bêtises - Version originale 1986",
+   "displayTitle": "Les bêtises",
+   "artists": [
+    "Sabine Paturel"
+   ],
+   "album": "Les bêtises (Version originale 1986)",
+   "year": 1985,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2736289606a59b67176a293ed99",
+   "preview": "https://p.scdn.co/mp3-preview/7f05f5bb5a4f7be2c957c18e7bb04eab6b286956?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 186400,
+   "isrc": "FR6V88500091",
+   "popularity": 0
+  },
+  {
+   "id": "spotify:track:2kgiIwKbiJk1tKZ8YRg0da",
+   "title": "Le rital",
+   "displayTitle": "Le rital",
+   "artists": [
+    "Claude Barzotti"
+   ],
+   "album": "Le rital",
+   "year": 1984,
+   "annee_corrigee": 1983,
+   "cover": "https://i.scdn.co/image/ab67616d0000b2730818faae4e1e557457347576",
+   "preview": "https://p.scdn.co/mp3-preview/a59f074ef2025987603510357f7c61c55aca5a5d?cid=9950ac751e34487dbbe027c4fd7f8e99",
+   "durationMs": 213506,
+   "isrc": "FRZ088300147",
+   "popularity": 0
+  }
+ ]
+}
