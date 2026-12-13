@@ -3,6 +3,7 @@
   import BigButton from '../../../lib/ui/BigButton.svelte';
   import Icon from '../../../lib/ui/Icon.svelte';
   import Screen from '../../../lib/ui/Screen.svelte';
+  import { periodLabel } from '../logic/period';
   import { playlists } from '../playlists';
 
   /** « Quelle musique ? » : choix de la playlist. */
@@ -10,10 +11,6 @@
 
   const SOON: string[] = [];
   let selected = $state(playlists[0].id);
-  const decade = (years: (number | null)[]) => {
-    const ys = years.filter((y): y is number => !!y);
-    return ys.length ? `des années ${String(Math.floor(Math.min(...ys) / 10) * 10).slice(2)} à aujourd'hui` : '';
-  };
 </script>
 
 <Screen color="blindtest" eyebrow="Blindtest · étape 2 sur 2" title="Quelle musique ?" back={onback} backLabel="Retour aux joueurs">
@@ -30,7 +27,7 @@
       <span class="art"><Icon name="music" size={34} /></span>
       <span class="txt">
         <span class="name">{p.name}</span>
-        <span class="meta">{p.tracks.length} titres · {decade(p.tracks.map((t) => t.annee_corrigee ?? t.year))}</span>
+        <span class="meta">{p.tracks.length} titres · {periodLabel(p.tracks.map((t) => t.annee_corrigee ?? t.year))}</span>
       </span>
       {#if p.id === selected}<span class="check"><Icon name="check" size={18} stroke={3.2} /></span>{/if}
     </button>
