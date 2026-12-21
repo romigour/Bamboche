@@ -6,7 +6,7 @@ export const loupgarou: GameModule = {
   color: 'loupgarou',
   icon: 'moon',
   players: { min: 5, max: 20 },
-  status: 'bientot',
+  status: 'disponible',
   route: '/loupgarou',
   settings: [],
 };

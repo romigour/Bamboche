@@ -45,9 +45,10 @@ test('Undercover est disponible, route /undercover, 3 joueurs minimum', () => {
   expect(u.players.min).toBe(3);
 });
 
-test('Loup-Garou : route /loupgarou, 5 à 20 joueurs, couleur et icône', () => {
+test('Loup-Garou est disponible : route /loupgarou, 5 à 20 joueurs, couleur et icône', () => {
   expect(gameById('loupgarou')).toMatchObject({
     name: 'Loup-Garou',
+    status: 'disponible',
     color: 'loupgarou',
     icon: 'moon',
     players: { min: 5, max: 20 },

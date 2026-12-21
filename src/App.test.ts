@@ -1,12 +1,18 @@
 import { fireEvent, render, screen } from '@testing-library/svelte';
 import { tick } from 'svelte';
-import { expect, test } from 'vitest';
+import { expect, test, vi } from 'vitest';
 import { createGame } from './games/timeup/logic/game';
 import { createSheet } from './games/scores/logic/sheet';
 import { currentSheet, finishSheet, scoreHistory } from './games/scores/session';
 import { startGame } from './games/timeup/session';
 import { navigate } from './lib/router';
 import App from './App.svelte';
+
+// La nuit du Loup-Garou coupe la voix en se démontant : pas de vrai lecteur audio ici.
+vi.mock('./games/loupgarou/voice/narrator', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('./games/loupgarou/voice/narrator')>()),
+  createNarrator: () => ({ say: async () => {}, pause: async () => {}, stop: () => {} }),
+}));
 
 test('revenir à l’accueil pendant une partie propose de la reprendre, sans recharger', async () => {
   navigate('/');
@@ -56,6 +62,25 @@ test('une partie de Blindtest sauvegardée est proposée sur l’accueil', async
   await tick();
   expect(screen.getByText('Une partie est en cours')).toBeInTheDocument();
   expect(screen.getByText(/Blindtest · Extrait 1 \/ 2/)).toBeInTheDocument();
+});
+
+test('une partie de Loup-Garou sauvegardée est proposée sur l’accueil', async () => {
+  const { game } = await import('./games/loupgarou/logic/fixtures');
+  const { abandonLoupGarou, startLoupGarou } = await import('./games/loupgarou/session');
+  const base = game({ a: 'loup', b: 'voyante', c: 'villageois', d: 'villageois', e: 'villageois' });
+  navigate('/');
+  render(App);
+  startLoupGarou({ ...base, phase: 'night', night: { ...base.night, number: 2, steps: ['voyante', 'loups'], index: 0 } });
+  await tick();
+  expect(screen.getByRole('button', { name: 'Reprendre la nuit' })).toBeInTheDocument();
+  navigate('/');
+  await tick();
+  expect(screen.getByText('Une partie est en cours')).toBeInTheDocument();
+  expect(screen.getByText('Loup-Garou · Nuit 2')).toBeInTheDocument();
+  expect(screen.getByText('5 joueurs en vie')).toBeInTheDocument();
+  await fireEvent.click(screen.getByRole('button', { name: /Reprendre la partie/ }));
+  expect(screen.getByRole('button', { name: 'Reprendre la nuit' })).toBeInTheDocument();
+  abandonLoupGarou();
 });
 
 test('la carte Feuille de score ouvre le sous-menu', async () => {

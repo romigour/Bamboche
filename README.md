@@ -2,7 +2,7 @@
 
 Jeux de soirée sur un seul téléphone, qu'on se passe de main en main. Application web installable (PWA), qui fonctionne hors ligne, sans compte ni serveur.
 
-Jeux disponibles : **Time Up**, **Blindtest** (qui a besoin d'Internet pour la musique), **Undercover** et **Cris d'animaux** (sons téléchargés à la première partie, puis hors ligne).
+Jeux disponibles : **Time Up**, **Blindtest** (qui a besoin d'Internet pour la musique), **Undercover**, **Loup-Garou** (sans meneur : le téléphone posé au milieu mène la nuit à voix haute ; voix incluse, hors ligne) et **Cris d'animaux** (sons téléchargés à la première partie, puis hors ligne).
 
 ## Lancer en local
 

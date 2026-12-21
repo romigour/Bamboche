@@ -13,6 +13,8 @@
   import UndercoverApp from './games/undercover/UndercoverApp.svelte';
   import UndercoverPlay from './games/undercover/Play.svelte';
   import LoupGarouApp from './games/loupgarou/LoupGarouApp.svelte';
+  import LoupGarouPlay from './games/loupgarou/Play.svelte';
+  import { abandonLoupGarou, loadSavedLoupGarou, resumeLines as loupGarouLines } from './games/loupgarou/session';
   import AnimauxApp from './games/animaux/AnimauxApp.svelte';
   import AnimauxPlay from './games/animaux/Play.svelte';
   import { abandonAnimaux, loadSavedAnimaux, resumeLines as animauxLines } from './games/animaux/session';
@@ -65,6 +67,11 @@
       if (!s) return null;
       return { game: gameById('undercover')!, lines: resumeLines(s), route: '/undercover/partie', abandon: abandonUndercover };
     }
+    if (active?.gameId === 'loupgarou') {
+      const s = loadSavedLoupGarou();
+      if (!s) return null;
+      return { game: gameById('loupgarou')!, lines: loupGarouLines(s), route: '/loupgarou/partie', abandon: abandonLoupGarou };
+    }
     if (active?.gameId === 'animaux') {
       const s = loadSavedAnimaux();
       if (!s) return null;
@@ -103,6 +110,8 @@
   <UndercoverPlay />
 {:else if $route.path === '/loupgarou'}
   <LoupGarouApp onhome={() => navigate('/')} />
+{:else if $route.path === '/loupgarou/partie'}
+  <LoupGarouPlay />
 {:else if $route.path === '/animaux'}
   <AnimauxApp onhome={() => navigate('/')} />
 {:else if $route.path === '/animaux/credits'}
