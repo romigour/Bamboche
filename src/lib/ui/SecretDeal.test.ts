@@ -62,3 +62,15 @@ test('Quitter : titre et sous-titre par défaut', async () => {
   await fireEvent.click(screen.getByRole('button', { name: 'Oui, quitter' }));
   expect(onquit).toHaveBeenCalledOnce();
 });
+
+test('double tap sur « Non, on continue » : le secret reste caché', async () => {
+  render(SecretDeal, { ...props, onquit: () => {} });
+  vi.advanceTimersByTime(1000);
+  await fireEvent.click(screen.getByRole('button', { name: 'Quitter' }));
+  await fireEvent.click(screen.getByRole('button', { name: 'Non, on continue' }));
+  await fireEvent.click(voir());
+  expect(screen.queryByText('Voyante')).toBeNull();
+  vi.advanceTimersByTime(1000);
+  await fireEvent.click(voir());
+  expect(screen.getByText('Voyante')).toBeInTheDocument();
+});

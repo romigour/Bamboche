@@ -55,7 +55,10 @@
     title={quitTitle}
     subtitle={quitSubtitle}
     actionLabel="Non, on continue"
-    onaction={() => (confirmQuit = false)}
+    onaction={() => {
+      confirmQuit = false;
+      guard = deadTime();
+    }}
   >
     <BigButton variant="ko" size="md" onclick={() => onquit?.()}>Oui, quitter</BigButton>
   </TransitionScreen>
