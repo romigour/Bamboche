@@ -6,8 +6,8 @@ test('les ids des jeux sont uniques', () => {
   expect(new Set(ids).size).toBe(ids.length);
 });
 
-test("l'ordre d'affichage est timeup, blindtest, undercover, animaux, scores", () => {
-  expect(games.map((g) => g.id)).toEqual(['timeup', 'blindtest', 'undercover', 'animaux', 'scores']);
+test("l'ordre d'affichage est timeup, blindtest, undercover, loupgarou, animaux, scores", () => {
+  expect(games.map((g) => g.id)).toEqual(['timeup', 'blindtest', 'undercover', 'loupgarou', 'animaux', 'scores']);
 });
 
 test("Cris d'animaux est disponible, route /animaux, 2 joueurs minimum, avec ses réglages", () => {
@@ -43,6 +43,17 @@ test('Undercover est disponible, route /undercover, 3 joueurs minimum', () => {
   expect(u.status).toBe('disponible');
   expect(u.route).toBe('/undercover');
   expect(u.players.min).toBe(3);
+});
+
+test('Loup-Garou : route /loupgarou, 5 à 20 joueurs, couleur et icône', () => {
+  expect(gameById('loupgarou')).toMatchObject({
+    name: 'Loup-Garou',
+    color: 'loupgarou',
+    icon: 'moon',
+    players: { min: 5, max: 20 },
+    route: '/loupgarou',
+    settings: [],
+  });
 });
 
 test('le Blindtest est disponible avec ses réglages', () => {

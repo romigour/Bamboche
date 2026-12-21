@@ -80,7 +80,7 @@ Le partenaire a choisi : Svelte (option 1) ; extraits issus d'Exportify en v1, S
 ## 6. Charte graphique (décidée, voir canvas)
 
 - **Fonds** : Nuit `#1A1033`, Surface `#2A1D52`, Surface+ `#3A2A6B`, ligne `#4B3A80`. Texte `#FFFFFF`, texte doux `#C9BFEA`.
-- **Couleurs** (texte nuit dessus), avec ombre pleine : Pop/action `#FFD23F`/`#C99A00`, Time Up `#FF8A3D`/`#C85A14`, Blindtest `#FF5C9A`/`#C42E6A`, Hipster `#3DD6D0`/`#1A9A95`, Undercover `#A98BFF`/`#6E4FD6`, Trouvé `#4ADE80`/`#1E9E50`, Raté/passer `#FF6B6B`/`#C02E2E`.
+- **Couleurs** (texte nuit dessus), avec ombre pleine : Pop/action `#FFD23F`/`#C99A00`, Time Up `#FF8A3D`/`#C85A14`, Blindtest `#FF5C9A`/`#C42E6A`, Hipster `#3DD6D0`/`#1A9A95`, Undercover `#A98BFF`/`#6E4FD6`, Loup-Garou `#6C9CFF`/`#3B64C9`, Trouvé `#4ADE80`/`#1E9E50`, Raté/passer `#FF6B6B`/`#C02E2E`.
 - **Typo** : Fredoka (titres, boutons, chiffres ; 500–700), Nunito (texte ; 400–800). Échelle : géant 96, titre 32, sous-titre 22, texte 17, label 13 (majuscules, espacé).
 - **Boutons « touche de jeu »** : ombre pleine de 6 px sous le bouton ; à l'appui, le bouton descend de 4 px. Hauteurs 64 (principal), 56 (secondaire/icône), ~100 (actions de jeu). Rayon 22. **Un seul bouton jaune par écran.** Cibles ≥ 56 px.
 - **Une couleur = un jeu** : l'en-tête et les accents de chaque écran de jeu prennent la couleur du jeu.

@@ -1,7 +1,7 @@
 export type IconName =
   | 'play' | 'back' | 'settings' | 'users' | 'timer' | 'music' | 'disc' | 'eye' | 'eyeoff'
   | 'check' | 'cross' | 'pause' | 'plus' | 'minus' | 'shuffle' | 'chevron' | 'trash' | 'edit'
-  | 'undo' | 'trophy' | 'volume' | 'volumeoff' | 'skip' | 'home' | 'refresh' | 'paw';
+  | 'undo' | 'trophy' | 'volume' | 'volumeoff' | 'skip' | 'home' | 'refresh' | 'paw' | 'moon';
 
 /** Tracés 24×24 au trait arrondi. `fill: true` pour les formes pleines. */
 export const ICONS: Record<IconName, { d: string; circles?: [number, number, number][]; fill?: boolean }> = {
@@ -34,5 +34,6 @@ export const ICONS: Record<IconName, { d: string; circles?: [number, number, num
     circles: [[5.8, 10.2, 2.1], [9.4, 6, 2.1], [14.6, 6, 2.1], [18.2, 10.2, 2.1]],
     fill: true,
   },
+  moon: { d: 'M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z' },
   refresh: { d: 'M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3M18 3v3.7h-3.7M6 21v-3.7h3.7' },
 };

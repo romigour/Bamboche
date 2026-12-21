@@ -12,6 +12,7 @@
   import { abandonUndercover, loadSavedUndercover, resumeLines } from './games/undercover/session';
   import UndercoverApp from './games/undercover/UndercoverApp.svelte';
   import UndercoverPlay from './games/undercover/Play.svelte';
+  import LoupGarouApp from './games/loupgarou/LoupGarouApp.svelte';
   import AnimauxApp from './games/animaux/AnimauxApp.svelte';
   import AnimauxPlay from './games/animaux/Play.svelte';
   import { abandonAnimaux, loadSavedAnimaux, resumeLines as animauxLines } from './games/animaux/session';
@@ -100,6 +101,8 @@
   <UndercoverApp onhome={() => navigate('/')} />
 {:else if $route.path === '/undercover/partie'}
   <UndercoverPlay />
+{:else if $route.path === '/loupgarou'}
+  <LoupGarouApp onhome={() => navigate('/')} />
 {:else if $route.path === '/animaux'}
   <AnimauxApp onhome={() => navigate('/')} />
 {:else if $route.path === '/animaux/credits'}
