@@ -52,7 +52,7 @@
     | { kind: 'panne' }
     | { kind: 'choix'; title: string; candidates: Person[]; count: 1 | 2 }
     | { kind: 'vision'; name: string; role: string }
-    | { kind: 'epaules' }
+    | { kind: 'epaules'; lovers: string }
     | { kind: 'sorciere'; victimName: string | null; life: boolean; death: boolean; candidates: Person[] };
 
   const NOIR: View = { kind: 'noir' };
@@ -129,7 +129,9 @@
           await apply((x) => chooseLovers(x, a, b));
         }
         await say('cupidon-epaules');
-        await ask({ kind: 'epaules' });
+        // les noms reviennent avec la consigne : après une reprise entre « Valider » et « C'est fait »,
+        // Cupidon les a peut-être oubliés (il est seul réveillé)
+        await ask({ kind: 'epaules', lovers: (s.lovers ?? []).map((id) => nameOf(s, id)).join(' et ') });
         await apply(cupidonDone);
         return;
       case 'voyante': {
@@ -231,7 +233,7 @@
       <p class="big">{view.role}</p>
       <BigButton variant="secondary" quiet onclick={done}>J'ai vu</BigButton>
     {:else if view.kind === 'epaules'}
-      <p class="line">Touche l'épaule des deux amoureux, puis reviens.</p>
+      <p class="line">Touche l'épaule de {view.lovers}, puis reviens.</p>
       <BigButton variant="secondary" quiet onclick={done}>C'est fait</BigButton>
     {:else if view.kind === 'sorciere'}
       <WitchStep

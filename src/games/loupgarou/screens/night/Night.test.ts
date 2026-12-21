@@ -197,7 +197,9 @@ test('Cupidon : deux amoureux, « va toucher les épaules », puis C’est fait'
   expectBlack();
   await t.finish();
   expect(button("C'est fait")).toBeInTheDocument();
-  for (const n of NAMES) expect(document.body.textContent).not.toContain(n);
+  // seul Cupidon est réveillé : il revoit les deux noms, et aucun autre
+  expect(screen.getByText("Touche l'épaule de Tom et Léa, puis reviens.")).toBeInTheDocument();
+  for (const n of ['Hugo', 'Inès', 'Zoé', 'Max']) expect(document.body.textContent).not.toContain(n);
   await fireEvent.click(button("C'est fait"));
   expect(t.state().night.index).toBe(0);
   await tap("C'est fait");
@@ -304,6 +306,8 @@ test('reprise de Cupidon, amoureux déjà choisis : pas de nouveau choix, épaul
   expect(t.calls).toEqual(['nuit-reprend', 'cupidon-reveil', 'cupidon-epaules']);
   expectBlack();
   await t.finish();
+  // Cupidon a pu oublier son choix : les noms reviennent avec la consigne
+  expect(screen.getByText("Touche l'épaule de Tom et Léa, puis reviens.")).toBeInTheDocument();
   await tap("C'est fait");
   expect(t.state().lovers).toEqual(['t', 'l']);
   expect(t.state().night.index).toBe(1);
