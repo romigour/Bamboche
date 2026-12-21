@@ -223,7 +223,7 @@ test('Sorcière : la victime des loups, rien d’enregistré avant la fin, puis 
   expect(t.calls).toEqual(['sorciere-reveil']);
   expectBlack();
   await t.finish();
-  expect(screen.getByText('Les loups ont choisi Léa.')).toBeInTheDocument();
+  expect(screen.getByText('Sauver Léa ?')).toBeInTheDocument();
   await tap('Sauver');
   expect(t.applied).not.toHaveBeenCalled();
   expect(screen.queryByRole('button', { name: 'Max' })).toBeNull(); // la Sorcière ne s'empoisonne pas
@@ -476,7 +476,7 @@ test('aucun bouton jaune la nuit', async () => {
   await t.finish(); // loups-dort
   await t.finish(); // pause
   await t.finish(); // sorciere-reveil
-  expect(screen.getByText('Les loups ont choisi Hugo.')).toBeInTheDocument();
+  expect(screen.getByText('Sauver Hugo ?')).toBeInTheDocument();
   noPop(); // Sorcière
   await tap('Non');
   noPop(); // poison

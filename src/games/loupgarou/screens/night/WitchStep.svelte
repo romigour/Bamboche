@@ -30,8 +30,11 @@
   let save = false;
   let done = false;
 
-  /** La victime est dite une fois : au-dessus de « La sauver ? », sinon au-dessus du poison. */
-  const showVictim = $derived(victimName !== null && (stage !== 'poison' || !life));
+  /**
+   * La victime est dite une fois : dans « Sauver Tom ? » quand la Sorcière a sa potion de vie ;
+   * sinon, sans pouvoir se prononcer sur la vie, en tête de son tour (au-dessus du poison ou de « plus de potion »).
+   */
+  const showVictim = $derived(victimName !== null && !life);
 
   function finish(poison: string | null) {
     if (done) return;
@@ -51,7 +54,7 @@
 {#if showVictim}<p class="line">Les loups ont choisi {victimName}.</p>{/if}
 
 {#if stage === 'save'}
-  <p class="ask">La sauver ?</p>
+  <p class="ask">Sauver {victimName} ?</p>
   <BigButton variant="secondary" onclick={decideSave(true)}>Sauver</BigButton>
   <BigButton variant="ghost" onclick={decideSave(false)}>Non</BigButton>
 {:else if stage === 'poison'}
@@ -76,5 +79,6 @@
     font-size: 32px;
     line-height: 1.1;
     opacity: 0.75;
+    overflow-wrap: anywhere;
   }
 </style>

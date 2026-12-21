@@ -37,12 +37,14 @@ test('sans potion : « Tu n’as plus de potion », OK → ondone({ save: false,
 
 test('sauver puis personne', async () => {
   const { ondone } = setup();
-  expect(screen.getByText('Les loups ont choisi Tom.')).toBeInTheDocument();
-  expect(screen.getByText('La sauver ?')).toBeInTheDocument();
+  // la victime est dite une fois : dans la question, sans « Les loups ont choisi » au-dessus
+  expect(screen.getByText('Sauver Tom ?')).toBeInTheDocument();
+  expect(screen.queryByText(/Les loups ont choisi/)).toBeNull();
   await tap('Sauver');
   // rien n'est décidé avant la toute fin
   expect(ondone).not.toHaveBeenCalled();
   expect(screen.getByText("Tuer quelqu'un ?")).toBeInTheDocument();
+  expect(screen.queryByText(/Les loups ont choisi/)).toBeNull();
   await tap('Personne');
   expect(ondone).toHaveBeenCalledOnce();
   expect(ondone).toHaveBeenCalledWith({ save: true, poison: null });
@@ -70,13 +72,13 @@ test('un double tap sur « Sauver » ne traverse pas vers la liste', async () =>
 test('un tap au montage est ignoré', async () => {
   setup();
   await fireEvent.click(button('Sauver'));
-  expect(screen.getByText('La sauver ?')).toBeInTheDocument();
+  expect(screen.getByText('Sauver Tom ?')).toBeInTheDocument();
 });
 
 test('sans potion de vie : la victime, puis directement le choix du poison', async () => {
   const { ondone } = setup({ life: false });
   expect(screen.getByText('Les loups ont choisi Tom.')).toBeInTheDocument();
-  expect(screen.queryByText('La sauver ?')).toBeNull();
+  expect(screen.queryByText('Sauver Tom ?')).toBeNull();
   expect(screen.getByText("Tuer quelqu'un ?")).toBeInTheDocument();
   await tap('Léa');
   await tap('Valider');
@@ -90,10 +92,10 @@ test('sans potion de mort : Sauver termine le tour', async () => {
   expect(ondone).toHaveBeenCalledWith({ save: true, poison: null });
 });
 
-test('sans victime : ni phrase sur la victime ni « La sauver ? »', async () => {
+test('sans victime : ni phrase sur la victime ni « Sauver … ? »', async () => {
   const { ondone } = setup({ victimName: null });
   expect(screen.queryByText(/Les loups ont choisi/)).toBeNull();
-  expect(screen.queryByText('La sauver ?')).toBeNull();
+  expect(screen.queryByText(/^Sauver .* \?$/)).toBeNull();
   await tap('Personne');
   expect(ondone).toHaveBeenCalledWith({ save: false, poison: null });
 });
