@@ -325,6 +325,19 @@ test('le Chasseur éliminé emporte le dernier loup : fin et phrase de victoire'
   expect(narrator.say.mock.calls.map(([id]) => id)).toEqual(['victoire-village']);
 });
 
+test('la phrase de victoire part dans le tap qui finit la partie (iOS), avant tout await', async () => {
+  // Hugo, le seul loup, vient d'être éliminé par le vote
+  lgGame.set(day({ phase: 'reveal', eliminated: 'p2', dead: [{ id: 'p2', cause: 'vote' }], after: 'ready' }));
+  render(Play);
+  vi.advanceTimersByTime(1000);
+  const clicked = fireEvent.click(screen.getByRole('button', { name: 'Continuer' }));
+  expect(narrator.say.mock.calls.map(([id]) => id)).toEqual(['victoire-village']);
+  await clicked;
+  expect(screen.getByText('Le village a gagné !')).toBeInTheDocument();
+  await flush();
+  expect(narrator.say).toHaveBeenCalledOnce();
+});
+
 test('fin : Rejouer relance la distribution avec les mêmes joueurs', async () => {
   lgGame.set(day({ phase: 'end', winner: 'village', dead: [{ id: 'p2', cause: 'vote' }] }));
   render(Play);

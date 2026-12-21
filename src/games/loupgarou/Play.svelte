@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onDestroy, onMount, tick } from 'svelte';
+  import { onDestroy, onMount } from 'svelte';
   import { appAudioPlayer } from '../../lib/audioPlayer';
   import { navigate } from '../../lib/router';
   import SecretDeal from '../../lib/ui/SecretDeal.svelte';
@@ -73,12 +73,11 @@
     const next = f(cur);
     if (next === cur) return;
     lgGame.set(next);
-    // fin atteinte pendant la session (jamais à la reprise d'une partie finie) : phrase de victoire,
-    // une fois l'écran à jour, pour qu'aucun écran de nuit qui se démonte ne la coupe
+    // fin atteinte pendant la session (jamais à la reprise d'une partie finie) : phrase de victoire, dans le
+    // geste du tap pour qu'iOS la joue même après un rechargement. La fin ne vient que d'un tap de jour
+    // (la nuit mène toujours à l'aube) : aucun écran de nuit ne se démonte en coupant la voix.
     const won = next.winner;
-    if (next.phase === 'end' && cur.phase !== 'end' && won) {
-      void tick().then(() => narrator.say(victoryPhrase(won)).catch(() => {}));
-    }
+    if (next.phase === 'end' && cur.phase !== 'end' && won) narrator.say(victoryPhrase(won)).catch(() => {});
   }
 
   function quit() {
