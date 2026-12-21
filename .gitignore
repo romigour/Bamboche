@@ -5,3 +5,5 @@ dev-dist/
 *.local
 coverage/
 scripts/.animaux-candidats/
+scripts/.piper/
+scripts/.voix-loupgarou/

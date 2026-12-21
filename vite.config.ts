@@ -31,7 +31,8 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,ico,woff,woff2,json}'],
+        // voix du Loup-Garou : petite (< 1,5 Mo), précachée pour jouer hors ligne dès l'installation
+        globPatterns: ['**/*.{js,css,html,svg,png,ico,woff,woff2,json}', 'loupgarou/voix/*.mp3'],
         navigateFallback: 'index.html',
         // sons et photos des Cris d'animaux : hors précache, téléchargés à la première partie
         runtimeCaching: [animauxRuntimeCaching],

@@ -10,7 +10,8 @@
     "test": "vitest run",
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "import-playlist": "vite-node scripts/import-playlist.ts",
-    "import-animals": "vite-node scripts/import-animals.ts"
+    "import-animals": "vite-node scripts/import-animals.ts",
+    "voix-loupgarou": "vite-node scripts/voix-loupgarou.ts"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^5.1.1",

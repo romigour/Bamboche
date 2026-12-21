@@ -104,3 +104,23 @@ npm run import-animals -- banque chemin/vers/selection.json
 ```
 
 Le script affiche la taille de la banque (objectif : moins de 10 Mo) et prévient quand une famille a moins de 4 animaux (niveau Expert) ou quand il y a moins de 30 animaux faciles.
+
+## Voix du Loup-Garou
+
+Les phrases dites pendant la nuit sont des MP3 rangés dans `public/loupgarou/voix/` et mis dans le précache : le tout doit rester sous 1,5 Mo (le script le vérifie). Leurs textes sont dans `src/games/loupgarou/voice/phrases.ts`. Elles sont produites avec [Piper](https://github.com/rhasspy/piper), un moteur de synthèse vocale installé à part (pas par `npm`), puis ffmpeg (dépendance `ffmpeg-static`).
+
+1. Télécharger le binaire Piper (Windows, macOS ou Linux) depuis les [releases de `rhasspy/piper`](https://github.com/rhasspy/piper/releases) et le ranger dans `scripts/.piper/`.
+2. Télécharger une voix française depuis [`rhasspy/piper-voices`](https://huggingface.co/rhasspy/piper-voices), dossier `fr/fr_FR/` : les fichiers `.onnx` et `.onnx.json`, dans `scripts/.piper/`. Vérifier la licence dans la fiche du modèle : elle doit autoriser la redistribution (ni NC ni ND) ; si elle demande un crédit, le renseigner dans `VOICE_CREDIT`.
+3. Générer les phrases (toutes, ou seulement les ids donnés) :
+
+```bash
+PIPER_BIN=scripts/.piper/piper PIPER_MODEL=scripts/.piper/voix.onnx npm run voix-loupgarou
+```
+
+Sous PowerShell : `$env:PIPER_BIN="scripts/.piper/piper.exe"; $env:PIPER_MODEL="scripts/.piper/voix.onnx"; npm run voix-loupgarou`. Pour une voix à plusieurs locuteurs, `PIPER_SPEAKER` choisit le numéro. `--sortie dossier` écrit les MP3 ailleurs, pour comparer des voix.
+
+Pour remplacer une phrase par sa propre voix : l'enregistrer en `<id>.wav` (ou `.m4a`, `.mp3`) dans un dossier, puis (Piper n'est alors pas nécessaire) :
+
+```bash
+npm run voix-loupgarou -- --depuis dossier <id>
+```
