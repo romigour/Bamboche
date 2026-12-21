@@ -35,7 +35,8 @@ export function createAudioPlayer(createAudio: () => HTMLAudioElement = () => ne
   return {
     play(url) {
       clear();
-      if (!el.src.endsWith(url)) el.src = url;
+      // en erreur, l'élément ne recharge rien de lui-même : on réaffecte pour que « Réessayer » puisse marcher
+      if (el.error || !el.src.endsWith(url)) el.src = url;
       // déjà en lecture avec des données : le navigateur ne renverra pas « playing », pas de délai à surveiller
       const alreadyPlaying = !el.paused && el.readyState >= 3;
       el.currentTime = 0;

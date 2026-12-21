@@ -54,7 +54,8 @@ export function createNarrator(player: AudioPlayer, url: (id: PhraseId) => strin
           player.stop(); // pas de phrase qui reprendrait après l'écran d'erreur
           fail('introuvable');
         }, PHRASE_TIMEOUT_MS);
-        player.play(url(id)).catch(() => fail('bloque'));
+        // seul NotAllowedError est un refus de lecture ; le reste (NotSupportedError…) est un son illisible
+        player.play(url(id)).catch((e) => fail(e?.name === 'NotAllowedError' ? 'bloque' : 'introuvable'));
         return () => {
           clearTimeout(timer);
           offEnded();

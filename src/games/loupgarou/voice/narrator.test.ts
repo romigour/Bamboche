@@ -5,16 +5,17 @@ import { createNarrator, PHRASE_TIMEOUT_MS, VoiceError } from './narrator';
 function fakePlayer() {
   const ended = new Set<() => void>();
   const errors = new Set<() => void>();
-  let refused = false;
+  let refusal: string | null = null;
   const on = (set: Set<() => void>) => (cb: () => void) => {
     set.add(cb);
     return () => void set.delete(cb);
   };
   return {
     play: vi.fn<AudioPlayer['play']>(async () => {
-      if (refused) {
-        refused = false;
-        throw new Error('NotAllowedError');
+      if (refusal) {
+        const name = refusal;
+        refusal = null;
+        throw new DOMException('refus', name);
       }
     }),
     stop: vi.fn(),
@@ -22,7 +23,7 @@ function fakePlayer() {
     onError: on(errors),
     end: () => [...ended].forEach((cb) => cb()),
     fail: () => [...errors].forEach((cb) => cb()),
-    refuse: () => void (refused = true),
+    refuse: (name = 'NotAllowedError') => void (refusal = name),
     listeners: () => ended.size + errors.size,
   };
 }
@@ -59,6 +60,13 @@ test('say rejette si le navigateur refuse', async () => {
   const said = createNarrator(player).say('jour');
   await expect(said).rejects.toBeInstanceOf(VoiceError);
   await expect(said).rejects.toMatchObject({ kind: 'bloque' });
+  expect(player.listeners()).toBe(0);
+});
+
+test('say rejette « introuvable » si le son n’est pas lisible', async () => {
+  const player = fakePlayer();
+  player.refuse('NotSupportedError');
+  await expect(createNarrator(player).say('jour')).rejects.toMatchObject({ kind: 'introuvable' });
   expect(player.listeners()).toBe(0);
 });
 

@@ -24,4 +24,25 @@ test('onEnded prévient à la fin de la lecture, puis plus après désabonnement
   expect(cb).toHaveBeenCalledOnce();
 });
 
+test('après une erreur, rejouer le même son le recharge', async () => {
+  const el = Object.assign(fakeAudio(), { error: null as object | null });
+  let src = '';
+  const loads = vi.fn();
+  Object.defineProperty(el, 'src', {
+    get: () => src,
+    set: (v: string) => {
+      src = v;
+      el.error = null;
+      loads(v);
+    },
+  });
+  const p = createAudioPlayer(() => el as unknown as HTMLAudioElement);
+  await p.play('a.mp3');
+  await p.play('a.mp3');
+  expect(loads).toHaveBeenCalledOnce();
+  el.error = { code: 4 };
+  await p.play('a.mp3');
+  expect(loads).toHaveBeenCalledTimes(2);
+});
+
 test('appAudioPlayer renvoie toujours le même lecteur', () => expect(appAudioPlayer()).toBe(appAudioPlayer()));
