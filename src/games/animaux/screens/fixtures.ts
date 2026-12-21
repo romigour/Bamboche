@@ -39,6 +39,7 @@ export function fakePlayer(play: () => Promise<void> = async () => {}) {
       errors.add(cb);
       return () => errors.delete(cb);
     },
+    onEnded: () => () => {},
     fail: () => errors.forEach((cb) => cb()),
   };
   return p;
