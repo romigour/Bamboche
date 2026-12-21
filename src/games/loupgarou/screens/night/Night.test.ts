@@ -82,6 +82,11 @@ function fakeNarrator() {
       take().reject(new VoiceError(kind));
       await flush();
     },
+    /** Fait échouer la phrase en cours sur une erreur quelconque (un bogue). */
+    async failWith(e: unknown) {
+      take().reject(e);
+      await flush();
+    },
   };
 }
 type Fake = ReturnType<typeof fakeNarrator>;
@@ -380,6 +385,33 @@ test('un double tap sur « Réessayer » ne relance qu’une fois', async () => 
   again.click();
   await flush();
   expect(t.calls).toEqual(['voyante-reveil', 'nuit-reprend']);
+});
+
+test('erreur inattendue : notée dans la console, « Le son ne marche pas », et Réessayer rejoue l’étape', async () => {
+  const logged = vi.spyOn(console, 'error').mockImplementation(() => {});
+  try {
+    const t = setup(nightState(['voyante', 'loups']));
+    await flush();
+    const bug = new Error('bogue');
+    await t.failWith(bug);
+    expect(logged).toHaveBeenCalledWith(bug);
+    expect(screen.getByText('Le son ne marche pas')).toBeInTheDocument();
+    for (const n of NAMES) expect(document.body.textContent).not.toContain(n);
+    // une erreur levée tout de suite par le narrateur mène au même écran
+    const thrown = new TypeError('levée');
+    t.narrator.say.mockImplementationOnce(() => {
+      throw thrown;
+    });
+    await tap('Réessayer');
+    expect(logged).toHaveBeenCalledWith(thrown);
+    expect(screen.getByText('Le son ne marche pas')).toBeInTheDocument();
+    await tap('Réessayer');
+    await t.finish(); // nuit-reprend
+    expect(t.calls.at(-1)).toBe('voyante-reveil');
+    expectBlack();
+  } finally {
+    logged.mockRestore();
+  }
 });
 
 test('voix arrêtée (pause) : rien ne s’affiche', async () => {

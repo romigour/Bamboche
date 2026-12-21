@@ -195,7 +195,8 @@
       }
     } catch (e) {
       if (cancelled || (e instanceof VoiceError && e.kind === 'arrete')) return;
-      if (!(e instanceof VoiceError)) throw e;
+      // un bogue ne laisse pas un écran noir muet : il est noté, et « Réessayer » rejoue l'étape
+      if (!(e instanceof VoiceError)) console.error(e);
       show({ kind: 'panne' });
     }
   }
