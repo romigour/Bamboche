@@ -1,0 +1,80 @@
+<script lang="ts">
+  import { deadTime } from '../../../../lib/deadTime';
+  import BigButton from '../../../../lib/ui/BigButton.svelte';
+  import NightPick from './NightPick.svelte';
+
+  /**
+   * Tour de la Sorcière : sauver la victime, puis empoisonner quelqu'un, selon les potions restantes.
+   * Rien n'est transmis avant `ondone` : une Sorcière interrompue rejoue son tour en entier.
+   */
+  let {
+    victimName,
+    life,
+    death,
+    candidates,
+    ondone,
+  }: {
+    victimName: string | null;
+    life: boolean;
+    death: boolean;
+    candidates: { id: string; name: string }[];
+    ondone: (d: { save: boolean; poison: string | null }) => void;
+  } = $props();
+
+  type Stage = 'save' | 'poison' | 'nothing';
+  const first = (): Stage => (victimName !== null && life ? 'save' : death ? 'poison' : 'nothing');
+
+  /** Temps mort à l'ouverture ; la liste du poison a le sien (NightPick). */
+  const guard = deadTime();
+  let stage = $state<Stage>(first());
+  let save = false;
+  let done = false;
+
+  /** La victime est dite une fois : au-dessus de « La sauver ? », sinon au-dessus du poison. */
+  const showVictim = $derived(victimName !== null && (stage !== 'poison' || !life));
+
+  function finish(poison: string | null) {
+    if (done) return;
+    done = true;
+    ondone({ save, poison });
+  }
+  const decideSave = (v: boolean) => () =>
+    guard(() => {
+      if (stage !== 'save') return;
+      save = v;
+      if (death) stage = 'poison';
+      else finish(null);
+    })();
+  const ok = () => guard(() => finish(null))();
+</script>
+
+{#if showVictim}<p class="line">Les loups ont choisi {victimName}.</p>{/if}
+
+{#if stage === 'save'}
+  <p class="ask">La sauver ?</p>
+  <BigButton variant="secondary" onclick={decideSave(true)}>Sauver</BigButton>
+  <BigButton variant="ghost" onclick={decideSave(false)}>Non</BigButton>
+{:else if stage === 'poison'}
+  <NightPick
+    title="Tuer quelqu'un ?"
+    {candidates}
+    extra={{ label: 'Personne', onpick: () => finish(null) }}
+    onconfirm={(ids) => finish(ids[0])}
+  />
+{:else}
+  <p class="ask">{life ? 'Personne à sauver cette nuit' : "Tu n'as plus de potion"}</p>
+  <BigButton variant="secondary" onclick={ok}>OK</BigButton>
+{/if}
+
+<style>
+  .line { margin: 0; text-align: center; font-size: 22px; font-weight: 700; opacity: 0.75; overflow-wrap: anywhere; }
+  .ask {
+    margin: 12px 0;
+    text-align: center;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.1;
+    opacity: 0.75;
+  }
+</style>
