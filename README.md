@@ -126,3 +126,5 @@ Pour remplacer une phrase par sa propre voix : l'enregistrer en `<id>.wav` (ou `
 ```bash
 npm run voix-loupgarou -- --depuis dossier <id>
 ```
+
+Une phrase doit durer moins de 20 secondes : au-delà, le jeu la considère comme perdue et affiche « Le son ne marche pas ».
