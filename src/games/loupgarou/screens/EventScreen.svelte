@@ -4,6 +4,7 @@
   import Screen from '../../../lib/ui/Screen.svelte';
   import { ROLE_INFO, type Role } from '../logic/roles';
   import type { LgEvent } from '../logic/state';
+  import PickConfirm from './PickConfirm.svelte';
 
   /** Conséquence d'une mort : chagrin d'amour, choix du Chasseur, puis son tir. */
   let {
@@ -24,9 +25,8 @@
     onshoot: (id: string) => void;
   } = $props();
 
-  /** Nouveau temps mort à chaque vue : un tap venu de l'écran précédent ne choisit pas de cible. */
+  /** Temps mort de « Continuer » ; le choix de la cible a le sien, dans PickConfirm. */
   let guard = deadTime();
-  let picked = $state<{ id: string; name: string } | null>(null);
   let sent = $state(false);
 
   /** Les événements s'enchaînent sur le même écran : chacun repart de zéro. */
@@ -34,7 +34,6 @@
   $effect.pre(() => {
     void key;
     guard = deadTime();
-    picked = null;
     sent = false;
   });
 
@@ -45,46 +44,32 @@
   });
   const choosing = $derived(event.kind === 'chasseur' && targets.length > 0);
 
-  const pick = (t: { id: string; name: string } | null) => () =>
-    guard(() => {
-      picked = t;
-      guard = deadTime();
-    })();
   const ack = () =>
     guard(() => {
       if (sent) return;
       sent = true;
       onack();
     })();
-  const shoot = () =>
-    guard(() => {
-      if (sent || !picked) return;
-      sent = true;
-      onshoot(picked.id);
-    })();
 </script>
 
 <Screen color="loupgarou" {title}>
   {#if event.kind === 'chasseur'}
-    {#if !choosing}
-      <p class="text">Il n'y a plus personne à emporter.</p>
-    {:else if picked}
-      <p class="ask">Emporter {picked.name} ?</p>
-      <BigButton variant="pop" disabled={sent} onclick={shoot}>Oui</BigButton>
-      <BigButton variant="secondary" disabled={sent} onclick={pick(null)}>Non</BigButton>
+    {#if choosing}
+      {#key key}
+        <PickConfirm candidates={targets} question={(n) => `Emporter ${n} ?`} onpick={onshoot}>
+          {#snippet intro()}
+            <p class="text">Qui emportes-tu avec toi ?</p>
+          {/snippet}
+        </PickConfirm>
+      {/key}
     {:else}
-      <p class="text">Qui emportes-tu avec toi ?</p>
-      <div class="grid">
-        {#each targets as t (t.id)}
-          <button type="button" class="cand" onclick={pick(t)}>{t.name}</button>
-        {/each}
-      </div>
+      <p class="text">Il n'y a plus personne à emporter.</p>
     {/if}
   {:else}
     {#if event.kind === 'chagrin' && partnerName}
-      <p class="text">{name} et {partnerName} étaient amoureux.</p>
+      <p class="text">L'amour liait {name} et {partnerName}.</p>
     {/if}
-    <p class="text">{name} était {ROLE_INFO[role].name}</p>
+    <p class="text">{name} : {ROLE_INFO[role].name}</p>
   {/if}
   {#snippet footer()}
     {#if !choosing}
@@ -95,20 +80,4 @@
 
 <style>
   .text { margin: 0; text-align: center; font-size: 22px; font-weight: 700; overflow-wrap: anywhere; }
-  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .cand {
-    min-height: 84px;
-    padding: 0 10px;
-    border-radius: 24px;
-    background: var(--loupgarou);
-    color: var(--nuit);
-    box-shadow: 0 6px 0 var(--loupgarou-ombre);
-    margin-bottom: 6px;
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 24px;
-    overflow-wrap: anywhere;
-  }
-  .cand:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--loupgarou-ombre); }
-  .ask { font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 1.1; text-align: center; margin: 24px 0; overflow-wrap: anywhere; }
 </style>

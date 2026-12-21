@@ -33,7 +33,7 @@
       <li class:dead={!p.alive}>
         <span class="n">{p.name}</span>
         <span class="r">{ROLE_INFO[p.role].name}</span>
-        {#if p.lover}<span class="love">amoureux</span>{/if}
+        {#if p.lover}<span class="love">en couple</span>{/if}
       </li>
     {/each}
   </ul>

@@ -11,14 +11,14 @@
   const title = $derived.by(() => {
     const names = deaths.map((d) => d.name);
     if (names.length === 0) return "Personne n'est mort cette nuit";
-    if (names.length === 1) return `Cette nuit, ${names[0]} est mort`;
-    return `Cette nuit, ${names.slice(0, -1).join(', ')} et ${names.at(-1)} sont morts`;
+    const list = names.length === 1 ? names[0] : `${names.slice(0, -1).join(', ')} et ${names.at(-1)}`;
+    return `Cette nuit, le village a perdu ${list}`;
   });
 </script>
 
 <Screen color="loupgarou" eyebrow="Le village se réveille" {title}>
   {#each deaths as d (d.id)}
-    <p class="death">{d.name} était {ROLE_INFO[d.role].name}</p>
+    <p class="death">{d.name} : {ROLE_INFO[d.role].name}</p>
   {/each}
   {#snippet footer()}
     <BigButton variant="pop" onclick={guard(oncontinue)}>Continuer</BigButton>

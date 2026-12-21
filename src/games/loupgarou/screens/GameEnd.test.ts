@@ -22,14 +22,14 @@ test.each<[Winner, string]>([
   expect(screen.getByRole('heading', { name: title })).toBeInTheDocument();
 });
 
-test('rôles de tous, amoureux marqués, Rejouer', async () => {
+test('rôles de tous, couple marqué, Rejouer', async () => {
   const onreplay = vi.fn();
   const onhome = vi.fn();
   render(GameEnd, { winner: 'village', players, onreplay, onhome });
   const rows = screen.getAllByRole('listitem');
   expect(rows.map((r) => r.textContent?.replace(/\s+/g, ' ').trim())).toEqual([
-    'Tom Loup-garou amoureux',
-    'Léa Voyante amoureux',
+    'Tom Loup-garou en couple',
+    'Léa Voyante en couple',
     'Max Villageois',
   ]);
   expect(rows[0]).toHaveClass('dead');

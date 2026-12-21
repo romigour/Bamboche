@@ -37,8 +37,8 @@ test('chagrin', async () => {
   const p = props({ event: { kind: 'chagrin', id: 'l' }, name: 'Léa', role: 'voyante', partnerName: 'Tom' });
   setup(p);
   expect(screen.getByText('Léa meurt de chagrin')).toBeInTheDocument();
-  expect(screen.getByText('Léa et Tom étaient amoureux.')).toBeInTheDocument();
-  expect(screen.getByText('Léa était Voyante')).toBeInTheDocument();
+  expect(screen.getByText("L'amour liait Léa et Tom.")).toBeInTheDocument();
+  expect(screen.getByText('Léa : Voyante')).toBeInTheDocument();
   wait();
   await click('Continuer');
   expect(p.onack).toHaveBeenCalledOnce();
@@ -48,7 +48,7 @@ test('tir', async () => {
   const p = props({ event: { kind: 'tir', id: 't' }, role: 'loup' });
   setup(p);
   expect(screen.getByText('Le Chasseur emporte Tom')).toBeInTheDocument();
-  expect(screen.getByText('Tom était Loup-garou')).toBeInTheDocument();
+  expect(screen.getByText('Tom : Loup-garou')).toBeInTheDocument();
   wait();
   await click('Continuer');
   await click('Continuer');

@@ -8,8 +8,8 @@
 <p class="camp">Camp : {ROLE_INFO[role].camp}</p>
 {#if partnerName}
   <p class="love">
-    Tu es amoureux de {partnerName}. Si l'un meurt, l'autre aussi. Si vous êtes les deux derniers en vie, vous gagnez
-    ensemble.
+    L'amour te lie à {partnerName}. Si l'un de vous meurt, l'autre aussi. Si vous êtes les deux derniers en vie, vous
+    gagnez ensemble.
   </p>
 {/if}
 

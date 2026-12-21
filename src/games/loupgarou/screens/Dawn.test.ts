@@ -13,8 +13,8 @@ test('personne', () => {
 
 test('un mort', () => {
   render(Dawn, { deaths: [{ id: 'e', name: 'Tom', role: 'voyante' }], oncontinue: () => {} });
-  expect(screen.getByText('Cette nuit, Tom est mort')).toBeInTheDocument();
-  expect(screen.getByText('Tom était Voyante')).toBeInTheDocument();
+  expect(screen.getByText('Cette nuit, le village a perdu Tom')).toBeInTheDocument();
+  expect(screen.getByText('Tom : Voyante')).toBeInTheDocument();
 });
 
 test('deux morts, dans l’ordre reçu, avec leur rôle', () => {
@@ -25,9 +25,21 @@ test('deux morts, dans l’ordre reçu, avec leur rôle', () => {
     ],
     oncontinue: () => {},
   });
-  expect(screen.getByText('Cette nuit, Léa et Tom sont morts')).toBeInTheDocument();
-  expect(screen.getByText('Léa était Voyante')).toBeInTheDocument();
-  expect(screen.getByText('Tom était Villageois')).toBeInTheDocument();
+  expect(screen.getByText('Cette nuit, le village a perdu Léa et Tom')).toBeInTheDocument();
+  expect(screen.getByText('Léa : Voyante')).toBeInTheDocument();
+  expect(screen.getByText('Tom : Villageois')).toBeInTheDocument();
+});
+
+test('trois morts', () => {
+  render(Dawn, {
+    deaths: [
+      { id: 'b', name: 'Léa', role: 'voyante' },
+      { id: 'e', name: 'Tom', role: 'villageois' },
+      { id: 'm', name: 'Max', role: 'loup' },
+    ],
+    oncontinue: () => {},
+  });
+  expect(screen.getByText('Cette nuit, le village a perdu Léa, Tom et Max')).toBeInTheDocument();
 });
 
 test('« Continuer » : ignoré juste après l’ouverture, accepté ensuite', async () => {
