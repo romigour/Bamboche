@@ -5,7 +5,8 @@
 
   /**
    * Pause du Loup-Garou : reprendre, revoir son rôle (le jour seulement), quitter (avec confirmation).
-   * La nuit, le voile est opaque (l'écran de nuit dessous reste caché) et aucun bouton n'est jaune ni rouge.
+   * La nuit, le voile est opaque (l'écran de nuit dessous reste caché), aucun bouton n'est jaune ni rouge
+   * et aucun ne fait de clic ni ne vibre.
    */
   let {
     night,
@@ -40,12 +41,12 @@
     </div>
     {#if confirmQuit}
       <p class="confirm">Quitter la partie ? Elle sera perdue.</p>
-      <BigButton variant={night ? 'secondary' : 'ko'} size="md" onclick={() => guard(onquit)()}>Oui, quitter</BigButton>
-      <BigButton variant={night ? 'ghost' : 'secondary'} size="md" onclick={() => (confirmQuit = false)}>
+      <BigButton variant={night ? 'secondary' : 'ko'} size="md" quiet={night} onclick={() => guard(onquit)()}>Oui, quitter</BigButton>
+      <BigButton variant={night ? 'ghost' : 'secondary'} size="md" quiet={night} onclick={() => (confirmQuit = false)}>
         Non, on continue
       </BigButton>
     {:else}
-      <BigButton variant={night ? 'secondary' : 'pop'} onclick={onresume}><Icon name="play" size={22} />Reprendre</BigButton>
+      <BigButton variant={night ? 'secondary' : 'pop'} quiet={night} onclick={onresume}><Icon name="play" size={22} />Reprendre</BigButton>
       {#if !night}
         <button type="button" class="act" onclick={() => (picking = !picking)} aria-expanded={picking}>
           Revoir mon rôle

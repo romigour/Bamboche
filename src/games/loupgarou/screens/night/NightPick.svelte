@@ -55,8 +55,8 @@
 
 {#if confirming}
   <p class="ask">{ask}</p>
-  <BigButton variant="secondary" onclick={validate}>Valider</BigButton>
-  <BigButton variant="ghost" onclick={change}>Changer</BigButton>
+  <BigButton variant="secondary" quiet onclick={validate}>Valider</BigButton>
+  <BigButton variant="ghost" quiet onclick={change}>Changer</BigButton>
 {:else}
   <p class="title">{title}</p>
   <div class="noms">
@@ -69,7 +69,7 @@
       >
     {/each}
   </div>
-  {#if extra}<BigButton variant="secondary" size="md" onclick={pickExtra}>{extra.label}</BigButton>{/if}
+  {#if extra}<BigButton variant="secondary" size="md" quiet onclick={pickExtra}>{extra.label}</BigButton>{/if}
 {/if}
 
 <style>

@@ -220,19 +220,19 @@
   {#key shown}
     {#if view.kind === 'porte'}
       <p class="line">La nuit reprend. Fermez tous les yeux.</p>
-      <BigButton variant="secondary" onclick={restart}>Reprendre la nuit</BigButton>
+      <BigButton variant="secondary" quiet onclick={restart}>Reprendre la nuit</BigButton>
     {:else if view.kind === 'panne'}
       <p class="big">Le son ne marche pas</p>
-      <BigButton variant="secondary" onclick={restart}>Réessayer</BigButton>
+      <BigButton variant="secondary" quiet onclick={restart}>Réessayer</BigButton>
     {:else if view.kind === 'choix'}
       <NightPick title={view.title} candidates={view.candidates} count={view.count} onconfirm={answer} />
     {:else if view.kind === 'vision'}
       <p class="line">{view.name} est</p>
       <p class="big">{view.role}</p>
-      <BigButton variant="secondary" onclick={done}>J'ai vu</BigButton>
+      <BigButton variant="secondary" quiet onclick={done}>J'ai vu</BigButton>
     {:else if view.kind === 'epaules'}
       <p class="line">Touche l'épaule des deux amoureux, puis reviens.</p>
-      <BigButton variant="secondary" onclick={done}>C'est fait</BigButton>
+      <BigButton variant="secondary" quiet onclick={done}>C'est fait</BigButton>
     {:else if view.kind === 'sorciere'}
       <WitchStep
         victimName={view.victimName}

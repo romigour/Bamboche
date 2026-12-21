@@ -8,7 +8,14 @@ import { VoiceError, type Narrator, type VoiceErrorKind } from '../../voice/narr
 import type { PhraseId } from '../../voice/phrases';
 import Night from './Night.svelte';
 
-beforeEach(() => vi.useFakeTimers({ toFake: ['Date'] }));
+/** Retour tactile des boutons (clic sonore, vibration) : jamais la nuit. */
+const fb = vi.hoisted(() => ({ tap: vi.fn() }));
+vi.mock('../../../../lib/feedback', async (importOriginal) => ({ ...(await importOriginal<typeof import('../../../../lib/feedback')>()), tap: fb.tap }));
+
+beforeEach(() => {
+  vi.useFakeTimers({ toFake: ['Date'] });
+  fb.tap.mockClear();
+});
 afterEach(() => vi.useRealTimers());
 
 /** Laisse la boucle de nuit avancer jusqu'à sa prochaine attente. */
@@ -488,4 +495,45 @@ test('aucun bouton jaune la nuit', async () => {
   await t.finish();
   expect(t.state().phase).toBe('dawn');
   expect(t.state().dawn).toEqual(['c', 'v']);
+});
+
+test('aucun clic ni vibration de toute la nuit : on n’entend que la voix', async () => {
+  const t = setup(nightState(['cupidon', 'amoureux', 'voyante', 'loups', 'sorciere']), () => null);
+  await tap('Reprendre la nuit'); // porte
+  await t.failNext('bloque');
+  await tap('Réessayer'); // son bloqué
+  await t.finish(); // nuit-reprend
+  await t.finish(); // cupidon-reveil
+  await tap('Tom');
+  await tap('Léa');
+  await tap('Changer');
+  await tap('Tom');
+  await tap('Léa');
+  await tap('Valider');
+  await t.finish(); // cupidon-epaules
+  await tap("C'est fait");
+  await t.finish(); // cupidon-dort
+  await t.finish(); // pause
+  await t.finish(); // amoureux-reveil
+  await t.finish(); // 8 s
+  await t.finish(); // amoureux-dort
+  await t.finish(); // pause
+  await t.finish(); // voyante-reveil
+  await tap('Max');
+  await tap('Valider');
+  await tap("J'ai vu");
+  await t.finish(); // voyante-dort
+  await t.finish(); // pause
+  await t.finish(); // loups-reveil-1
+  await tap('Hugo');
+  await tap('Valider');
+  await t.finish(); // loups-dort
+  await t.finish(); // pause
+  await t.finish(); // sorciere-reveil
+  await tap('Sauver');
+  await tap('Personne');
+  expect(t.state().night).toMatchObject({ saved: true, poisoned: null, index: 5 });
+  await tap('Pause');
+  expect(t.onpause).toHaveBeenCalledOnce();
+  expect(fb.tap).not.toHaveBeenCalled();
 });

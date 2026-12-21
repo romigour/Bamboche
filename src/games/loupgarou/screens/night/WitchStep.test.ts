@@ -2,7 +2,14 @@ import { fireEvent, render, screen } from '@testing-library/svelte';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import WitchStep from './WitchStep.svelte';
 
-beforeEach(() => vi.useFakeTimers({ toFake: ['Date'] }));
+/** Retour tactile des boutons (clic sonore, vibration) : jamais la nuit. */
+const fb = vi.hoisted(() => ({ tap: vi.fn() }));
+vi.mock('../../../../lib/feedback', async (importOriginal) => ({ ...(await importOriginal<typeof import('../../../../lib/feedback')>()), tap: fb.tap }));
+
+beforeEach(() => {
+  vi.useFakeTimers({ toFake: ['Date'] });
+  fb.tap.mockClear();
+});
 afterEach(() => vi.useRealTimers());
 
 const candidates = [
@@ -107,4 +114,21 @@ test('jamais de bouton jaune', async () => {
   expect(container.querySelector('.v-pop')).toBeNull();
   await tap('Max');
   expect(container.querySelector('.v-pop')).toBeNull();
+});
+
+test('aucun clic ni vibration, quelles que soient les potions (on compterait ses taps)', async () => {
+  const both = setup();
+  await tap('Non');
+  await tap('Max');
+  await tap('Valider');
+  expect(both.ondone).toHaveBeenCalledOnce();
+  both.unmount();
+  const lifeOnly = setup({ death: false });
+  await tap('Sauver');
+  expect(lifeOnly.ondone).toHaveBeenCalledOnce();
+  lifeOnly.unmount();
+  const none = setup({ life: false, death: false });
+  await tap('OK');
+  expect(none.ondone).toHaveBeenCalledOnce();
+  expect(fb.tap).not.toHaveBeenCalled();
 });

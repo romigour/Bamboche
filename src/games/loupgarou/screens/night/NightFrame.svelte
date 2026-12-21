@@ -2,14 +2,17 @@
   import type { Snippet } from 'svelte';
   import IconButton from '../../../../lib/ui/IconButton.svelte';
 
-  /** Cadre des écrans de nuit : fond noir qui n'éclaire pas la pièce, petit bouton pause discret. */
+  /**
+   * Cadre des écrans de nuit : fond noir qui n'éclaire pas la pièce, petit bouton pause discret.
+   * La nuit, aucun bouton ne fait de clic ni ne vibre : on compterait les taps (ceux de la Sorcière trahiraient ses potions).
+   */
   let { onpause, children }: { onpause?: () => void; children?: Snippet } = $props();
 </script>
 
 <div class="frame">
   <div class="top">
     {#if onpause}
-      <span class="pause"><IconButton icon="pause" label="Pause" size={44} onclick={onpause} /></span>
+      <span class="pause"><IconButton icon="pause" label="Pause" size={44} quiet onclick={onpause} /></span>
     {/if}
   </div>
   <div class="mid">{@render children?.()}</div>

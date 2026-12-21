@@ -55,8 +55,8 @@
 
 {#if stage === 'save'}
   <p class="ask">Sauver {victimName} ?</p>
-  <BigButton variant="secondary" onclick={decideSave(true)}>Sauver</BigButton>
-  <BigButton variant="ghost" onclick={decideSave(false)}>Non</BigButton>
+  <BigButton variant="secondary" quiet onclick={decideSave(true)}>Sauver</BigButton>
+  <BigButton variant="ghost" quiet onclick={decideSave(false)}>Non</BigButton>
 {:else if stage === 'poison'}
   <NightPick
     title="Tuer quelqu'un ?"
@@ -66,7 +66,7 @@
   />
 {:else}
   <p class="ask">{life ? 'Personne à sauver cette nuit' : "Tu n'as plus de potion"}</p>
-  <BigButton variant="secondary" onclick={ok}>OK</BigButton>
+  <BigButton variant="secondary" quiet onclick={ok}>OK</BigButton>
 {/if}
 
 <style>

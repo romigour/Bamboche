@@ -9,6 +9,7 @@
     onclick,
     tone = 'surface',
     size = 52,
+    quiet = false,
   }: {
     icon: IconName;
     label: string;
@@ -16,6 +17,8 @@
     /** surface : rond violet avec ombre ; onColor : voile sombre sur un en-tête coloré */
     tone?: 'surface' | 'onColor';
     size?: number;
+    /** Sans clic sonore ni vibration (nuit du Loup-Garou : un tap entendu trahirait un geste). */
+    quiet?: boolean;
   } = $props();
 </script>
 
@@ -26,7 +29,7 @@
   style:height="{size}px"
   aria-label={label}
   onclick={() => {
-    tap();
+    if (!quiet) tap();
     onclick?.();
   }}
 >

@@ -2,7 +2,14 @@ import { fireEvent, render, screen } from '@testing-library/svelte';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import NightPick from './NightPick.svelte';
 
-beforeEach(() => vi.useFakeTimers({ toFake: ['Date'] }));
+/** Retour tactile des boutons (clic sonore, vibration) : jamais la nuit. */
+const fb = vi.hoisted(() => ({ tap: vi.fn() }));
+vi.mock('../../../../lib/feedback', async (importOriginal) => ({ ...(await importOriginal<typeof import('../../../../lib/feedback')>()), tap: fb.tap }));
+
+beforeEach(() => {
+  vi.useFakeTimers({ toFake: ['Date'] });
+  fb.tap.mockClear();
+});
 afterEach(() => vi.useRealTimers());
 
 const candidates = [
@@ -91,4 +98,18 @@ test('jamais de bouton jaune', async () => {
   expect(container.querySelector('.v-pop')).toBeNull();
   await tap('Tom');
   expect(container.querySelector('.v-pop')).toBeNull();
+});
+
+test('aucun clic ni vibration : noms, Changer, Valider, choix en plus', async () => {
+  const onpick = vi.fn();
+  const a = render(NightPick, { title: 'Qui veux-tu découvrir ?', candidates, onconfirm: vi.fn() });
+  await tap('Tom');
+  await tap('Changer');
+  await tap('Tom');
+  await tap('Valider');
+  a.unmount();
+  render(NightPick, { title: "Tuer quelqu'un ?", candidates, extra: { label: 'Personne', onpick }, onconfirm: vi.fn() });
+  await tap('Personne');
+  expect(onpick).toHaveBeenCalledOnce();
+  expect(fb.tap).not.toHaveBeenCalled();
 });

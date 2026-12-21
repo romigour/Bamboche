@@ -12,6 +12,7 @@
     onclick,
     children,
     label,
+    quiet = false,
   }: {
     variant?: ButtonVariant;
     size?: 'md' | 'lg' | 'action';
@@ -19,11 +20,13 @@
     onclick?: () => void;
     children: Snippet;
     label?: string;
+    /** Sans clic sonore ni vibration (nuit du Loup-Garou : un tap entendu trahirait un geste). */
+    quiet?: boolean;
   } = $props();
 
   function handle() {
     if (disabled) return;
-    tap();
+    if (!quiet) tap();
     onclick?.();
   }
 </script>

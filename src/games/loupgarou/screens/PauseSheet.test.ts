@@ -2,7 +2,14 @@ import { fireEvent, render, screen } from '@testing-library/svelte';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import PauseSheet from './PauseSheet.svelte';
 
-beforeEach(() => vi.useFakeTimers({ toFake: ['Date'] }));
+/** Retour tactile des boutons (clic sonore, vibration) : jamais la nuit. */
+const fb = vi.hoisted(() => ({ tap: vi.fn() }));
+vi.mock('../../../lib/feedback', async (importOriginal) => ({ ...(await importOriginal<typeof import('../../../lib/feedback')>()), tap: fb.tap }));
+
+beforeEach(() => {
+  vi.useFakeTimers({ toFake: ['Date'] });
+  fb.tap.mockClear();
+});
 afterEach(() => vi.useRealTimers());
 
 const candidates = [
@@ -64,4 +71,22 @@ test('un double tap sur « Quitter la partie » ne confirme pas la sortie', asyn
   await click('Quitter la partie');
   await fireEvent.click(screen.getByRole('button', { name: 'Oui, quitter' }));
   expect(onquit).not.toHaveBeenCalled();
+});
+
+test('la nuit : aucun clic ni vibration', async () => {
+  const { onresume, onquit } = setup(true);
+  await click(/Reprendre/);
+  await click('Quitter la partie');
+  await click('Non, on continue');
+  await click('Quitter la partie');
+  await click('Oui, quitter');
+  expect(onresume).toHaveBeenCalledOnce();
+  expect(onquit).toHaveBeenCalledOnce();
+  expect(fb.tap).not.toHaveBeenCalled();
+});
+
+test('le jour : les boutons gardent leur clic', async () => {
+  setup(false);
+  await click(/Reprendre/);
+  expect(fb.tap).toHaveBeenCalledOnce();
 });
