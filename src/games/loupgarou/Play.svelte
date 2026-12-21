@@ -33,6 +33,7 @@
   import Vote from './screens/Vote.svelte';
   import { victoryPhrase } from './voice/cues';
   import { createNarrator } from './voice/narrator';
+  import { preloadVoice, voiceUrl } from './voice/preload';
 
   /** Partie de Loup-Garou : distribution → (nuit menée par la voix → jour) … → fin. */
   if (!$lgGame) {
@@ -41,8 +42,12 @@
     else navigate('/');
   }
 
-  const narrator = createNarrator(appAudioPlayer());
-  onMount(() => void keepAwake());
+  // la voix est lue par URL blob dès qu'elle est chargée (Safari et le précache : voir voice/preload.ts)
+  const narrator = createNarrator(appAudioPlayer(), voiceUrl);
+  onMount(() => {
+    void keepAwake();
+    void preloadVoice();
+  });
   onDestroy(() => {
     narrator.stop();
     void releaseAwake();

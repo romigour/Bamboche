@@ -9,6 +9,8 @@ import { createGame, type LgState } from './logic/state';
 import Play from './Play.svelte';
 import { lgGame } from './session';
 import { VoiceError } from './voice/narrator';
+import { phraseUrl, type PhraseId } from './voice/phrases';
+import { resetVoiceForTests } from './voice/preload';
 
 /** Faux narrateur : say et pause se résolvent tout de suite. */
 const narrator = vi.hoisted(() => ({
@@ -16,9 +18,14 @@ const narrator = vi.hoisted(() => ({
   pause: vi.fn((_ms: number) => Promise.resolve()),
   stop: vi.fn(),
 }));
+/** Fonction d'URL que Play donne à son narrateur. */
+const narratorUrl = vi.hoisted(() => ({ fn: null as ((id: PhraseId) => string) | null }));
 vi.mock('./voice/narrator', async (importOriginal) => ({
   ...(await importOriginal<typeof import('./voice/narrator')>()),
-  createNarrator: () => narrator,
+  createNarrator: (_player: unknown, url: (id: PhraseId) => string) => {
+    narratorUrl.fn = url;
+    return narrator;
+  },
 }));
 const wl = vi.hoisted(() => ({ keepAwake: vi.fn(async () => {}), releaseAwake: vi.fn(async () => {}) }));
 vi.mock('../../lib/wakelock', () => wl);
@@ -47,10 +54,14 @@ beforeEach(() => {
   vi.useFakeTimers({ toFake: ['Date'] });
   vi.clearAllMocks();
   narrator.say.mockImplementation(() => Promise.resolve());
+  resetVoiceForTests();
+  // pas de réseau : la voix ne se charge pas, sauf dans le test qui la charge
+  vi.stubGlobal('fetch', vi.fn(() => Promise.reject(new TypeError('hors ligne'))));
   navigate('/loupgarou/partie');
 });
 afterEach(() => {
   vi.useRealTimers();
+  vi.unstubAllGlobals();
   lgGame.set(null);
   navigate('/');
 });
@@ -169,6 +180,37 @@ test('Lancer la nuit lance « nuit-tombe » dans le tap', async () => {
   expect(narrator.say).toHaveBeenCalledWith('cupidon-reveil');
   expect(screen.getByText('Choisis les deux amoureux')).toBeInTheDocument();
   expect(screen.queryByRole('button', { name: 'Reprendre la nuit' })).toBeNull();
+});
+
+test('la voix est préchargée au montage, puis lue par ses URL blob', async () => {
+  // faux blob qui garde son chemin ; jsdom n'a pas URL.createObjectURL
+  const fetchFn = vi.fn((url: string) =>
+    Promise.resolve({ ok: true, blob: () => Promise.resolve({ url } as unknown as Blob) } as Response),
+  );
+  vi.stubGlobal('fetch', fetchFn);
+  const createObjectURL = Object.getOwnPropertyDescriptor(URL, 'createObjectURL');
+  Object.defineProperty(URL, 'createObjectURL', {
+    configurable: true,
+    writable: true,
+    value: (b: { url: string }) => `blob:${b.url}`,
+  });
+  try {
+    const played: string[] = [];
+    narrator.say.mockImplementation((id) => {
+      played.push(narratorUrl.fn!(id as PhraseId));
+      return Promise.resolve();
+    });
+    lgGame.set(ready);
+    render(Play);
+    await flush();
+    expect(fetchFn).toHaveBeenCalledWith(phraseUrl('nuit-tombe'));
+    await click('Lancer la nuit');
+    expect(narrator.say.mock.calls[0][0]).toBe('nuit-tombe');
+    expect(played[0]).toBe(`blob:${phraseUrl('nuit-tombe')}`);
+  } finally {
+    if (createObjectURL) Object.defineProperty(URL, 'createObjectURL', createObjectURL);
+    else delete (URL as { createObjectURL?: unknown }).createObjectURL;
+  }
 });
 
 test('pause la nuit : la voix s’arrête, pas de « Revoir mon rôle » ; Reprendre ramène la porte', async () => {

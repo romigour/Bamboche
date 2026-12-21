@@ -31,7 +31,9 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // voix du Loup-Garou : petite (< 1,5 Mo), précachée pour jouer hors ligne dès l'installation
+        // voix du Loup-Garou : petite (< 1,5 Mo), précachée pour jouer hors ligne dès l'installation.
+        // La route du précache ne gère pas les demandes par morceaux (Range) et Safari ne lit pas un média
+        // servi ainsi : le jeu charge ces MP3 par fetch et les lit par URL blob (loupgarou/voice/preload.ts).
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff,woff2,json}', 'loupgarou/voix/*.mp3'],
         navigateFallback: 'index.html',
         // sons et photos des Cris d'animaux : hors précache, téléchargés à la première partie
