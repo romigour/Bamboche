@@ -44,4 +44,4 @@ export function phraseUrl(id: PhraseId): string {
 }
 
 /** Crédit de la voix, si sa licence le demande. */
-export const VOICE_CREDIT: string | null = null;
+export const VOICE_CREDIT: string | null = 'Voix : Pierre (UPMC, synthèse Piper), licence CC BY-SA 4.0';

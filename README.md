@@ -109,15 +109,17 @@ Le script affiche la taille de la banque (objectif : moins de 10 Mo) et prévien
 
 Les phrases dites pendant la nuit sont des MP3 rangés dans `public/loupgarou/voix/` et mis dans le précache : le tout doit rester sous 1,5 Mo (le script le vérifie). Leurs textes sont dans `src/games/loupgarou/voice/phrases.ts`. Elles sont produites avec [Piper](https://github.com/rhasspy/piper), un moteur de synthèse vocale installé à part (pas par `npm`), puis ffmpeg (dépendance `ffmpeg-static`).
 
-1. Télécharger le binaire Piper (Windows, macOS ou Linux) depuis les [releases de `rhasspy/piper`](https://github.com/rhasspy/piper/releases) et le ranger dans `scripts/.piper/`.
-2. Télécharger une voix française depuis [`rhasspy/piper-voices`](https://huggingface.co/rhasspy/piper-voices), dossier `fr/fr_FR/` : les fichiers `.onnx` et `.onnx.json`, dans `scripts/.piper/`. Vérifier la licence dans la fiche du modèle : elle doit autoriser la redistribution (ni NC ni ND) ; si elle demande un crédit, le renseigner dans `VOICE_CREDIT`.
+La voix actuelle est **Pierre**, la voix masculine du modèle `fr_FR-upmc-medium` (données UPMC, licence [CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/)) : les fichiers de `public/loupgarou/voix/` sont donc sous CC BY-SA 4.0, et le crédit s'affiche sur l'écran de préparation (`VOICE_CREDIT`).
+
+1. Télécharger le binaire Piper (Windows, macOS ou Linux) depuis les [releases de `rhasspy/piper`](https://github.com/rhasspy/piper/releases) (dernière : `2023.11.14-2`) et le décompresser dans `scripts/.piper/` : l'exécutable est alors `scripts/.piper/piper/piper` (`piper.exe` sous Windows).
+2. Télécharger une voix française depuis [`rhasspy/piper-voices`](https://huggingface.co/rhasspy/piper-voices), dossier `fr/fr_FR/` : les fichiers `.onnx` et `.onnx.json`, dans `scripts/.piper/`. Vérifier la licence dans la fiche du modèle : elle doit autoriser la redistribution (ni NC ni ND) ; si elle demande un crédit, le renseigner dans `VOICE_CREDIT`. Les voix réentraînées fin 2026 (`"piper_version": "1.5.0"` dans le `.onnx.json`) ne marchent pas avec ce binaire : prendre la version précédente du dépôt (par ex. la révision `e7229f7d33`, `https://huggingface.co/rhasspy/piper-voices/resolve/e7229f7d33/fr/fr_FR/upmc/medium/…`).
 3. Générer les phrases (toutes, ou seulement les ids donnés) :
 
 ```bash
-PIPER_BIN=scripts/.piper/piper PIPER_MODEL=scripts/.piper/voix.onnx npm run voix-loupgarou
+PIPER_BIN=scripts/.piper/piper/piper PIPER_MODEL=scripts/.piper/fr_FR-upmc-medium.onnx PIPER_SPEAKER=1 npm run voix-loupgarou
 ```
 
-Sous PowerShell : `$env:PIPER_BIN="scripts/.piper/piper.exe"; $env:PIPER_MODEL="scripts/.piper/voix.onnx"; npm run voix-loupgarou`. Pour une voix à plusieurs locuteurs, `PIPER_SPEAKER` choisit le numéro. `--sortie dossier` écrit les MP3 ailleurs, pour comparer des voix.
+Sous PowerShell : `$env:PIPER_BIN="scripts/.piper/piper/piper.exe"; $env:PIPER_MODEL="scripts/.piper/fr_FR-upmc-medium.onnx"; $env:PIPER_SPEAKER="1"; npm run voix-loupgarou`. Pour une voix à plusieurs locuteurs, `PIPER_SPEAKER` choisit le numéro (upmc : 0 = Jessica, 1 = Pierre). `--sortie dossier` écrit les MP3 ailleurs, pour comparer des voix.
 
 Pour remplacer une phrase par sa propre voix : l'enregistrer en `<id>.wav` (ou `.m4a`, `.mp3`) dans un dossier, puis (Piper n'est alors pas nécessaire) :
 
