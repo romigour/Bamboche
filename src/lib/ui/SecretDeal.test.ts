@@ -63,6 +63,31 @@ test('Quitter : titre et sous-titre par défaut', async () => {
   expect(onquit).toHaveBeenCalledOnce();
 });
 
+test('Quitter : bouton rouge « Oui, quitter » par défaut', async () => {
+  render(SecretDeal, { ...props, onquit: () => {} });
+  await fireEvent.click(screen.getByRole('button', { name: 'Quitter' }));
+  expect(screen.getByRole('button', { name: 'Oui, quitter' })).toHaveClass('v-ko');
+});
+
+test('Quitter : libellé et couleur du bouton donnés par le parent', async () => {
+  const onquit = vi.fn();
+  render(SecretDeal, {
+    ...props,
+    onquit,
+    quitTitle: 'Revenir à la partie ?',
+    quitSubtitle: 'Le rôle ne sera pas montré.',
+    quitLabel: 'Oui, revenir',
+    quitVariant: 'secondary',
+  });
+  await fireEvent.click(screen.getByRole('button', { name: 'Quitter' }));
+  expect(screen.queryByRole('button', { name: 'Oui, quitter' })).toBeNull();
+  const back = screen.getByRole('button', { name: 'Oui, revenir' });
+  expect(back).toHaveClass('v-secondary');
+  expect(back).not.toHaveClass('v-ko');
+  await fireEvent.click(back);
+  expect(onquit).toHaveBeenCalledOnce();
+});
+
 test('double tap sur « Non, on continue » : le secret reste caché', async () => {
   render(SecretDeal, { ...props, onquit: () => {} });
   vi.advanceTimersByTime(1000);

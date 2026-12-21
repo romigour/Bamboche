@@ -139,6 +139,8 @@
         onquit={() => (peeking = null)}
         quitTitle="Revenir à la partie ?"
         quitSubtitle="Le rôle ne sera pas montré."
+        quitLabel="Oui, revenir"
+        quitVariant="secondary"
       >
         <RoleCard {role} partnerName={partnerName(s, peeking)} />
       </SecretDeal>

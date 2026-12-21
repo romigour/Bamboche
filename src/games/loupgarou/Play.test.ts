@@ -262,7 +262,11 @@ test('Revoir mon rôle : un mauvais nom se referme sans rien montrer ni quitter 
   await click('Revoir mon rôle');
   await click('Tom');
   await click('Quitter');
-  await click('Oui, quitter');
+  expect(screen.getByText('Revenir à la partie ?')).toBeInTheDocument();
+  // on revient à la partie, on ne la quitte pas : ni « Oui, quitter » ni bouton rouge
+  expect(screen.queryByRole('button', { name: 'Oui, quitter' })).toBeNull();
+  expect(screen.getByRole('button', { name: 'Oui, revenir' })).not.toHaveClass('v-ko');
+  await click('Oui, revenir');
   expect(screen.getByText('Jour 1')).toBeInTheDocument();
   expect(get(lgGame)).toBe(debate);
   expect(get(route).path).toBe('/loupgarou/partie');

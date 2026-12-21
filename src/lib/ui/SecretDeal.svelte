@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
   import { deadTime } from '../deadTime';
-  import BigButton from './BigButton.svelte';
+  import BigButton, { type ButtonVariant } from './BigButton.svelte';
   import IconButton from './IconButton.svelte';
   import TransitionScreen from './TransitionScreen.svelte';
 
@@ -21,6 +21,8 @@
     onquit,
     quitTitle = 'Quitter la partie ?',
     quitSubtitle = 'La partie sera perdue.',
+    quitLabel = 'Oui, quitter',
+    quitVariant = 'ko',
     children,
   }: {
     color: string;
@@ -33,6 +35,9 @@
     onquit?: () => void;
     quitTitle?: string;
     quitSubtitle?: string;
+    /** Bouton qui confirme la sortie (« Oui, revenir » en gris quand on ne fait que revenir à la partie). */
+    quitLabel?: string;
+    quitVariant?: ButtonVariant;
     children?: Snippet;
   } = $props();
 
@@ -60,7 +65,7 @@
       guard = deadTime();
     }}
   >
-    <BigButton variant="ko" size="md" onclick={() => onquit?.()}>Oui, quitter</BigButton>
+    <BigButton variant={quitVariant} size="md" onclick={() => onquit?.()}>{quitLabel}</BigButton>
   </TransitionScreen>
 {:else if !shown}
   <TransitionScreen
