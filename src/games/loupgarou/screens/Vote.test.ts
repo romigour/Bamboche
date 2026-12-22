@@ -70,8 +70,15 @@ test('« Non » revient à la liste, avec un nouveau temps mort', async () => {
 
 test('Pause et Retour', async () => {
   const p = setup();
+  wait();
   await click('Pause');
   await click('Retour');
   expect(p.onpause).toHaveBeenCalledOnce();
   expect(p.onback).toHaveBeenCalledOnce();
+});
+
+test('« Retour » ignoré juste après l’ouverture', async () => {
+  const p = setup();
+  await click('Retour');
+  expect(p.onback).not.toHaveBeenCalled();
 });

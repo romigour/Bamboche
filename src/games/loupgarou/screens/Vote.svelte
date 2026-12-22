@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { deadTime } from '../../../lib/deadTime';
   import BigButton from '../../../lib/ui/BigButton.svelte';
   import IconButton from '../../../lib/ui/IconButton.svelte';
   import Screen from '../../../lib/ui/Screen.svelte';
@@ -18,9 +19,12 @@
     onback: () => void;
     onpause: () => void;
   } = $props();
+
+  /** Temps mort à l'ouverture : un double tap venu du débat ne repart pas en arrière. */
+  const guard = deadTime();
 </script>
 
-<Screen color="loupgarou" title="Qui est éliminé ?" back={onback}>
+<Screen color="loupgarou" title="Qui est éliminé ?" back={guard(onback)}>
   {#snippet actions()}
     <IconButton icon="pause" label="Pause" tone="onColor" onclick={onpause} />
   {/snippet}
