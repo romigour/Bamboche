@@ -85,3 +85,13 @@ test('Lancer démarre une partie avec les joueurs, les loups et les rôles chois
   expect(get(lgGame)?.players).toHaveLength(8);
   abandonLoupGarou();
 });
+
+test('« Configurer les joueurs » ouvre la liste des joueurs, avec retour à la préparation', async () => {
+  setPlayers(3);
+  render(Setup, { onstart: () => {}, onback: () => {} });
+  await fireEvent.click(screen.getByRole('button', { name: /Configurer les joueurs/ }));
+  const [path, qs] = location.hash.slice(1).split('?');
+  expect(path).toBe('/joueurs');
+  expect(new URLSearchParams(qs).get('retour')).toBe('/loupgarou');
+  location.hash = '';
+});
