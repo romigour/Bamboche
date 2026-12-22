@@ -21,6 +21,10 @@
     ondone: (d: { save: boolean; poison: string | null }) => void;
   } = $props();
 
+  /**
+   * Les loups choisissent toujours une victime avant la Sorcière (victime obligatoire) :
+   * l'étape `nothing` n'arrive que sans aucune potion.
+   */
   type Stage = 'save' | 'poison' | 'nothing';
   const first = (): Stage => (victimName !== null && life ? 'save' : death ? 'poison' : 'nothing');
 
@@ -65,7 +69,7 @@
     onconfirm={(ids) => finish(ids[0])}
   />
 {:else}
-  <p class="ask">{life ? 'Personne à sauver cette nuit' : "Tu n'as plus de potion"}</p>
+  <p class="ask">Tu n'as plus de potion</p>
   <BigButton variant="secondary" quiet onclick={ok}>OK</BigButton>
 {/if}
 
