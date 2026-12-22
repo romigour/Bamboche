@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/svelte';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import WitchStep from './WitchStep.svelte';
+import { expectNoVividFill } from './noVividFill';
 
 /** Retour tactile des boutons (clic sonore, vibration) : jamais la nuit. */
 const fb = vi.hoisted(() => ({ tap: vi.fn() }));
@@ -107,13 +108,13 @@ test('sans victime : ni phrase sur la victime ni « Sauver … ? »', async () =
   expect(ondone).toHaveBeenCalledWith({ save: false, poison: null });
 });
 
-test('jamais de bouton jaune', async () => {
+test('jamais de bouton jaune ni d’aplat vif', async () => {
   const { container } = setup();
-  expect(container.querySelector('.v-pop')).toBeNull();
+  expectNoVividFill(container);
   await tap('Non');
-  expect(container.querySelector('.v-pop')).toBeNull();
+  expectNoVividFill(container);
   await tap('Max');
-  expect(container.querySelector('.v-pop')).toBeNull();
+  expectNoVividFill(container);
 });
 
 test('aucun clic ni vibration, quelles que soient les potions (on compterait ses taps)', async () => {

@@ -7,6 +7,7 @@ import { GAP_MS, LOVERS_MS } from '../../voice/cues';
 import { VoiceError, type Narrator, type VoiceErrorKind } from '../../voice/narrator';
 import type { PhraseId } from '../../voice/phrases';
 import Night from './Night.svelte';
+import { expectNoVividFill } from './noVividFill';
 
 /** Retour tactile des boutons (clic sonore, vibration) : jamais la nuit. */
 const fb = vi.hoisted(() => ({ tap: vi.fn() }));
@@ -479,9 +480,9 @@ test('le bouton pause reste accessible', async () => {
   expect(t.onpause).toHaveBeenCalledOnce();
 });
 
-test('aucun bouton jaune la nuit', async () => {
+test('aucun bouton jaune ni aplat vif la nuit', async () => {
   const t = setup(nightState(['cupidon', 'amoureux', 'voyante', 'loups', 'sorciere']), () => null);
-  const noPop = () => expect(t.container.querySelector('.v-pop')).toBeNull();
+  const noPop = () => expectNoVividFill(t.container);
   noPop(); // porte
   await tap('Reprendre la nuit');
   noPop(); // noir

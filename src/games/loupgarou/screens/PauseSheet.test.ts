@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/svelte';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import PauseSheet from './PauseSheet.svelte';
+import { expectNoVividFill } from './night/noVividFill';
 
 /** Retour tactile des boutons (clic sonore, vibration) : jamais la nuit. */
 const fb = vi.hoisted(() => ({ tap: vi.fn() }));
@@ -37,12 +38,12 @@ test('la nuit : pas de « Revoir mon rôle »', async () => {
   expect(onresume).toHaveBeenCalledOnce();
 });
 
-test('la nuit : aucun bouton jaune ni rouge, même pour confirmer la sortie', async () => {
+test('la nuit : aucun bouton jaune, rouge ni aplat vif, même pour confirmer la sortie', async () => {
   setup(true);
-  expect(document.querySelector('.v-pop, .v-ko')).toBeNull();
+  expectNoVividFill();
   await click('Quitter la partie');
   expect(screen.getByRole('button', { name: 'Oui, quitter' })).toBeInTheDocument();
-  expect(document.querySelector('.v-pop, .v-ko')).toBeNull();
+  expectNoVividFill();
 });
 
 test('le jour : Revoir mon rôle → choisir son nom → onreveal', async () => {

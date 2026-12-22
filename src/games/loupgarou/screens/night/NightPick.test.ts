@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/svelte';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import NightPick from './NightPick.svelte';
+import { expectNoVividFill } from './noVividFill';
 
 /** Retour tactile des boutons (clic sonore, vibration) : jamais la nuit. */
 const fb = vi.hoisted(() => ({ tap: vi.fn() }));
@@ -88,16 +89,16 @@ test('extra : une touche sous la liste, gardée par le temps mort, sans confirma
   expect(onconfirm).not.toHaveBeenCalled();
 });
 
-test('jamais de bouton jaune', async () => {
+test('jamais de bouton jaune ni d’aplat vif', async () => {
   const { container } = render(NightPick, {
     title: "Tuer quelqu'un ?",
     candidates,
     extra: { label: 'Personne', onpick: () => {} },
     onconfirm: () => {},
   });
-  expect(container.querySelector('.v-pop')).toBeNull();
+  expectNoVividFill(container);
   await tap('Tom');
-  expect(container.querySelector('.v-pop')).toBeNull();
+  expectNoVividFill(container);
 });
 
 test('aucun clic ni vibration : noms, Changer, Valider, choix en plus', async () => {
