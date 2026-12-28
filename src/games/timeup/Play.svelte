@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onDestroy, onMount } from 'svelte';
+  import { get } from 'svelte/store';
   import { play, vibrate } from '../../lib/feedback';
   import { navigate } from '../../lib/router';
   import { keepAwake, releaseAwake } from '../../lib/wakelock';
@@ -43,7 +44,8 @@
   const paused = $derived(s?.phase === 'turn' && s.turn?.endsAt === null);
 
   function apply(f: (s: TimeUpState) => TimeUpState) {
-    const cur = $game;
+    // get() et non $game : pendant la fermeture d'un écran, $game rend encore l'état précédent
+    const cur = get(game);
     if (!cur) return;
     const next = f(cur);
     if (next === cur) return;
