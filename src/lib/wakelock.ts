@@ -8,9 +8,14 @@ async function acquire(): Promise<void> {
   try {
     const wl = (navigator as Navigator & { wakeLock?: { request: (t: 'screen') => Promise<Sentinel> } }).wakeLock;
     if (!wl) return;
-    sentinel = await wl.request('screen');
+    const granted = await wl.request('screen');
+    // l'écran a pu se fermer pendant la demande, ou une autre demande aboutir avant : aucun verrou ne reste orphelin
+    if (!wanted) return await granted.release();
+    const previous = sentinel;
+    sentinel = granted;
+    await previous?.release();
   } catch {
-    sentinel = null;
+    // refusé (batterie faible, onglet caché) : l'écran suit le réglage du téléphone
   }
 }
 

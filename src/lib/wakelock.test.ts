@@ -27,3 +27,40 @@ test('une demande refusée ne lève pas', async () => {
   const { keepAwake } = await import('./wakelock');
   await expect(keepAwake()).resolves.toBeUndefined();
 });
+
+/** Verrous accordés à la demande, pour jouer sur l'ordre des réponses. */
+function deferredLocks() {
+  const grants: (() => { release: ReturnType<typeof vi.fn> })[] = [];
+  const request = vi.fn(
+    () =>
+      new Promise((resolve) => {
+        grants.push(() => {
+          const lock = { release: vi.fn(async () => {}) };
+          resolve(lock);
+          return lock;
+        });
+      }),
+  );
+  vi.stubGlobal('navigator', { ...navigator, wakeLock: { request } });
+  return grants;
+}
+
+test('quitter avant la réponse du téléphone rend le verrou dès qu’il arrive', async () => {
+  const grants = deferredLocks();
+  const { keepAwake, releaseAwake } = await import('./wakelock');
+  const asked = keepAwake();
+  await releaseAwake();
+  const lock = grants[0]();
+  await asked;
+  expect(lock.release).toHaveBeenCalledOnce();
+});
+
+test('deux demandes en même temps ne laissent pas de verrou orphelin', async () => {
+  const grants = deferredLocks();
+  const { keepAwake, releaseAwake } = await import('./wakelock');
+  const asked = [keepAwake(), keepAwake()];
+  const locks = grants.map((grant) => grant());
+  await Promise.all(asked);
+  await releaseAwake();
+  for (const lock of locks) expect(lock.release).toHaveBeenCalled();
+});
