@@ -1,15 +1,18 @@
 <script lang="ts">
+  import { deadTime } from '../../../lib/deadTime';
   import BigButton from '../../../lib/ui/BigButton.svelte';
 
   /** Confirmation avant d'écraser la feuille en cours par une nouvelle partie. */
   let { gameName, onconfirm, oncancel }: { gameName: string; onconfirm: () => void; oncancel: () => void } = $props();
+  /** Un double tap sur « Rejouer » n'abandonne pas la feuille en cours. */
+  const guard = deadTime();
 </script>
 
 <div class="overlay" role="dialog" aria-modal="true" aria-label="Partie en cours">
   <div class="sheet">
     <div class="grip"></div>
     <p class="confirm">La partie de {gameName} en cours sera abandonnée.</p>
-    <BigButton variant="ko" size="md" onclick={onconfirm}>Abandonner et commencer</BigButton>
+    <BigButton variant="ko" size="md" onclick={guard(onconfirm)}>Abandonner et commencer</BigButton>
     <BigButton variant="secondary" size="md" onclick={oncancel}>Annuler</BigButton>
   </div>
 </div>

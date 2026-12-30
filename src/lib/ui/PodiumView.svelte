@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { GameColor } from '../../games/types';
+  import { deadTime } from '../deadTime';
   import { shortName } from '../teams';
   import BigButton from './BigButton.svelte';
   import Icon from './Icon.svelte';
@@ -15,6 +16,8 @@
   /** Podium de fin de partie, partagé entre les jeux (ex æquo au même rang). */
   let { ranking, onreplay, onhome }: { ranking: PodiumEntry[]; onreplay: () => void; onhome: () => void } = $props();
 
+  /** Un double tap sur « Voir le podium » ne quitte pas la partie et ne la relance pas. */
+  const guard = deadTime();
   const team = (id: string) => ranking.find((t) => t.id === id)!;
   const winners = $derived(ranking.filter((r) => r.rank === 1));
   /** Podium : 2e à gauche, 1er au centre, 3e à droite ; les ex æquo gardent le même rang. */
@@ -64,8 +67,8 @@
   {#if tie}<p class="tie">{tie}</p>{/if}
 
   <div class="actions">
-    <BigButton variant="pop" onclick={onreplay}>Rejouer</BigButton>
-    <BigButton variant="secondary" size="md" onclick={onhome}>Retour à l'accueil</BigButton>
+    <BigButton variant="pop" onclick={guard(onreplay)}>Rejouer</BigButton>
+    <BigButton variant="secondary" size="md" onclick={guard(onhome)}>Retour à l'accueil</BigButton>
   </div>
 </div>
 
