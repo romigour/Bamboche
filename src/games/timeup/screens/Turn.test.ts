@@ -1,10 +1,16 @@
 import { fireEvent, render, screen } from '@testing-library/svelte';
-import { expect, test, vi } from 'vitest';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import { beginRound, createGame, startTurn } from '../logic/game';
 import Turn from './Turn.svelte';
 
 const fb = vi.hoisted(() => ({ play: vi.fn(), vibrate: vi.fn(), tap: vi.fn() }));
 vi.mock('../../../lib/feedback', () => fb);
+
+beforeEach(() => vi.useFakeTimers({ toFake: ['Date'] }));
+afterEach(() => vi.useRealTimers());
+
+/** Le temps mort d'ouverture est passé : le joueur a lu sa carte. */
+const settle = () => vi.advanceTimersByTime(1000);
 
 function state() {
   const s = createGame(
@@ -19,9 +25,25 @@ function state() {
   return startTurn(beginRound(s), Date.now());
 }
 
+test('un double tap sur « Lancer » ne compte pas de carte : Trouvé et Passer attendent un instant', async () => {
+  const onfound = vi.fn();
+  const onpass = vi.fn();
+  fb.play.mockClear();
+  render(Turn, { s: state(), onfound, onpass, onexpire: vi.fn(), onpause: vi.fn() });
+  await fireEvent.click(screen.getByRole('button', { name: /Trouvé/ }));
+  await fireEvent.click(screen.getByRole('button', { name: /Passer/ }));
+  expect(onfound).not.toHaveBeenCalled();
+  expect(onpass).not.toHaveBeenCalled();
+  expect(fb.play).not.toHaveBeenCalled();
+  settle();
+  await fireEvent.click(screen.getByRole('button', { name: /Trouvé/ }));
+  expect(onfound).toHaveBeenCalledOnce();
+});
+
 test('un double tap rapide sur Trouvé ne compte qu’une fois', async () => {
   const onfound = vi.fn();
   render(Turn, { s: state(), onfound, onpass: vi.fn(), onexpire: vi.fn(), onpause: vi.fn() });
+  settle();
   const btn = screen.getByRole('button', { name: /Trouvé/ });
   await fireEvent.click(btn);
   await fireEvent.click(btn);
@@ -32,6 +54,7 @@ test('Trouvé puis Passer immédiatement : seule la première action compte', as
   const onfound = vi.fn();
   const onpass = vi.fn();
   render(Turn, { s: state(), onfound, onpass, onexpire: vi.fn(), onpause: vi.fn() });
+  settle();
   await fireEvent.click(screen.getByRole('button', { name: /Trouvé/ }));
   await fireEvent.click(screen.getByRole('button', { name: /Passer/ }));
   expect(onfound).toHaveBeenCalledOnce();
@@ -39,15 +62,14 @@ test('Trouvé puis Passer immédiatement : seule la première action compte', as
 });
 
 test('après le temps mort, une nouvelle action est acceptée', async () => {
-  vi.useFakeTimers({ toFake: ['Date'] });
   const onfound = vi.fn();
   render(Turn, { s: state(), onfound, onpass: vi.fn(), onexpire: vi.fn(), onpause: vi.fn() });
+  settle();
   const btn = screen.getByRole('button', { name: /Trouvé/ });
   await fireEvent.click(btn);
   vi.setSystemTime(Date.now() + 500);
   await fireEvent.click(btn);
   expect(onfound).toHaveBeenCalledTimes(2);
-  vi.useRealTimers();
 });
 
 test('à la fin du chrono, onexpire est appelé et le chrono affiche 0:00', async () => {
@@ -58,7 +80,6 @@ test('à la fin du chrono, onexpire est appelé et le chrono affiche 0:00', asyn
   expect(screen.getByText('0:20')).toBeInTheDocument();
   await vi.advanceTimersByTimeAsync(21_000);
   expect(onexpire).toHaveBeenCalled();
-  vi.useRealTimers();
 });
 
 test('fermer l’écran du tour appelle onleave', () => {
@@ -75,6 +96,7 @@ test('balayer à gauche sur la dernière carte ne joue ni son ni vibration', asy
   fb.play.mockClear();
   fb.vibrate.mockClear();
   render(Turn, { s: one, onfound: vi.fn(), onpass, onexpire: vi.fn(), onpause: vi.fn() });
+  settle();
   const card = screen.getByRole('group', { name: 'Carte à faire deviner' });
   // jsdom n'a pas PointerEvent : des MouseEvent portent clientX sous les noms pointer*
   const swipe = (type: string, clientX: number) => fireEvent(card, new MouseEvent(type, { clientX, bubbles: true }));
@@ -89,6 +111,7 @@ test('balayer à gauche sur la dernière carte ne joue ni son ni vibration', asy
 test('balayer à gauche (plusieurs cartes) passe bien la carte', async () => {
   const onpass = vi.fn();
   render(Turn, { s: state(), onfound: vi.fn(), onpass, onexpire: vi.fn(), onpause: vi.fn() });
+  settle();
   const card = screen.getByRole('group', { name: 'Carte à faire deviner' });
   const swipe = (type: string, clientX: number) => fireEvent(card, new MouseEvent(type, { clientX, bubbles: true }));
   await swipe('pointerdown', 200);

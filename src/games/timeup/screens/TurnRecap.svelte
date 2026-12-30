@@ -1,11 +1,18 @@
 <script lang="ts">
   import { untrack } from 'svelte';
+  import { deadTime } from '../../../lib/deadTime';
   import { tap } from '../../../lib/feedback';
   import BigButton from '../../../lib/ui/BigButton.svelte';
   import Icon from '../../../lib/ui/Icon.svelte';
   import type { TimeUpState } from '../logic/game';
 
   let { s, onundo, onredo, onnext }: { s: TimeUpState; onundo: (id: string) => void; onredo: (id: string) => void; onnext: () => void } = $props();
+
+  /**
+   * Le chrono change l'écran sous le doigt : un « Trouvé ! » parti juste avant la fin arriverait sur
+   * « Équipe suivante », sans retour possible. Plus long qu'un double tap : il faut voir que l'écran a changé.
+   */
+  const guard = deadTime(800);
 
   /** Mots trouvés au début du récap : on les garde affichés (barrés) même annulés. */
   let shown = $state<string[]>(untrack(() => [...(s.turn?.foundIds ?? [])]));
@@ -53,7 +60,7 @@
     <span class="nl">{emptied ? 'Manche terminée' : 'Prochaine équipe'}</span>
     {#if !emptied}<span class="nn">{next.name}</span>{/if}
   </div>
-  <BigButton variant="pop" onclick={onnext}>{emptied ? 'Voir les scores' : 'Équipe suivante'}</BigButton>
+  <BigButton variant="pop" onclick={guard(onnext)}>{emptied ? 'Voir les scores' : 'Équipe suivante'}</BigButton>
 </div>
 
 <style>

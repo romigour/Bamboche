@@ -1,10 +1,13 @@
 <script lang="ts">
+  import { deadTime } from '../../../lib/deadTime';
   import BigButton from '../../../lib/ui/BigButton.svelte';
   import TeamRow from '../../../lib/ui/TeamRow.svelte';
   import { ROUND_RULES, totals, type TimeUpState } from '../logic/game';
 
   let { s, onnext }: { s: TimeUpState; onnext: () => void } = $props();
 
+  /** Un double tap sur « Voir les scores » ne les saute pas. */
+  const guard = deadTime();
   const ranking = $derived(totals(s));
   const last = $derived(s.round >= s.settings.rounds);
   const nextRule = $derived(last ? null : ROUND_RULES[(s.round + 1) as 1 | 2 | 3]);
@@ -44,7 +47,7 @@
     {/if}
   </div>
 
-  <BigButton variant="pop" onclick={onnext}>{nextRule ? 'Manche suivante' : 'Voir le podium'}</BigButton>
+  <BigButton variant="pop" onclick={guard(onnext)}>{nextRule ? 'Manche suivante' : 'Voir le podium'}</BigButton>
 </div>
 
 <style>

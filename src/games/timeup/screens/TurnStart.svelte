@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { deadTime } from '../../../lib/deadTime';
   import { shortName } from '../../../lib/teams';
   import BigButton from '../../../lib/ui/BigButton.svelte';
   import Icon from '../../../lib/ui/Icon.svelte';
@@ -7,6 +8,8 @@
 
   let { s, onlaunch, onmenu }: { s: TimeUpState; onlaunch: () => void; onmenu: () => void } = $props();
 
+  /** Un double tap sur « Équipe suivante » ne lance pas le chrono avant que le téléphone soit passé. */
+  const guard = deadTime();
   const team = $derived(s.teams[s.currentTeam]);
   const guesser = $derived(currentGuesser(s));
   const others = $derived(team.players.filter((p) => p.id !== guesser.id).map((p) => p.name));
@@ -36,7 +39,7 @@
       <div class="sc"><span class="sn">{shortName(t.name)}</span><span class="sv">{scores[t.id]}</span></div>
     {/each}
   </div>
-  <BigButton variant="nuit" size="lg" onclick={onlaunch}><Icon name="play" size={24} />Lancer</BigButton>
+  <BigButton variant="nuit" size="lg" onclick={guard(onlaunch)}><Icon name="play" size={24} />Lancer</BigButton>
 </div>
 
 <style>

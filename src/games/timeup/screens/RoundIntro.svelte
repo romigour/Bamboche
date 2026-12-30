@@ -1,9 +1,12 @@
 <script lang="ts">
+  import { deadTime } from '../../../lib/deadTime';
   import BigButton from '../../../lib/ui/BigButton.svelte';
   import Icon from '../../../lib/ui/Icon.svelte';
   import { ROUND_RULES } from '../logic/game';
 
   let { round, rounds, onready }: { round: number; rounds: number; onready: () => void } = $props();
+  /** Un double tap sur « Manche suivante » ne saute pas la règle. */
+  const guard = deadTime();
   const rule = $derived(ROUND_RULES[round as 1 | 2 | 3]);
   const ICON = { 1: 'users', 2: 'edit', 3: 'eyeoff' } as const;
   const others = $derived(([1, 2, 3] as const).filter((r) => r > round && r <= rounds));
@@ -26,7 +29,7 @@
       </div>
     {/if}
   </div>
-  <BigButton variant="pop" onclick={onready}>C'est compris !</BigButton>
+  <BigButton variant="pop" onclick={guard(onready)}>C'est compris !</BigButton>
 </div>
 
 <style>

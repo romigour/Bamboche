@@ -67,9 +67,9 @@
     onleave?.();
   });
 
-  /** Temps mort après chaque action : un double tap ne compte qu'une fois. */
+  /** Temps mort après chaque action, et à l'ouverture : un double tap (sur « Lancer » aussi) ne compte qu'une fois. */
   const COOLDOWN_MS = 350;
-  let lastAction = 0;
+  let lastAction = Date.now();
   function ready(): boolean {
     const t = Date.now();
     if (t - lastAction < COOLDOWN_MS) return false;
