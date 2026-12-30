@@ -15,11 +15,26 @@ test('addPlayer refuse un nom vide', () => {
   expect(get(players)).toEqual([]);
 });
 
-test('deux joueurs de même nom sont acceptés avec des ids distincts', () => {
-  const a = addPlayer('Tom')!;
-  const b = addPlayer('Tom')!;
-  expect(a.id).not.toBe(b.id);
-  expect(get(players)).toHaveLength(2);
+test('addPlayer refuse un nom déjà pris, accents et majuscules ignorés', () => {
+  addPlayer('Léa');
+  expect(addPlayer('Léa')).toBeNull();
+  expect(addPlayer(' lea ')).toBeNull();
+  expect(addPlayer('Léa M.')).not.toBeNull();
+  expect(get(players).map((p) => p.name)).toEqual(['Léa', 'Léa M.']);
+});
+
+test('deux noms sans lettre ne sont pas confondus', () => {
+  expect(addPlayer('🦄')).not.toBeNull();
+  expect(addPlayer('🐸')).not.toBeNull();
+  expect(addPlayer('🦄')).toBeNull();
+});
+
+test('renamePlayer refuse le nom d’un autre, mais accepte de corriger le sien', () => {
+  const a = addPlayer('lea')!;
+  addPlayer('Tom');
+  expect(renamePlayer(a.id, 'TOM')).toBe(false);
+  expect(renamePlayer(a.id, 'Léa')).toBe(true);
+  expect(get(players).map((p) => p.name)).toEqual(['Léa', 'Tom']);
 });
 
 test('renamePlayer refuse un nom vide et accepte un nom valide', () => {

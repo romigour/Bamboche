@@ -2,7 +2,7 @@
   import { untrack } from 'svelte';
   import { get } from 'svelte/store';
   import { uid } from '../../../lib/id';
-  import { addPlayer, players } from '../../../lib/players';
+  import { addPlayer, isNameTaken, NAME_TAKEN, players } from '../../../lib/players';
   import { navigate } from '../../../lib/router';
   import BigButton from '../../../lib/ui/BigButton.svelte';
   import Icon from '../../../lib/ui/Icon.svelte';
@@ -28,6 +28,7 @@
   let unchecked = $state<Record<string, boolean>>({});
   let teamOf = $state<Record<string, number>>({});
   let newName = $state('');
+  let addRefused = $state(false);
   let endValue = $state(untrack(() => (def ? endValueFor(def.id) : 0)));
 
   const picked = $derived.by(() => {
@@ -54,6 +55,7 @@
   function add(e?: Event) {
     e?.preventDefault();
     if (addPlayer(newName)) newName = '';
+    else addRefused = isNameTaken(newName);
   }
 
   let asking = $state(false);
@@ -119,6 +121,7 @@
         aria-label="Ajouter un joueur"
         placeholder="Ajouter un joueur"
         bind:value={newName}
+        oninput={() => (addRefused = false)}
         maxlength="24"
         autocomplete="off"
         enterkeyhint="done"
@@ -127,6 +130,7 @@
         <Icon name="plus" size={26} stroke={3} />
       </button>
     </form>
+    {#if addRefused}<p class="error" role="alert">{NAME_TAKEN}</p>{/if}
 
     <div>
       <Stepper

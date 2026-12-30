@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/svelte';
 import { get } from 'svelte/store';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { players } from '../../../lib/players';
 import { createSheet } from '../logic/sheet';
 import { currentSheet } from '../session';
@@ -15,6 +15,7 @@ beforeEach(() => {
   localStorage.clear();
   location.hash = '#/scores/nouvelle';
 });
+afterEach(() => vi.useRealTimers());
 
 describe('Setup', () => {
   it('3 joueurs cochés : lance une feuille à 3 participants, fin à 100', async () => {
@@ -90,6 +91,15 @@ describe('Setup', () => {
     expect(get(players).map((p) => p.name)).toContain('Inès');
   });
 
+  it('ajouter un nom déjà pris l’explique au lieu de ne rien faire', async () => {
+    players.set(joueurs('Léa', 'Tom'));
+    render(Setup, { gameId: 'skyjo' });
+    await fireEvent.input(screen.getByLabelText('Ajouter un joueur'), { target: { value: 'tom' } });
+    await fireEvent.click(screen.getByRole('button', { name: 'Ajouter' }));
+    expect(screen.getByRole('alert')).toHaveTextContent('Ce nom est déjà pris : ajoute une initiale.');
+    expect(get(players)).toHaveLength(2);
+  });
+
   describe('avec une feuille déjà en cours', () => {
     const enCours = () => createSheet('flip7', [{ id: 'x', name: 'Zoé', members: ['Zoé'] }, { id: 'y', name: 'Max', members: ['Max'] }], 200, 1, 'old');
 
@@ -107,10 +117,12 @@ describe('Setup', () => {
     });
 
     it('Abandonner et commencer remplace la feuille', async () => {
+      vi.useFakeTimers({ toFake: ['Date'] });
       players.set(joueurs('Léa', 'Tom'));
       currentSheet.set(enCours());
       render(Setup, { gameId: 'skyjo' });
       await fireEvent.click(lancer());
+      vi.advanceTimersByTime(1000);
       await fireEvent.click(screen.getByRole('button', { name: 'Abandonner et commencer' }));
       const s = get(currentSheet)!;
       expect(s.id).not.toBe('old');

@@ -3,6 +3,7 @@ import { tick } from 'svelte';
 import { get } from 'svelte/store';
 import { beforeEach, expect, test, vi } from 'vitest';
 import { soundOn } from '../lib/feedback';
+import { players } from '../lib/players';
 import { initUpdater, resetUpdaterForTests, type RegisterFn } from '../lib/update';
 import Players from './Players.svelte';
 
@@ -69,4 +70,31 @@ test('activer les sons confirme par une vibration, les couper reste silencieux',
   await fireEvent.click(sw);
   expect(get(soundOn)).toBe(false);
   expect(vib).not.toHaveBeenCalled();
+});
+
+test('ajouter un nom déjà pris l’explique et garde la saisie, jusqu’à ce qu’on la change', async () => {
+  players.set([{ id: 'a', name: 'Léa' }]);
+  render(Players, { onback: () => {} });
+  const champ = screen.getByLabelText('Nom du joueur');
+  await fireEvent.input(champ, { target: { value: 'lea' } });
+  expect(screen.queryByRole('alert')).toBeNull(); // rien tant qu'on tape
+  await fireEvent.click(screen.getByRole('button', { name: 'Ajouter' }));
+  expect(screen.getByRole('alert')).toHaveTextContent('Ce nom est déjà pris : ajoute une initiale.');
+  expect(champ).toHaveValue('lea');
+  await fireEvent.input(champ, { target: { value: 'Léa M.' } });
+  expect(screen.queryByRole('alert')).toBeNull();
+  await fireEvent.click(screen.getByRole('button', { name: 'Ajouter' }));
+  expect(get(players).map((p) => p.name)).toEqual(['Léa', 'Léa M.']);
+  players.set([]);
+});
+
+test('renommer avec le nom d’un autre joueur l’explique et ne change rien', async () => {
+  players.set([{ id: 'a', name: 'Léa' }, { id: 'b', name: 'Tom' }]);
+  render(Players, { onback: () => {} });
+  await fireEvent.click(screen.getByRole('button', { name: 'Renommer Tom' }));
+  await fireEvent.input(screen.getByLabelText('Nouveau nom'), { target: { value: 'Léa' } });
+  await fireEvent.click(screen.getByRole('button', { name: 'Valider le nom' }));
+  expect(screen.getByRole('alert')).toHaveTextContent('Ce nom est déjà pris : ajoute une initiale.');
+  expect(get(players).map((p) => p.name)).toEqual(['Léa', 'Tom']);
+  players.set([]);
 });

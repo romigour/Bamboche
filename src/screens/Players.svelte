@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Snippet } from 'svelte';
   import { soundOn, tap } from '../lib/feedback';
-  import { addPlayer, players, removePlayer, renamePlayer } from '../lib/players';
+  import { addPlayer, isNameTaken, NAME_TAKEN, players, removePlayer, renamePlayer } from '../lib/players';
   import Icon from '../lib/ui/Icon.svelte';
   import IconButton from '../lib/ui/IconButton.svelte';
   import Switch from '../lib/ui/Switch.svelte';
@@ -15,6 +15,9 @@
   let draft = $state('');
   let editingId = $state<string | null>(null);
   let editName = $state('');
+  /** Nom refusé parce que déjà pris : le message reste jusqu'à la prochaine frappe. */
+  let addRefused = $state(false);
+  let editRefused = $state(false);
   let input: HTMLInputElement | undefined = $state();
 
   function add(e?: Event) {
@@ -22,6 +25,8 @@
     if (addPlayer(draft)) {
       tap();
       draft = '';
+    } else {
+      addRefused = isNameTaken(draft);
     }
     input?.focus();
   }
@@ -29,12 +34,15 @@
     tap();
     editingId = id;
     editName = name;
+    editRefused = false;
   }
   function confirmEdit(e?: Event) {
     e?.preventDefault();
     if (editingId && renamePlayer(editingId, editName)) {
       tap();
       editingId = null;
+    } else if (editingId) {
+      editRefused = isNameTaken(editName, editingId);
     }
   }
   const UPDATE_MESSAGES: Partial<Record<typeof $updateStatus, string>> = {
@@ -66,6 +74,7 @@
         id="nouveau"
         bind:this={input}
         bind:value={draft}
+        oninput={() => (addRefused = false)}
         type="text"
         placeholder="Ajouter un joueur"
         maxlength="24"
@@ -74,6 +83,7 @@
       />
       <button type="submit" class="addbtn" aria-label="Ajouter" disabled={!draft.trim()}><Icon name="plus" size={26} stroke={3} /></button>
     </form>
+    {#if addRefused}<p class="refused" role="alert">{NAME_TAKEN}</p>{/if}
   </section>
 
   <ul class="list">
@@ -83,9 +93,10 @@
         {#if editingId === p.id}
           <form class="edit" onsubmit={confirmEdit}>
             <label for="renommer" class="sr">Nouveau nom</label>
-            <input id="renommer" type="text" bind:value={editName} maxlength="24" use:focusOnMount enterkeyhint="done" />
+            <input id="renommer" type="text" bind:value={editName} oninput={() => (editRefused = false)} maxlength="24" use:focusOnMount enterkeyhint="done" />
             <button type="submit" class="ok" aria-label="Valider le nom" disabled={!editName.trim()}><Icon name="check" size={24} stroke={3} /></button>
           </form>
+          {#if editRefused}<p class="refused" role="alert">{NAME_TAKEN}</p>{/if}
         {:else}
           <span class="name">{p.name}</span>
           <button type="button" class="ghost" aria-label="Renommer {p.name}" onclick={() => startEdit(p.id, p.name)}><Icon name="edit" size={22} /></button>
@@ -96,6 +107,7 @@
             onclick={() => {
               tap();
               removePlayer(p.id);
+              addRefused = false;
             }}><Icon name="trash" size={22} /></button
           >
         {/if}
@@ -186,7 +198,7 @@
     padding: 8px 8px 8px 12px;
     border: 3px solid transparent;
   }
-  li.editing { border-color: var(--pop); padding: 8px; }
+  li.editing { border-color: var(--pop); padding: 8px; flex-wrap: wrap; }
   li.empty { color: var(--texte-doux); font-size: 15px; padding: 16px; text-align: center; background: none; border: 3px dashed var(--ligne); }
   .av {
     width: 40px;
@@ -205,7 +217,8 @@
   .ghost { width: 44px; height: 44px; border-radius: 14px; color: var(--texte-doux); display: flex; align-items: center; justify-content: center; }
   .ghost:active { background: var(--surface-plus); }
   .ko { color: var(--ko); }
-  .edit { flex-grow: 1; display: flex; gap: 10px; min-width: 0; }
+  .refused { flex-basis: 100%; margin: 0; color: var(--ko); font-weight: 800; font-size: 15px; text-align: center; }
+  .edit { flex: 1 1 0; display: flex; gap: 10px; min-width: 0; }
   .edit input {
     flex-grow: 1;
     min-width: 0;
