@@ -1,15 +1,24 @@
 <script lang="ts">
   import type { GameModule } from '../games/types';
+  import { deadTime } from '../lib/deadTime';
   import BigButton from '../lib/ui/BigButton.svelte';
   import Icon from '../lib/ui/Icon.svelte';
 
-  /** « Une partie est en cours » : proposée sur l'accueil au lancement. */
+  /** « Une partie est en cours » : proposée sur l'accueil et avant de préparer une autre partie. */
   let {
     game,
     lines,
     onresume,
     onabandon,
   }: { game: GameModule; lines: string[]; onresume: () => void; onabandon: () => void } = $props();
+  let confirming = $state(false);
+  /** Temps mort de la confirmation : un double tap sur « Abandonner » n'abandonne pas. */
+  let guard = deadTime();
+
+  function askAbandon() {
+    confirming = true;
+    guard = deadTime();
+  }
 </script>
 
 <div class="overlay" role="dialog" aria-modal="true" aria-labelledby="resume-title">
@@ -23,8 +32,14 @@
         {#each lines.slice(1) as l}<span class="l">{l}</span>{/each}
       </div>
     </div>
-    <BigButton variant="pop" onclick={onresume}><Icon name="play" size={22} />Reprendre la partie</BigButton>
-    <button type="button" class="quit" onclick={onabandon}>Abandonner</button>
+    {#if confirming}
+      <p class="confirm">Abandonner la partie ? Elle sera perdue.</p>
+      <BigButton variant="ko" size="md" onclick={() => guard(onabandon)()}>Oui, abandonner</BigButton>
+      <BigButton variant="secondary" size="md" onclick={() => guard(() => (confirming = false))()}>Non, la garder</BigButton>
+    {:else}
+      <BigButton variant="pop" onclick={onresume}><Icon name="play" size={22} />Reprendre la partie</BigButton>
+      <button type="button" class="quit" onclick={askAbandon}>Abandonner</button>
+    {/if}
   </div>
 </div>
 
@@ -55,6 +70,7 @@
   .txt { display: flex; flex-direction: column; gap: 2px; }
   .t { font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 1.1; }
   .l { font-size: 15px; font-weight: 800; }
+  .confirm { margin: 0; text-align: center; font-weight: 800; font-size: 17px; }
   .quit {
     height: 52px;
     border-radius: 20px;

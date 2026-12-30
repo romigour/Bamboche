@@ -1,10 +1,11 @@
 import { fireEvent, render, screen } from '@testing-library/svelte';
 import { tick } from 'svelte';
-import { expect, test, vi } from 'vitest';
+import { afterEach, expect, test, vi } from 'vitest';
 import { createGame } from './games/timeup/logic/game';
 import { createSheet } from './games/scores/logic/sheet';
 import { currentSheet, finishSheet, scoreHistory } from './games/scores/session';
-import { startGame } from './games/timeup/session';
+import { abandonGame, startGame } from './games/timeup/session';
+import { getActiveGame } from './lib/activeGame';
 import { navigate } from './lib/router';
 import App from './App.svelte';
 
@@ -13,6 +14,8 @@ vi.mock('./games/loupgarou/voice/narrator', async (importOriginal) => ({
   ...(await importOriginal<typeof import('./games/loupgarou/voice/narrator')>()),
   createNarrator: () => ({ say: async () => {}, pause: async () => {}, stop: () => {} }),
 }));
+
+afterEach(() => vi.useRealTimers());
 
 test('revenir à l’accueil pendant une partie propose de la reprendre, sans recharger', async () => {
   navigate('/');
@@ -33,6 +36,55 @@ test('revenir à l’accueil pendant une partie propose de la reprendre, sans re
   navigate('/'); // bouton retour du téléphone
   await tick();
   expect(screen.getByText('Une partie est en cours')).toBeInTheDocument();
+});
+
+/** Partie de Time Up lancée, puis `path` ouvert (retour du téléphone, lien). */
+async function partieEnCoursPuis(path: string) {
+  navigate('/');
+  render(App);
+  startGame(
+    createGame(
+      [
+        { id: 'A', name: 'Les Flamants', color: 'blindtest', playerIds: ['a', 'b'] },
+        { id: 'B', name: 'Les Pingouins', color: 'hipster', playerIds: ['c', 'd'] },
+      ],
+      ['a', 'b', 'c', 'd'].map((id) => ({ id, name: id })),
+      [{ id: 'c0', text: 'Chat' }],
+      { turnSeconds: 30, rounds: 1 },
+    ),
+  );
+  await tick();
+  navigate(path);
+  await tick();
+}
+
+test.each(['/timeup', '/blindtest', '/undercover', '/loupgarou', '/animaux'])(
+  'revenir sur la préparation %s pendant une partie propose de la reprendre au lieu de l’écraser',
+  async (path) => {
+    await partieEnCoursPuis(path);
+    expect(screen.getByText('Une partie est en cours')).toBeInTheDocument();
+    await fireEvent.click(screen.getByRole('button', { name: /Reprendre la partie/ }));
+    expect(location.hash).toBe('#/timeup/partie');
+    expect(screen.queryByText('Une partie est en cours')).toBeNull();
+    abandonGame();
+  },
+);
+
+test('Abandonner demande confirmation, et un double tap n’abandonne rien', async () => {
+  vi.useFakeTimers({ toFake: ['Date'] });
+  await partieEnCoursPuis('/');
+  await fireEvent.click(screen.getByRole('button', { name: 'Abandonner' }));
+  expect(screen.getByText('Abandonner la partie ? Elle sera perdue.')).toBeInTheDocument();
+  await fireEvent.click(screen.getByRole('button', { name: 'Oui, abandonner' }));
+  expect(getActiveGame()).toEqual({ gameId: 'timeup' });
+  vi.advanceTimersByTime(1000);
+  await fireEvent.click(screen.getByRole('button', { name: 'Non, la garder' }));
+  expect(screen.getByRole('button', { name: /Reprendre la partie/ })).toBeInTheDocument();
+  await fireEvent.click(screen.getByRole('button', { name: 'Abandonner' }));
+  vi.advanceTimersByTime(1000);
+  await fireEvent.click(screen.getByRole('button', { name: 'Oui, abandonner' }));
+  expect(getActiveGame()).toBeNull();
+  expect(screen.queryByRole('dialog')).toBeNull();
 });
 
 test('une partie de Blindtest sauvegardée est proposée sur l’accueil', async () => {

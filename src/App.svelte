@@ -39,7 +39,10 @@
     $route.path.startsWith('/reglages/') ? gameById($route.path.slice('/reglages/'.length)) : undefined,
   );
 
-  /** Proposition de reprise : chaque fois qu'on arrive sur l'accueil avec une partie sauvegardée. */
+  /** Écrans où la reprise est proposée : l'accueil, et les préparations, dont le lancement écraserait la partie. */
+  const RESUME_ROUTES = ['/', '/timeup', '/blindtest', '/undercover', '/loupgarou', '/animaux'];
+
+  /** Proposition de reprise : chaque fois qu'on arrive sur un de ces écrans avec une partie sauvegardée. */
   function resumeOffer() {
     const active = getActiveGame();
     if (active?.gameId === 'timeup') {
@@ -82,7 +85,7 @@
   let refresh = $state(0);
   const offer = $derived.by(() => {
     void refresh; // recalcul après « Abandonner »
-    return $route.path === '/' ? resumeOffer() : null;
+    return RESUME_ROUTES.includes($route.path) ? resumeOffer() : null;
   });
   installAudioUnlock(window);
 </script>
@@ -136,15 +139,16 @@
     onopen={(g) => g.status === 'disponible' && navigate(g.route)}
     onplayers={() => navigate('/joueurs')}
   />
-  {#if offer}
-    <ResumeSheet
-      game={offer.game}
-      lines={offer.lines}
-      onresume={() => navigate(offer.route)}
-      onabandon={() => {
-        offer.abandon();
-        refresh++;
-      }}
-    />
-  {/if}
+{/if}
+
+{#if offer}
+  <ResumeSheet
+    game={offer.game}
+    lines={offer.lines}
+    onresume={() => navigate(offer.route)}
+    onabandon={() => {
+      offer.abandon();
+      refresh++;
+    }}
+  />
 {/if}
