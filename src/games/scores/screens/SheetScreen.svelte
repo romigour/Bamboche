@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { deadTime } from '../../../lib/deadTime';
   import { navigate } from '../../../lib/router';
   import { keepAwake, releaseAwake } from '../../../lib/wakelock';
   import BigButton from '../../../lib/ui/BigButton.svelte';
@@ -54,6 +55,13 @@
   let panel = $state<'end' | 'menu' | null>(null);
   let confirm = $state<'finish' | 'abandon' | null>(null);
 
+  /**
+   * « Suivant » sur une case vide vaut 0 : un double tap inscrirait 0 au joueur d'après. Temps mort à l'ouverture,
+   * après chaque « Suivant » et à la fermeture d'un panneau, levé dès qu'une touche du pavé est tapée.
+   * Il couvre aussi le message de fin et les confirmations du menu.
+   */
+  let guard = deadTime();
+
   function apply(s: Sheet) {
     currentSheet.set(s);
     buffer = freshBuffer(s);
@@ -64,16 +72,28 @@
     if (!s || !def) return;
     const next = enter(s, bufferValue(buffer));
     apply(next);
+    guard = deadTime();
     if (next.rounds.length > s.rounds.length && endReached(def, next)) panel = 'end';
+  }
+
+  function onKey(k: Key) {
+    buffer = applyKey(buffer, k);
+    guard = deadTime(0);
   }
 
   function onSelect(c: Cell) {
     if ($currentSheet) apply(select($currentSheet, c));
   }
 
+  function ask(what: 'finish' | 'abandon') {
+    confirm = what;
+    guard = deadTime(); // « Oui, abandonner » s'affiche sous le doigt
+  }
+
   function closePanel() {
     panel = null;
     confirm = null;
+    guard = deadTime(); // les boutons du panneau sont au-dessus du pavé
   }
 
   function setEnd(v: number) {
@@ -121,7 +141,7 @@
 
     {#snippet footer()}
       <p class="progress">{progressLine(def, s)}</p>
-      <Keypad onkey={(k: Key) => (buffer = applyKey(buffer, k))} onnext={onNext} />
+      <Keypad onkey={onKey} onnext={() => guard(onNext)()} />
     {/snippet}
   </Screen>
 
@@ -131,19 +151,19 @@
         <div class="grip"></div>
         {#if panel === 'end'}
           <h1>{endMessage(def, s)}</h1>
-          <BigButton variant="pop" onclick={() => finishSheet(Date.now())}>Voir le classement</BigButton>
-          <BigButton variant="secondary" size="md" onclick={closePanel}>Continuer la feuille</BigButton>
+          <BigButton variant="pop" onclick={() => guard(() => finishSheet(Date.now()))()}>Voir le classement</BigButton>
+          <BigButton variant="secondary" size="md" onclick={() => guard(closePanel)()}>Continuer la feuille</BigButton>
         {:else if confirm === 'finish'}
           <p class="confirm">
             Terminer la partie ? Elle sera enregistrée dans l'historique.{hasPending(s)
               ? ' La manche en cours ne sera pas comptée.'
               : ''}
           </p>
-          <BigButton variant="pop" size="md" onclick={() => finishSheet(Date.now())}>Oui, terminer</BigButton>
+          <BigButton variant="pop" size="md" onclick={() => guard(() => finishSheet(Date.now()))()}>Oui, terminer</BigButton>
           <BigButton variant="secondary" size="md" onclick={() => (confirm = null)}>Non, on continue</BigButton>
         {:else if confirm === 'abandon'}
           <p class="confirm">Abandonner la partie ? Rien ne sera enregistré.</p>
-          <BigButton variant="ko" size="md" onclick={abandon}>Oui, abandonner</BigButton>
+          <BigButton variant="ko" size="md" onclick={() => guard(abandon)()}>Oui, abandonner</BigButton>
           <BigButton variant="secondary" size="md" onclick={() => (confirm = null)}>Non, on continue</BigButton>
         {:else}
           <h1>Options</h1>
@@ -161,10 +181,10 @@
           <BigButton variant="secondary" size="md" disabled={!canDrop} onclick={dropLast}>
             Supprimer la dernière manche
           </BigButton>
-          <BigButton variant="secondary" size="md" disabled={s.rounds.length === 0} onclick={() => (confirm = 'finish')}>
+          <BigButton variant="secondary" size="md" disabled={s.rounds.length === 0} onclick={() => ask('finish')}>
             Terminer la partie
           </BigButton>
-          <button type="button" class="quit" onclick={() => (confirm = 'abandon')}>Abandonner la partie</button>
+          <button type="button" class="quit" onclick={() => ask('abandon')}>Abandonner la partie</button>
           <BigButton variant="secondary" size="md" onclick={closePanel}>Fermer</BigButton>
         {/if}
       </div>

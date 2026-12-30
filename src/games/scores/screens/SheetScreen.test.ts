@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/svelte';
 import { get } from 'svelte/store';
 import { route } from '../../../lib/router';
@@ -24,14 +24,22 @@ const belote = () =>
 async function type(...keys: string[]) {
   for (const k of keys) await fireEvent.click(screen.getAllByRole('button', { name: k }).at(-1)!); // le pavé suit le tableau
 }
-const next = () => fireEvent.click(screen.getByRole('button', { name: 'Suivant' }));
+const suivant = () => fireEvent.click(screen.getByRole('button', { name: 'Suivant' }));
+/** Un « Suivant » posé, bien après le geste précédent. */
+const next = async () => {
+  vi.advanceTimersByTime(1000);
+  await suivant();
+  vi.advanceTimersByTime(1000);
+};
 const pending = () => get(currentSheet)!.pending;
 
 beforeEach(() => {
+  vi.useFakeTimers({ toFake: ['Date'] });
   currentSheet.set(null);
   scoreHistory.set([]);
   location.hash = '#/scores/partie';
 });
+afterEach(() => vi.useRealTimers());
 
 describe('SheetScreen', () => {
   it('taper 1, 2, Suivant remplit Léa et passe à Tom', async () => {
@@ -56,6 +64,62 @@ describe('SheetScreen', () => {
     render(SheetScreen);
     await next();
     expect(pending()[0]).toBe(0);
+  });
+
+  it('un double tap sur Suivant ne met pas 0 au joueur suivant', async () => {
+    currentSheet.set(skyjo());
+    render(SheetScreen);
+    await type('3', '5');
+    await suivant();
+    await suivant();
+    expect(pending()).toEqual([35, null, null]);
+  });
+
+  it('un double tap sur « C’est parti » ne met pas 0 au premier joueur', async () => {
+    currentSheet.set(skyjo());
+    render(SheetScreen);
+    await suivant();
+    expect(pending()).toEqual([null, null, null]);
+  });
+
+  it('une saisie rapide, chiffre puis Suivant, passe sans attendre', async () => {
+    currentSheet.set(skyjo());
+    render(SheetScreen);
+    await type('3');
+    await suivant();
+    await type('4');
+    await suivant();
+    expect(pending()).toEqual([3, 4, null]);
+  });
+
+  it('Belote : un double tap sur Suivant ne valide pas la proposition à la place de l’équipe', async () => {
+    currentSheet.set(belote());
+    render(SheetScreen);
+    await type('9', '0');
+    await suivant();
+    await suivant();
+    expect(pending()).toEqual([90, null]);
+  });
+
+  it('un double tap sur le dernier Suivant laisse le message de fin affiché', async () => {
+    currentSheet.set({ ...skyjo(), pending: [1, 1, null] });
+    render(SheetScreen);
+    await type('1', '0', '0');
+    await suivant();
+    await fireEvent.click(screen.getByRole('button', { name: 'Continuer la feuille' }));
+    await fireEvent.click(screen.getByRole('button', { name: 'Voir le classement' }));
+    expect(screen.getByText('Inès a atteint 100 !')).toBeInTheDocument();
+    expect(get(currentSheet)).not.toBeNull();
+  });
+
+  it('un double tap sur « Continuer la feuille » ne met pas 0 au premier joueur', async () => {
+    currentSheet.set({ ...skyjo(), pending: [1, 1, null] });
+    render(SheetScreen);
+    await type('1', '0', '0');
+    await next();
+    await fireEvent.click(screen.getByRole('button', { name: 'Continuer la feuille' }));
+    await suivant();
+    expect(pending()).toEqual([null, null, null]);
   });
 
   it('toucher une cellule passée puis taper corrige la valeur', async () => {
@@ -123,6 +187,7 @@ describe('SheetScreen', () => {
     await fireEvent.click(screen.getByRole('button', { name: 'Options' }));
     await fireEvent.click(screen.getByRole('button', { name: 'Terminer la partie' }));
     expect(screen.getByText(/La manche en cours ne sera pas comptée/)).toBeInTheDocument();
+    vi.advanceTimersByTime(1000);
     await fireEvent.click(screen.getByRole('button', { name: 'Oui, terminer' }));
     expect(get(scoreHistory)[0].rounds).toEqual([[1, 2, 3]]);
   });
@@ -143,12 +208,27 @@ describe('SheetScreen', () => {
     expect(get(currentSheet)!.rounds).toEqual([]);
   });
 
+  it.each([
+    ['Abandonner la partie', 'Oui, abandonner'],
+    ['Terminer la partie', 'Oui, terminer'],
+  ])('un double tap sur « %s » s’arrête à la confirmation', async (bouton, oui) => {
+    currentSheet.set({ ...skyjo(), rounds: [[1, 2, 3]] });
+    render(SheetScreen);
+    vi.advanceTimersByTime(1000);
+    await fireEvent.click(screen.getByRole('button', { name: 'Options' }));
+    await fireEvent.click(screen.getByRole('button', { name: bouton }));
+    await fireEvent.click(screen.getByRole('button', { name: oui }));
+    expect(get(currentSheet)?.rounds).toEqual([[1, 2, 3]]);
+    expect(screen.getByRole('button', { name: oui })).toBeInTheDocument();
+  });
+
   it('Abandonner vide la feuille et revient au sous-menu', async () => {
     currentSheet.set({ ...skyjo(), rounds: [[1, 2, 3]] });
     render(SheetScreen);
     await fireEvent.click(screen.getByRole('button', { name: 'Options' }));
     await fireEvent.click(screen.getByRole('button', { name: 'Abandonner la partie' }));
     expect(screen.getByText('Abandonner la partie ? Rien ne sera enregistré.')).toBeInTheDocument();
+    vi.advanceTimersByTime(1000);
     await fireEvent.click(screen.getByRole('button', { name: 'Oui, abandonner' }));
     expect(get(currentSheet)).toBeNull();
     expect(get(route).path).toBe('/scores');
