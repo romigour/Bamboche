@@ -1,7 +1,18 @@
 // Déroulé d'une partie. Chaque fonction renvoie `s` (même référence) si elle ne s'applique pas.
 import type { Rng } from '../../../lib/random';
 import { kill, winner } from './deaths';
-import { alive, createGame, isAlive, type DeathCause, type LgState, type NightStep } from './state';
+import type { Role } from './roles';
+import {
+  alive,
+  createGame,
+  EMPTY_NIGHT,
+  hasVote,
+  isAlive,
+  isWolf,
+  type DeathCause,
+  type LgState,
+  type NightStep,
+} from './state';
 
 export function seeRole(s: LgState): LgState {
   if (s.phase !== 'deal') return s;
@@ -9,14 +20,23 @@ export function seeRole(s: LgState): LgState {
   return { ...s, dealIndex, phase: dealIndex < s.players.length ? 'deal' : 'ready' };
 }
 
-/** Appels de la nuit : un rôle absent ou mort n'est pas appelé. */
+/** Appels de la nuit : un rôle absent, mort ou sans pouvoir n'est pas appelé. */
 export function nightSteps(s: LgState, nightNumber: number): NightStep[] {
-  const livingRole = (role: string) => alive(s).some((id) => s.roles[id] === role);
+  const livingRole = (role: Role) => alive(s).some((id) => s.roles[id] === role);
+  /** Rôle du village : il n'a plus de pouvoir une fois l'Ancien éliminé par le vote. */
+  const villager = (role: Role) => !s.powersLost && livingRole(role);
   const steps: NightStep[] = [];
-  if (nightNumber === 1 && s.composition.specials.includes('cupidon')) steps.push('cupidon', 'amoureux');
-  if (livingRole('voyante')) steps.push('voyante');
+  if (nightNumber === 1) {
+    if (s.composition.specials.includes('cupidon')) steps.push('cupidon', 'amoureux');
+    if (livingRole('chienloup')) steps.push('chienloup');
+  }
+  if (villager('voyante')) steps.push('voyante');
+  if (villager('salvateur')) steps.push('salvateur');
   steps.push('loups');
-  if (livingRole('sorciere')) steps.push('sorciere');
+  // appelé même s'il est le dernier loup : se taire le dirait
+  if (nightNumber % 2 === 0 && livingRole('loupblanc')) steps.push('loupblanc');
+  if (villager('sorciere')) steps.push('sorciere');
+  if (villager('corbeau')) steps.push('corbeau');
   return steps;
 }
 
@@ -26,7 +46,7 @@ export function startNight(s: LgState): LgState {
   return {
     ...s,
     phase: 'night',
-    night: { number, steps: nightSteps(s, number), index: 0, seen: null, victim: null, saved: false, poisoned: null },
+    night: { ...EMPTY_NIGHT, number, steps: nightSteps(s, number), lastProtected: s.night.protected },
   };
 }
 
@@ -55,6 +75,10 @@ export function loversDone(s: LgState): LgState {
   return atStep(s, 'amoureux') ? nextStep(s) : s;
 }
 
+export function dogWolfChoose(s: LgState, camp: 'village' | 'loups'): LgState {
+  return atStep(s, 'chienloup') ? nextStep({ ...s, dogWolf: camp }) : s;
+}
+
 export function seerTargets(s: LgState): string[] {
   return alive(s).filter((id) => s.roles[id] !== 'voyante');
 }
@@ -69,13 +93,38 @@ export function seerDone(s: LgState): LgState {
   return atStep(s, 'voyante') && s.night.seen !== null ? nextStep(s) : s;
 }
 
+/** Le Salvateur peut se protéger, mais pas protéger le même joueur deux nuits de suite. */
+export function guardTargets(s: LgState): string[] {
+  return alive(s).filter((id) => id !== s.night.lastProtected);
+}
+
+export function guardChoose(s: LgState, id: string): LgState {
+  if (!atStep(s, 'salvateur') || !guardTargets(s).includes(id)) return s;
+  return nextStep({ ...s, night: { ...s.night, protected: id } });
+}
+
 export function wolfTargets(s: LgState): string[] {
-  return alive(s).filter((id) => s.roles[id] !== 'loup');
+  return alive(s).filter((id) => !isWolf(s, id));
 }
 
 export function wolvesChoose(s: LgState, id: string): LgState {
   if (!atStep(s, 'loups') || !wolfTargets(s).includes(id)) return s;
   return nextStep({ ...s, night: { ...s.night, victim: id } });
+}
+
+/** Il ne reste que des loups, Loup blanc compris : personne à dévorer. */
+export function wolvesPass(s: LgState): LgState {
+  return atStep(s, 'loups') && wolfTargets(s).length === 0 ? nextStep(s) : s;
+}
+
+export function whiteWolfTargets(s: LgState): string[] {
+  return alive(s).filter((id) => isWolf(s, id) && s.roles[id] !== 'loupblanc');
+}
+
+/** `null` : personne cette nuit. */
+export function whiteWolfChoose(s: LgState, id: string | null): LgState {
+  if (!atStep(s, 'loupblanc') || (id !== null && !whiteWolfTargets(s).includes(id))) return s;
+  return nextStep({ ...s, night: { ...s.night, whiteVictim: id } });
 }
 
 export function witchTargets(s: LgState): string[] {
@@ -93,13 +142,26 @@ export function witchDecide(s: LgState, d: { save: boolean; poison: string | nul
   });
 }
 
+export function ravenTargets(s: LgState): string[] {
+  return alive(s).filter((id) => s.roles[id] !== 'corbeau');
+}
+
+/** `null` : personne n'est accusé. */
+export function ravenChoose(s: LgState, id: string | null): LgState {
+  if (!atStep(s, 'corbeau') || (id !== null && !ravenTargets(s).includes(id))) return s;
+  return nextStep({ ...s, night: { ...s.night, raven: id } });
+}
+
 export function endNight(s: LgState): LgState {
   if (s.phase !== 'night' || s.night.index !== s.night.steps.length) return s;
-  const { victim, saved, poisoned } = s.night;
+  const { victim, saved, poisoned, whiteVictim } = s.night;
   const deaths: { id: string; cause: DeathCause }[] = [];
-  if (victim !== null && !saved) deaths.push({ id: victim, cause: 'loups' });
+  const attacked = victim !== null && !saved && victim !== s.night.protected;
+  const elderSurvives = attacked && s.roles[victim] === 'ancien' && !s.elderHit;
+  if (attacked && !elderSurvives) deaths.push({ id: victim, cause: 'loups' });
+  if (whiteVictim !== null && whiteVictim !== s.night.protected) deaths.push({ id: whiteVictim, cause: 'loupblanc' });
   if (poisoned !== null) deaths.push({ id: poisoned, cause: 'poison' });
-  const next = kill(s, deaths);
+  const next = kill({ ...s, elderHit: s.elderHit || elderSurvives }, deaths);
   // les morts de chagrin ne sont pas annoncées ici : elles passent par les événements
   const killed = next.dead.slice(s.dead.length);
   const dawn = s.players
@@ -108,15 +170,35 @@ export function endNight(s: LgState): LgState {
   return { ...next, dawn, after: 'debate', phase: 'dawn' };
 }
 
-/** Suite commune : conséquences en attente, puis fin de partie, sinon `after`. */
+/** Suite commune : conséquences en attente, fin de partie, succession ou élection du Maire, sinon `after`. */
 function proceed(s: LgState): LgState {
   if (s.events.length > 0) return { ...s, phase: 'event' };
   const won = winner(s);
-  return won !== null ? { ...s, phase: 'end', winner: won } : { ...s, phase: s.after };
+  if (won !== null) return { ...s, phase: 'end', winner: won };
+  if (s.mayor !== null && !hasVote(s, s.mayor)) {
+    return { ...s, phase: 'event', events: [{ kind: 'succession', id: s.mayor }] };
+  }
+  if (s.composition.mayor && s.mayor === null && s.after === 'debate') return { ...s, phase: 'election' };
+  return { ...s, phase: s.after };
 }
 
 export function ackDawn(s: LgState): LgState {
   return s.phase === 'dawn' ? proceed(s) : s;
+}
+
+/** Qui peut être Maire : ceux qui votent. */
+export function mayorTargets(s: LgState): string[] {
+  return alive(s).filter((id) => hasVote(s, id));
+}
+
+export function electMayor(s: LgState, id: string): LgState {
+  if (s.phase !== 'election' || !mayorTargets(s).includes(id)) return s;
+  return proceed({ ...s, mayor: id });
+}
+
+export function nameSuccessor(s: LgState, id: string): LgState {
+  if (s.phase !== 'event' || s.events[0]?.kind !== 'succession' || !mayorTargets(s).includes(id)) return s;
+  return proceed({ ...s, mayor: id, events: s.events.slice(1) });
 }
 
 export function hunterTargets(s: LgState): string[] {
@@ -135,6 +217,7 @@ export function ackEvent(s: LgState): LgState {
   if (s.phase !== 'event' || current === undefined) return s;
   // le tir du Chasseur est obligatoire tant qu'il reste quelqu'un à emporter
   if (current.kind === 'chasseur' && hunterTargets(s).length > 0) return s;
+  if (current.kind === 'succession') return s;
   return proceed({ ...s, events: waiting });
 }
 
@@ -146,9 +229,17 @@ export function toDebate(s: LgState): LgState {
   return s.phase === 'vote' ? { ...s, phase: 'debate' } : s;
 }
 
+/** L'Idiot du village démasqué n'est plus proposé, tant que le village a ses pouvoirs. */
+export function voteTargets(s: LgState): string[] {
+  return alive(s).filter((id) => s.powersLost || hasVote(s, id));
+}
+
 export function eliminate(s: LgState, id: string): LgState {
-  if (s.phase !== 'vote' || !isAlive(s, id)) return s;
-  return { ...kill(s, [{ id, cause: 'vote' }]), eliminated: id, after: 'ready', phase: 'reveal' };
+  if (s.phase !== 'vote' || !voteTargets(s).includes(id)) return s;
+  const shown: LgState = { ...s, eliminated: id, after: 'ready', phase: 'reveal' };
+  if (s.roles[id] === 'idiot' && !s.powersLost) return { ...shown, idiotSpared: true };
+  // les pouvoirs se perdent avant les conséquences : un Chasseur mort de chagrin n'emporte personne
+  return kill({ ...shown, powersLost: s.powersLost || s.roles[id] === 'ancien' }, [{ id, cause: 'vote' }]);
 }
 
 export function skipVote(s: LgState): LgState {

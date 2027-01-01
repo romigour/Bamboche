@@ -53,6 +53,8 @@ const cassés: [string, Mutate][] = [
   ['amoureux absents', (s) => ({ ...s, lovers: undefined })],
   ['un seul amoureux', (s) => ({ ...s, lovers: ['a'] })],
   ['amoureux inconnu', (s) => ({ ...s, lovers: ['a', 'z'] })],
+  ['Maire inconnu', (s) => ({ ...s, mayor: 'z' })],
+  ['camp du Chien-loup inconnu', (s) => ({ ...s, dogWolf: 'zzz' })],
   ['distribution : index négatif', (s) => ({ ...s, phase: 'deal', dealIndex: -1 })],
   ['distribution : index trop grand', (s) => ({ ...s, phase: 'deal', dealIndex: s.players.length })],
   ['distribution : index absent', (s) => ({ ...s, phase: 'deal', dealIndex: undefined })],
@@ -97,6 +99,25 @@ test('relit la fin de nuit et un couple d’amoureux', () => {
   };
   save('loupgarou:game', s);
   expect(loadSavedLoupGarou()).toEqual(s);
+});
+
+test('une partie commencée avant le Maire et les nouveaux rôles se reprend', () => {
+  const old = structuredClone(atSorciere) as unknown as Record<string, unknown> & { night: Record<string, unknown>; composition: Record<string, unknown> };
+  for (const k of ['dogWolf', 'elderHit', 'powersLost', 'idiotSpared', 'mayor']) delete old[k];
+  for (const k of ['protected', 'lastProtected', 'whiteVictim', 'raven']) delete old.night[k];
+  delete old.composition.mayor;
+  save('loupgarou:game', old);
+  const s = loadSavedLoupGarou()!;
+  expect({ ...s, composition: { ...s.composition, mayor: false } }).toEqual(atSorciere);
+});
+
+test('relit une élection et un tour du Corbeau', () => {
+  const election: LgState = { ...atSorciere, phase: 'election' };
+  save('loupgarou:game', election);
+  expect(loadSavedLoupGarou()).toEqual(election);
+  const raven: LgState = { ...atSorciere, mayor: 'b', night: { ...atSorciere.night, steps: ['loups', 'loupblanc', 'corbeau'], index: 2 } };
+  save('loupgarou:game', raven);
+  expect(loadSavedLoupGarou()).toEqual(raven);
 });
 
 test.each(cassés)('état illisible ignoré : %s', (_label, mutate) => {

@@ -3,16 +3,19 @@
   import BigButton from '../../../lib/ui/BigButton.svelte';
   import IconButton from '../../../lib/ui/IconButton.svelte';
   import Screen from '../../../lib/ui/Screen.svelte';
+  import DayNotes from './DayNotes.svelte';
 
   /** Débat du jour : qui est encore en vie, puis le vote. */
   let {
     day,
     alive,
+    notes = [],
     onvote,
     onpause,
   }: {
     day: number;
     alive: { id: string; name: string }[];
+    notes?: string[];
     onvote: () => void;
     onpause: () => void;
   } = $props();
@@ -24,6 +27,7 @@
     <IconButton icon="pause" label="Pause" tone="onColor" onclick={onpause} />
   {/snippet}
   <p class="text">Débattez, puis votez à voix haute.</p>
+  <DayNotes {notes} />
   <ul>
     {#each alive as p (p.id)}<li>{p.name}</li>{/each}
   </ul>

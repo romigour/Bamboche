@@ -7,20 +7,33 @@
   import Screen from '../../../lib/ui/Screen.svelte';
   import Stepper from '../../../lib/ui/Stepper.svelte';
   import Switch from '../../../lib/ui/Switch.svelte';
-  import { compositionSummary, maxWolves, suggestedWolves, validateComposition } from '../logic/composition';
-  import { ROLE_INFO, SPECIAL_ROLES, type SpecialRole } from '../logic/roles';
-  import { lgSpecials } from '../setup';
+  import { compositionSummary, freeSeats, maxWolves, suggestedWolves, validateComposition } from '../logic/composition';
+  import { ROLE_INFO, SPECIAL_ROLES, VILLAGE_ROLES, WOLF_SIDE_ROLES, type SpecialRole } from '../logic/roles';
+  import { lgMayor, lgSpecials } from '../setup';
   import { VOICE_CREDIT } from '../voice/phrases';
 
-  /** « Qui joue ? » : les joueurs de la soirée, le nombre de loups et les rôles spéciaux. */
+  /** « Qui joue ? » : les joueurs de la soirée, le nombre de loups, les rôles spéciaux et l'option Maire. */
   let { onstart, onback }: { onstart: (wolves: number) => void; onback: () => void } = $props();
 
   let chosen = $state(suggestedWolves($players.length));
-  /** Le choix reste dans les bornes si le nombre de joueurs change. */
-  const wolves = $derived(Math.min(Math.max(chosen, 1), maxWolves($players.length)));
+  const wolvesMax = $derived(maxWolves($players.length, $lgSpecials));
+  /** Le choix reste dans les bornes si le nombre de joueurs ou les rôles changent. */
+  const wolves = $derived(Math.min(Math.max(chosen, 1), wolvesMax));
 
-  const compo = $derived({ wolves, specials: $lgSpecials });
+  const compo = $derived({ wolves, specials: $lgSpecials, mayor: $lgMayor });
   const check = $derived(validateComposition($players.length, compo));
+
+  const free = $derived(freeSeats($players.length, compo));
+  const seats = $derived.by(() => {
+    const n = free;
+    if (n < 0) return `${-n} ${n < -1 ? 'rôles' : 'rôle'} de trop`;
+    return n === 0 ? 'Toutes les places sont prises' : `Il reste ${n} ${n > 1 ? 'places' : 'place'}`;
+  });
+
+  const GROUPS = [
+    { id: 'village', title: 'Village', roles: VILLAGE_ROLES },
+    { id: 'loups', title: 'Loups et solitaires', roles: WOLF_SIDE_ROLES },
+  ];
 
   /** Active ou retire un rôle, en gardant l'ordre de SPECIAL_ROLES. */
   function toggle(role: SpecialRole, on: boolean) {
@@ -46,22 +59,37 @@
     <Stepper
       value={wolves}
       min={1}
-      max={maxWolves($players.length)}
+      max={wolvesMax}
       lessLabel="Un loup de moins"
       moreLabel="Un loup de plus"
       onchange={(n) => (chosen = n)}
     />
   </div>
 
-  <div class="list">
-    {#each SPECIAL_ROLES as role (role)}
-      <Switch
-        checked={$lgSpecials.includes(role)}
-        label={ROLE_INFO[role].name}
-        description={ROLE_INFO[role].power}
-        onchange={(v) => toggle(role, v)}
-      />
-    {/each}
+  <p class="seats" class:over={free < 0} aria-live="polite">{seats}</p>
+
+  {#each GROUPS as g (g.id)}
+    <div class="list" role="group" aria-labelledby="camp-{g.id}">
+      <h2 id="camp-{g.id}">{g.title}</h2>
+      {#each g.roles as role (role)}
+        <Switch
+          checked={$lgSpecials.includes(role)}
+          label={ROLE_INFO[role].name}
+          description={ROLE_INFO[role].power}
+          onchange={(v) => toggle(role, v)}
+        />
+      {/each}
+    </div>
+  {/each}
+
+  <div class="list" role="group" aria-labelledby="camp-option">
+    <h2 id="camp-option">Option</h2>
+    <Switch
+      checked={$lgMayor}
+      label="Maire"
+      description="Le village l'élit le premier jour. Sa voix compte double et tranche les égalités. Un Maire qui meurt nomme la personne qui le remplace."
+      onchange={(v) => lgMayor.set(v)}
+    />
   </div>
 
   {#if check.ok || VOICE_CREDIT !== null}
@@ -96,6 +124,22 @@
   .name { font-family: var(--font-display); font-weight: 600; font-size: 19px; }
   .wolves { display: flex; align-items: center; gap: 12px; }
   .label { font-family: var(--font-display); font-weight: 600; font-size: 18px; }
+  h2 { margin: 0; font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--texte-doux); }
+  .seats {
+    position: sticky;
+    top: calc(8px + env(safe-area-inset-top));
+    z-index: 1;
+    margin: 0;
+    align-self: center;
+    border-radius: 999px;
+    background: var(--loupgarou);
+    color: var(--nuit);
+    padding: 8px 16px;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 16px;
+  }
+  .seats.over { background: var(--ko); }
   .summary { display: flex; flex-direction: column; gap: 6px; text-align: center; }
   .compo { margin: 0; font-weight: 800; font-size: 16px; color: var(--texte-doux); }
   .credit { margin: 0; font-size: 12px; color: var(--texte-doux); }

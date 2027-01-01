@@ -1,8 +1,13 @@
+import { existsSync } from 'node:fs';
 import { PHRASES, PHRASE_IDS, VOICE_CREDIT, phraseUrl } from './phrases';
 
-test('les 20 phrases ont un texte', () => {
-  expect(PHRASE_IDS).toHaveLength(20);
-  for (const id of PHRASE_IDS) expect(PHRASES[id].trim().length).toBeGreaterThan(0);
+test('les 29 phrases ont un texte et un fichier', () => {
+  expect(PHRASE_IDS).toHaveLength(29);
+  for (const id of PHRASE_IDS) {
+    expect(PHRASES[id].trim().length).toBeGreaterThan(0);
+    // un fichier oublié rendrait la nuit muette
+    expect(existsSync(`public/${phraseUrl(id)}`), id).toBe(true);
+  }
 });
 
 test('url relative au site', () => expect(phraseUrl('jour')).toBe('loupgarou/voix/jour.mp3'));

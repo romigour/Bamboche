@@ -6,15 +6,23 @@
     chooseLovers,
     cupidonDone,
     currentStep,
+    dogWolfChoose,
     endNight,
+    guardChoose,
+    guardTargets,
     loversDone,
+    ravenChoose,
+    ravenTargets,
     seerChoose,
     seerDone,
     seerTargets,
+    whiteWolfChoose,
+    whiteWolfTargets,
     witchDecide,
     witchTargets,
     wolfTargets,
     wolvesChoose,
+    wolvesPass,
   } from '../../logic/flow';
   import { ROLE_INFO } from '../../logic/roles';
   import { alive, nameOf, type LgState, type NightStep } from '../../logic/state';
@@ -50,7 +58,8 @@
     | { kind: 'noir' }
     | { kind: 'porte' }
     | { kind: 'panne' }
-    | { kind: 'choix'; title: string; candidates: Person[]; count: 1 | 2 }
+    | { kind: 'choix'; title: string; candidates: Person[]; count: 1 | 2; none?: boolean }
+    | { kind: 'rien'; text: string }
     | { kind: 'vision'; name: string; role: string }
     | { kind: 'epaules'; lovers: string }
     | { kind: 'sorciere'; victimName: string | null; life: boolean; death: boolean; candidates: Person[] };
@@ -111,6 +120,15 @@
 
   const people = (ids: string[]): Person[] => ids.map((id) => ({ id, name: nameOf(s, id) }));
 
+  /** Un joueur parmi `ids`. */
+  async function askOne(title: string, ids: string[]): Promise<string> {
+    return (await ask<string[]>({ kind: 'choix', title, candidates: people(ids), count: 1 }))[0];
+  }
+  /** Un joueur parmi `ids`, ou « Personne » (null). */
+  async function askOneOrNone(title: string, ids: string[]): Promise<string | null> {
+    return (await ask<string[]>({ kind: 'choix', title, candidates: people(ids), count: 1, none: true }))[0] ?? null;
+  }
+
   /** Action du rôle réveillé ; elle se termine écran noir. */
   async function play(step: NightStep) {
     switch (step) {
@@ -137,12 +155,7 @@
       case 'voyante': {
         // à la reprise, un choix déjà validé n'est pas redemandé : la vision revient
         if (s.night.seen === null) {
-          const [id] = await ask<string[]>({
-            kind: 'choix',
-            title: 'Qui veux-tu découvrir ?',
-            candidates: people(seerTargets(s)),
-            count: 1,
-          });
+          const id = await askOne('Qui veux-tu découvrir ?', seerTargets(s));
           await apply((x) => seerChoose(x, id));
         }
         const seen = s.night.seen;
@@ -152,14 +165,46 @@
         }
         return;
       }
-      case 'loups': {
-        const [id] = await ask<string[]>({
+      case 'chienloup': {
+        const [camp] = await ask<('village' | 'loups')[]>({
           kind: 'choix',
-          title: 'Qui dévorer cette nuit ?',
-          candidates: people(wolfTargets(s)),
+          title: 'Quel camp choisis-tu ?',
+          candidates: [
+            { id: 'village', name: 'Le village' },
+            { id: 'loups', name: 'Les loups' },
+          ],
           count: 1,
         });
+        await apply((x) => dogWolfChoose(x, camp));
+        return;
+      }
+      case 'salvateur': {
+        const id = await askOne('Qui veux-tu protéger ?', guardTargets(s));
+        await apply((x) => guardChoose(x, id));
+        return;
+      }
+      case 'loups': {
+        // il ne reste que des loups, et le Loup blanc les empêche encore de gagner
+        if (wolfTargets(s).length === 0) {
+          await ask({ kind: 'rien', text: "Il n'y a plus personne à dévorer" });
+          await apply(wolvesPass);
+          return;
+        }
+        const id = await askOne('Qui dévorer cette nuit ?', wolfTargets(s));
         await apply((x) => wolvesChoose(x, id));
+        return;
+      }
+      case 'loupblanc': {
+        const targets = whiteWolfTargets(s);
+        let id: string | null = null;
+        if (targets.length === 0) await ask({ kind: 'rien', text: "Il n'y a plus d'autre loup" });
+        else id = await askOneOrNone('Dévorer un loup ?', targets);
+        await apply((x) => whiteWolfChoose(x, id));
+        return;
+      }
+      case 'corbeau': {
+        const id = await askOneOrNone('Qui accuses-tu ?', ravenTargets(s));
+        await apply((x) => ravenChoose(x, id));
         return;
       }
       case 'sorciere': {
@@ -228,7 +273,16 @@
       <p class="big">Le son ne marche pas</p>
       <BigButton variant="secondary" quiet onclick={restart}>Réessayer</BigButton>
     {:else if view.kind === 'choix'}
-      <NightPick title={view.title} candidates={view.candidates} count={view.count} onconfirm={answer} />
+      <NightPick
+        title={view.title}
+        candidates={view.candidates}
+        count={view.count}
+        extra={view.none ? { label: 'Personne', onpick: () => answer([]) } : undefined}
+        onconfirm={answer}
+      />
+    {:else if view.kind === 'rien'}
+      <p class="ask">{view.text}</p>
+      <BigButton variant="secondary" quiet onclick={done}>OK</BigButton>
     {:else if view.kind === 'vision'}
       <p class="line">{view.name} est</p>
       <p class="big">{view.role}</p>
@@ -250,6 +304,15 @@
 
 <style>
   .line { margin: 0; text-align: center; font-size: 22px; font-weight: 700; opacity: 0.75; overflow-wrap: anywhere; }
+  .ask {
+    margin: 12px 0;
+    text-align: center;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.1;
+    opacity: 0.75;
+  }
   .big {
     margin: 0 0 24px;
     text-align: center;

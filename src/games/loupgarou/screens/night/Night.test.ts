@@ -574,3 +574,118 @@ test('aucun clic ni vibration de toute la nuit : on n’entend que la voix', asy
   expect(t.onpause).toHaveBeenCalledOnce();
   expect(fb.tap).not.toHaveBeenCalled();
 });
+
+/** Hugo Salvateur, Inès Chien-loup, Tom loup, Zoé Loup blanc, Léa Corbeau, Max villageois. */
+const NEW_ROLES: LgState['roles'] = {
+  c: 'salvateur',
+  v: 'chienloup',
+  t: 'loup',
+  z: 'loupblanc',
+  l: 'corbeau',
+  m: 'villageois',
+};
+const newRoles = (step: NightStep, night: Partial<NightState> = {}, extra: Partial<LgState> = {}) =>
+  nightState([step, 'sorciere'], night, { roles: NEW_ROLES, ...extra });
+/** Ouvre la nuit sur une étape et finit sa phrase de réveil. */
+async function wake(s: LgState) {
+  const t = setup(s);
+  await flush();
+  expectBlack();
+  await t.finish();
+  return t;
+}
+
+test('Salvateur : le joueur protégé la veille n’est pas proposé, puis écran noir', async () => {
+  const t = await wake(newRoles('salvateur', { lastProtected: 'm' }));
+  expect(screen.getByText('Qui veux-tu protéger ?')).toBeInTheDocument();
+  expect(button('Hugo')).toBeInTheDocument(); // lui-même
+  expect(screen.queryByRole('button', { name: 'Max' })).toBeNull();
+  await tap('Léa');
+  await tap('Valider');
+  expectBlack();
+  expect(t.state().night).toMatchObject({ protected: 'l', index: 1 });
+  expect(t.calls).toEqual(['salvateur-reveil', 'salvateur-dort']);
+});
+
+test('Chien-loup : il choisit son camp, avec confirmation, sans aucun nom à l’écran', async () => {
+  const t = await wake(newRoles('chienloup'));
+  expect(screen.getByText('Quel camp choisis-tu ?')).toBeInTheDocument();
+  for (const n of NAMES) expect(document.body.textContent).not.toContain(n);
+  await tap('Les loups');
+  expect(screen.getByText('Les loups ?')).toBeInTheDocument();
+  expect(t.state().dogWolf).toBeNull();
+  await tap('Valider');
+  expectBlack();
+  expect(t.state()).toMatchObject({ dogWolf: 'loups', night: { index: 1 } });
+  expect(t.calls).toEqual(['chienloup-reveil', 'chienloup-dort']);
+});
+
+test('Loup blanc : seuls les autres loups sont proposés', async () => {
+  const t = await wake(newRoles('loupblanc', { number: 2 }, { dogWolf: 'loups' }));
+  expect(screen.getByText('Dévorer un loup ?')).toBeInTheDocument();
+  for (const n of ['Tom', 'Inès']) expect(button(n)).toBeInTheDocument();
+  for (const n of ['Zoé', 'Hugo', 'Léa', 'Max']) expect(screen.queryByRole('button', { name: n })).toBeNull();
+  await tap('Tom');
+  await tap('Valider');
+  expectBlack();
+  expect(t.state().night).toMatchObject({ whiteVictim: 't', index: 1 });
+});
+
+test('Loup blanc : « Personne »', async () => {
+  const t = await wake(newRoles('loupblanc', { number: 2 }));
+  await tap('Personne');
+  expectBlack();
+  expect(t.state().night).toMatchObject({ whiteVictim: null, index: 1 });
+});
+
+test('Loup blanc, dernier loup : rien à choisir, mais il est quand même appelé', async () => {
+  const t = await wake(newRoles('loupblanc', { number: 2 }, { dead: [{ id: 't', cause: 'vote' }] }));
+  expect(screen.getByText("Il n'y a plus d'autre loup")).toBeInTheDocument();
+  await tap('OK');
+  expectBlack();
+  expect(t.state().night).toMatchObject({ whiteVictim: null, index: 1 });
+  expect(t.calls).toEqual(['loupblanc-reveil', 'loupblanc-dort']);
+});
+
+test('Corbeau : il accuse un joueur, ou personne', async () => {
+  const t = await wake(newRoles('corbeau'));
+  expect(screen.getByText('Qui accuses-tu ?')).toBeInTheDocument();
+  expect(button('Personne')).toBeInTheDocument();
+  expect(screen.queryByRole('button', { name: 'Léa' })).toBeNull();
+  await tap('Max');
+  await tap('Valider');
+  expectBlack();
+  expect(t.state().night).toMatchObject({ raven: 'm', index: 1 });
+});
+
+test('les loups sans personne à dévorer : OK, puis la nuit continue', async () => {
+  const dead = ['c', 'v', 'l', 'm'].map((id) => ({ id, cause: 'vote' as const }));
+  const t = await wake(newRoles('loups', { number: 3 }, { dead }));
+  expect(screen.getByText("Il n'y a plus personne à dévorer")).toBeInTheDocument();
+  await tap('OK');
+  expectBlack();
+  expect(t.state().night).toMatchObject({ victim: null, index: 1 });
+});
+
+test('nouveaux rôles : aucun aplat vif, aucun clic ni vibration', async () => {
+  const t = setup(nightState(['chienloup', 'salvateur', 'loups', 'loupblanc', 'corbeau'], { number: 2 }, { roles: NEW_ROLES }));
+  const noPop = () => expectNoVividFill(t.container);
+  await flush();
+  for (const [first, ...rest] of [
+    ['Les loups', 'Valider'],
+    ['Max', 'Valider'],
+    ['Hugo', 'Valider'],
+    ['Personne'],
+    ['Max', 'Valider'],
+  ]) {
+    await t.finish(); // réveil
+    noPop();
+    await tap(first);
+    noPop();
+    for (const name of rest) await tap(name);
+    await t.finish(); // sommeil
+    await t.finish(); // pause
+  }
+  expect(t.calls.at(-1)).toBe('jour');
+  expect(fb.tap).not.toHaveBeenCalled();
+});

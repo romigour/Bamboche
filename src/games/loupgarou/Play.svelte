@@ -8,21 +8,27 @@
     ackDawn,
     ackEvent,
     ackReveal,
+    electMayor,
     eliminate,
     hunterShoot,
     hunterTargets,
+    mayorTargets,
+    nameSuccessor,
     replay,
     seeRole,
     skipVote,
     startNight,
     toDebate,
     toVote,
+    voteTargets,
   } from './logic/flow';
+  import { dayNotes } from './logic/notes';
   import { ROLE_INFO } from './logic/roles';
   import { alive, isAlive, nameOf, partnerOf, type LgState } from './logic/state';
   import { abandonLoupGarou, lgGame, loadSavedLoupGarou } from './session';
   import Dawn from './screens/Dawn.svelte';
   import Debate from './screens/Debate.svelte';
+  import Election from './screens/Election.svelte';
   import EventScreen from './screens/EventScreen.svelte';
   import GameEnd from './screens/GameEnd.svelte';
   import Night from './screens/night/Night.svelte';
@@ -118,6 +124,9 @@
     }
   }
 
+  /** Camp choisi par ce joueur, s'il est le Chien-loup. */
+  const chosenCamp = (x: LgState, id: string) => (x.roles[id] === 'chienloup' ? x.dogWolf : null);
+
   const partnerName = (x: LgState, id: string) => {
     const p = partnerOf(x, id);
     return p === null ? null : nameOf(x, p);
@@ -142,7 +151,7 @@
         quitLabel="Oui, revenir"
         quitVariant="secondary"
       >
-        <RoleCard {role} partnerName={partnerName(s, peeking)} />
+        <RoleCard {role} partnerName={partnerName(s, peeking)} chosenCamp={chosenCamp(s, peeking)} />
       </SecretDeal>
     {/key}
   {:else if s.phase === 'deal'}
@@ -181,16 +190,26 @@
         name={nameOf(s, event.id)}
         role={s.roles[event.id]}
         partnerName={partnerName(s, event.id)}
-        targets={people(s, hunterTargets(s))}
+        targets={people(s, event.kind === 'succession' ? mayorTargets(s) : hunterTargets(s))}
         onack={() => apply(ackEvent)}
         onshoot={(id) => apply((x) => hunterShoot(x, id))}
+        onsuccessor={(id) => apply((x) => nameSuccessor(x, id))}
       />
     {/if}
+  {:else if s.phase === 'election'}
+    <Election candidates={people(s, mayorTargets(s))} onelect={(id) => apply((x) => electMayor(x, id))} onpause={pause} />
   {:else if s.phase === 'debate'}
-    <Debate day={s.night.number} alive={people(s, alive(s))} onvote={() => apply(toVote)} onpause={pause} />
+    <Debate
+      day={s.night.number}
+      alive={people(s, alive(s))}
+      notes={dayNotes(s)}
+      onvote={() => apply(toVote)}
+      onpause={pause}
+    />
   {:else if s.phase === 'vote'}
     <Vote
-      candidates={people(s, alive(s))}
+      candidates={people(s, voteTargets(s))}
+      notes={dayNotes(s)}
       onconfirm={(id) => apply((x) => eliminate(x, id))}
       onnone={() => apply(skipVote)}
       onback={() => apply(toDebate)}
@@ -198,7 +217,12 @@
     />
   {:else if s.phase === 'reveal'}
     {#if s.eliminated}
-      <Reveal name={nameOf(s, s.eliminated)} role={s.roles[s.eliminated]} oncontinue={() => apply(ackReveal)} />
+      <Reveal
+        name={nameOf(s, s.eliminated)}
+        role={s.roles[s.eliminated]}
+        spared={isAlive(s, s.eliminated)}
+        oncontinue={() => apply(ackReveal)}
+      />
     {/if}
   {:else if s.phase === 'end' && s.winner}
     <GameEnd
@@ -207,6 +231,7 @@
         id: p.id,
         name: p.name,
         role: s.roles[p.id],
+        chosenCamp: chosenCamp(s, p.id),
         alive: isAlive(s, p.id),
         lover: s.lovers?.includes(p.id) ?? false,
       }))}
@@ -215,7 +240,7 @@
     />
   {/if}
 
-  {#if paused && !peeking && (s.phase === 'ready' || s.phase === 'night' || s.phase === 'debate' || s.phase === 'vote')}
+  {#if paused && !peeking && ['ready', 'night', 'election', 'debate', 'vote'].includes(s.phase)}
     <PauseSheet
       night={s.phase === 'night'}
       candidates={people(s, alive(s))}

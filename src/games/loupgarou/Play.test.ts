@@ -369,3 +369,66 @@ test('fin : Accueil abandonne la partie', async () => {
   expect(get(lgGame)).toBeNull();
   expect(get(route).path).toBe('/');
 });
+
+test('option Maire : élection au premier matin, rappel au débat et au vote, succession', async () => {
+  const s = day({ phase: 'dawn', dead: [{ id: 'p5', cause: 'loups' }], dawn: ['p5'] });
+  lgGame.set({ ...s, composition: { ...s.composition, mayor: true } });
+  render(Play);
+  await click('Continuer');
+  expect(screen.getByText('Élisez le Maire')).toBeInTheDocument();
+  expect(screen.queryByRole('button', { name: 'Max' })).toBeNull(); // mort cette nuit
+  await click('Pause');
+  expect(screen.getByRole('dialog', { name: 'Pause' })).toBeInTheDocument();
+  await click(/^Reprendre$/);
+  await click('Tom');
+  await click('Oui');
+  expect(screen.getByText('Jour 1')).toBeInTheDocument();
+  expect(screen.getByText(/^Maire : Tom\./)).toBeInTheDocument();
+  await click('Passer au vote');
+  expect(screen.getByText(/^Maire : Tom\./)).toBeInTheDocument();
+  await click('Tom');
+  await click('Oui');
+  await click('Continuer');
+  expect(screen.getByText('Tom était Maire')).toBeInTheDocument();
+  await click('Inès');
+  await click('Oui');
+  expect(get(lgGame)).toMatchObject({ phase: 'ready', mayor: 'p4' });
+});
+
+test('Idiot du village : épargné, puis absent du vote suivant', async () => {
+  const s = day({ phase: 'vote' });
+  lgGame.set({ ...s, roles: { ...s.roles, p5: 'idiot' } });
+  render(Play);
+  await click('Max');
+  await click('Oui');
+  expect(screen.getByText("Le village l'épargne : Max reste en vie, mais ne vote plus.")).toBeInTheDocument();
+  await click('Continuer');
+  expect(get(lgGame)!.phase).toBe('ready');
+  lgGame.set({ ...get(lgGame)!, phase: 'vote' });
+  await flush();
+  expect(screen.queryByRole('button', { name: 'Max' })).toBeNull();
+  expect(screen.getByText("Max, l'Idiot du village, ne vote plus.")).toBeInTheDocument();
+});
+
+test('Chien-loup : « Revoir mon rôle » rappelle le camp choisi', async () => {
+  const s = day({ phase: 'debate', dogWolf: 'loups' });
+  lgGame.set({ ...s, roles: { ...s.roles, p5: 'chienloup' } });
+  render(Play);
+  await click('Pause');
+  await click('Revoir mon rôle');
+  await click('Max');
+  expectNoRole();
+  await click("C'est moi, voir mon rôle");
+  expect(screen.getByText('Camp : Loups')).toBeInTheDocument();
+});
+
+test('le Loup blanc gagne : sa phrase de victoire', async () => {
+  const s = day({ phase: 'vote', dead: ['p1', 'p3', 'p4'].map((id) => ({ id, cause: 'vote' as const })) });
+  lgGame.set({ ...s, roles: { ...s.roles, p2: 'loupblanc' } });
+  render(Play);
+  await click('Max');
+  await click('Oui');
+  await click('Continuer');
+  expect(screen.getByText('Le Loup blanc a gagné !')).toBeInTheDocument();
+  expect(narrator.say).toHaveBeenCalledWith('victoire-loupblanc');
+});

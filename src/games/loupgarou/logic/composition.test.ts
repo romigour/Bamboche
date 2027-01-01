@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest';
 import { seq } from '../../../lib/test-rng';
-import { compositionSummary, dealRoles, maxWolves, suggestedWolves, validateComposition } from './composition';
-import { SPECIAL_ROLES, type Role, type SpecialRole } from './roles';
+import { compositionSummary, dealRoles, freeSeats, maxWolves, suggestedWolves, validateComposition } from './composition';
+import { DEFAULT_SPECIALS, SPECIAL_ROLES, type Role, type SpecialRole } from './roles';
 
 describe('composition', () => {
   test.each([[5, 1], [7, 1], [8, 2], [11, 2], [12, 3], [17, 3], [18, 4], [20, 4]])('suggestedWolves(%i) = %i', (n, w) =>
@@ -17,8 +17,21 @@ describe('composition', () => {
     expect(validateComposition(7, { wolves: 3, specials: [] })).toEqual({ ok: true, error: null });
   });
   test('trop de rôles', () => {
-    expect(validateComposition(5, { wolves: 1, specials: [...SPECIAL_ROLES] }).error).toBe('Trop de rôles pour 5 joueurs : retires-en un.');
-    expect(validateComposition(6, { wolves: 1, specials: [...SPECIAL_ROLES] }).ok).toBe(true);
+    expect(validateComposition(5, { wolves: 1, specials: [...DEFAULT_SPECIALS] }).error).toBe('Trop de rôles pour 5 joueurs : retires-en un.');
+    expect(validateComposition(6, { wolves: 1, specials: [...DEFAULT_SPECIALS] }).ok).toBe(true);
+    expect(validateComposition(10, { wolves: 1, specials: [...SPECIAL_ROLES] }).error).toBe('Trop de rôles pour 10 joueurs : retires-en 2.');
+  });
+  test('le Loup blanc et le Chien-loup comptent avec les loups', () => {
+    expect(validateComposition(6, { wolves: 2, specials: ['loupblanc'] }).error).toBe('Trop de loups : compte aussi le Loup blanc.');
+    expect(validateComposition(8, { wolves: 2, specials: ['loupblanc', 'chienloup'] }).error).toBe('Trop de loups : compte aussi le Chien-loup et le Loup blanc.');
+    expect(validateComposition(9, { wolves: 2, specials: ['loupblanc', 'chienloup'] }).ok).toBe(true);
+    expect(maxWolves(9, ['loupblanc', 'chienloup', 'voyante'])).toBe(2);
+    expect(maxWolves(5, ['loupblanc', 'chienloup'])).toBe(1);
+  });
+  test('places restantes : négatif quand il y a trop de rôles', () => {
+    expect(freeSeats(8, { wolves: 2, specials: ['voyante', 'voyante', 'ancien'] })).toBe(4);
+    expect(freeSeats(5, { wolves: 1, specials: [...DEFAULT_SPECIALS] })).toBe(-1);
+    expect(freeSeats(6, { wolves: 1, specials: [], mayor: true })).toBe(5);
   });
   test('doublons de rôles ignorés', () => {
     const specials: SpecialRole[] = ['voyante', 'voyante', 'voyante', 'voyante', 'voyante'];
@@ -41,6 +54,8 @@ describe('composition', () => {
     expect(compositionSummary(8, { wolves: 2, specials: ['petitefille', 'voyante', 'sorciere', 'chasseur', 'cupidon'] }))
       .toBe('2 loups · Voyante · Sorcière · Chasseur · Cupidon · Petite fille · 1 villageois');
     expect(compositionSummary(5, { wolves: 1, specials: ['voyante'] })).toBe('1 loup · Voyante · 3 villageois');
-    expect(compositionSummary(7, { wolves: 2, specials: [...SPECIAL_ROLES] })).toBe('2 loups · Voyante · Sorcière · Chasseur · Cupidon · Petite fille');
+    expect(compositionSummary(7, { wolves: 2, specials: [...DEFAULT_SPECIALS] })).toBe('2 loups · Voyante · Sorcière · Chasseur · Cupidon · Petite fille');
+    expect(compositionSummary(8, { wolves: 1, specials: ['loupblanc', 'salvateur'], mayor: true }))
+      .toBe('1 loup · Salvateur · Loup blanc · 5 villageois · avec un Maire');
   });
 });

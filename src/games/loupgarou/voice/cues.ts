@@ -13,6 +13,10 @@ const WAKE: Record<NightStep, PhraseId> = {
   voyante: 'voyante-reveil',
   loups: 'loups-reveil',
   sorciere: 'sorciere-reveil',
+  chienloup: 'chienloup-reveil',
+  salvateur: 'salvateur-reveil',
+  loupblanc: 'loupblanc-reveil',
+  corbeau: 'corbeau-reveil',
 };
 
 const SLEEP: Record<NightStep, PhraseId> = {
@@ -21,11 +25,16 @@ const SLEEP: Record<NightStep, PhraseId> = {
   voyante: 'voyante-dort',
   loups: 'loups-dort',
   sorciere: 'sorciere-dort',
+  chienloup: 'chienloup-dort',
+  salvateur: 'salvateur-dort',
+  loupblanc: 'loupblanc-dort',
+  corbeau: 'corbeau-dort',
 };
 
 const VICTORY: Record<Winner, PhraseId> = {
   village: 'victoire-village',
   loups: 'victoire-loups',
+  loupblanc: 'victoire-loupblanc',
   amoureux: 'victoire-amoureux',
   personne: 'victoire-personne',
 };

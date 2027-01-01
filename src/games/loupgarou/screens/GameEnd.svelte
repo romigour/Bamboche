@@ -13,7 +13,15 @@
     onhome,
   }: {
     winner: Winner;
-    players: { id: string; name: string; role: Role; alive: boolean; lover: boolean }[];
+    players: {
+      id: string;
+      name: string;
+      role: Role;
+      /** Camp choisi par le Chien-loup : secret jusqu'ici. */
+      chosenCamp?: 'village' | 'loups' | null;
+      alive: boolean;
+      lover: boolean;
+    }[];
     onreplay: () => void;
     onhome: () => void;
   } = $props();
@@ -21,6 +29,7 @@
   const TITLE: Record<Winner, string> = {
     village: 'Le village a gagné !',
     loups: 'Les loups-garous ont gagné !',
+    loupblanc: 'Le Loup blanc a gagné !',
     amoureux: 'Les amoureux ont gagné !',
     personne: "Personne n'a gagné",
   };
@@ -32,7 +41,7 @@
     {#each players as p (p.id)}
       <li class:dead={!p.alive}>
         <span class="n">{p.name}</span>
-        <span class="r">{ROLE_INFO[p.role].name}</span>
+        <span class="r">{ROLE_INFO[p.role].name}{p.chosenCamp ? `, côté ${p.chosenCamp}` : ''}</span>
         {#if p.lover}<span class="love">en couple</span>{/if}
       </li>
     {/each}

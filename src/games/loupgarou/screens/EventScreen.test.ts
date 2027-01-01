@@ -127,3 +127,19 @@ test('nouvel événement sur le même écran : nouveau temps mort, boutons à no
   await click('Continuer');
   expect(p.onack).toHaveBeenCalledTimes(2);
 });
+
+test('succession : le Maire nomme qui le remplace', async () => {
+  const p = { ...props({ event: { kind: 'succession', id: 't' } }), onsuccessor: vi.fn() };
+  setup(p);
+  expect(screen.getByText('Tom était Maire')).toBeInTheDocument();
+  expect(screen.getByText('Qui nommes-tu pour te remplacer ?')).toBeInTheDocument();
+  expect(screen.queryByRole('button', { name: 'Continuer' })).toBeNull();
+  wait();
+  await click('Max');
+  expect(screen.getByText('Nommer Max ?')).toBeInTheDocument();
+  wait();
+  await click('Oui');
+  expect(p.onsuccessor).toHaveBeenCalledWith('m');
+  expect(p.onshoot).not.toHaveBeenCalled();
+  expect(p.onack).not.toHaveBeenCalled();
+});

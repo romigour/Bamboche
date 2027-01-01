@@ -93,7 +93,19 @@ describe('distribution et début de nuit', () => {
     const base = game(allRoles);
     const s = game(allRoles, {
       phase: 'ready',
-      night: { number: 1, steps: ['loups'], index: 1, seen: 'l', victim: 'v', saved: true, poisoned: 'x' },
+      night: {
+        number: 1,
+        steps: ['loups'],
+        index: 1,
+        seen: 'l',
+        victim: 'v',
+        saved: true,
+        poisoned: 'x',
+        protected: null,
+        lastProtected: 'v',
+        whiteVictim: 'l',
+        raven: 'x',
+      },
     });
     const t = startNight(s);
     expect(t.phase).toBe('night');
@@ -105,6 +117,10 @@ describe('distribution et début de nuit', () => {
       victim: null,
       saved: false,
       poisoned: null,
+      protected: null,
+      lastProtected: null,
+      whiteVictim: null,
+      raven: null,
     });
     expect(currentStep(t)).toBe('voyante');
     expect(startNight(base)).toBe(base);

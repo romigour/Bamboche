@@ -1,11 +1,11 @@
-import { fireEvent, render, screen } from '@testing-library/svelte';
+import { fireEvent, render, screen, within } from '@testing-library/svelte';
 import { get } from 'svelte/store';
 import { expect, test, vi } from 'vitest';
 import { players } from '../../../lib/players';
-import { SPECIAL_ROLES } from '../logic/roles';
+import { DEFAULT_SPECIALS } from '../logic/roles';
 import LoupGarouApp from '../LoupGarouApp.svelte';
 import { abandonLoupGarou, lgGame } from '../session';
-import { lgSpecials } from '../setup';
+import { lgMayor, lgSpecials } from '../setup';
 import { VOICE_CREDIT } from '../voice/phrases';
 import Setup from './Setup.svelte';
 
@@ -14,7 +14,7 @@ const lancer = () => screen.getByRole('button', { name: /Lancer/ });
 
 test('8 joueurs : 2 loups proposés, tous les rôles, Lancer actif', async () => {
   setPlayers(8);
-  lgSpecials.set([...SPECIAL_ROLES]);
+  lgSpecials.set([...DEFAULT_SPECIALS]);
   const onstart = vi.fn();
   render(Setup, { onstart, onback: () => {} });
   expect(screen.getByText('2 loups · Voyante · Sorcière · Chasseur · Cupidon · Petite fille · 1 villageois')).toBeInTheDocument();
@@ -24,7 +24,7 @@ test('8 joueurs : 2 loups proposés, tous les rôles, Lancer actif', async () =>
 
 test('5 joueurs avec tous les rôles : message, puis retirer la Petite fille débloque', async () => {
   setPlayers(5);
-  lgSpecials.set([...SPECIAL_ROLES]);
+  lgSpecials.set([...DEFAULT_SPECIALS]);
   render(Setup, { onstart: () => {}, onback: () => {} });
   expect(screen.getByText('Trop de rôles pour 5 joueurs : retires-en un.')).toBeInTheDocument();
   expect(lancer()).toBeDisabled();
@@ -35,7 +35,7 @@ test('5 joueurs avec tous les rôles : message, puis retirer la Petite fille dé
 
 test('4 joueurs : il en faut 5', () => {
   setPlayers(4);
-  lgSpecials.set([...SPECIAL_ROLES]);
+  lgSpecials.set([...DEFAULT_SPECIALS]);
   render(Setup, { onstart: () => {}, onback: () => {} });
   expect(screen.getByText('Il faut au moins 5 joueurs.')).toBeInTheDocument();
   expect(lancer()).toBeDisabled();
@@ -43,13 +43,13 @@ test('4 joueurs : il en faut 5', () => {
 
 test('un rôle réactivé reprend sa place dans l’ordre des rôles', async () => {
   setPlayers(8);
-  lgSpecials.set([...SPECIAL_ROLES]);
+  lgSpecials.set([...DEFAULT_SPECIALS]);
   render(Setup, { onstart: () => {}, onback: () => {} });
   const voyante = screen.getByRole('switch', { name: 'Voyante' });
   await fireEvent.click(voyante);
   expect(voyante).toHaveAttribute('aria-checked', 'false');
   await fireEvent.click(voyante);
-  expect(get(lgSpecials)).toEqual([...SPECIAL_ROLES]);
+  expect(get(lgSpecials)).toEqual([...DEFAULT_SPECIALS]);
 });
 
 test('le nombre de loups choisi est transmis et reste dans les bornes si les joueurs changent', async () => {
@@ -81,7 +81,7 @@ test('Lancer démarre une partie avec les joueurs, les loups et les rôles chois
   lgSpecials.set(['voyante', 'sorciere']);
   render(LoupGarouApp, { onhome: () => {} });
   await fireEvent.click(lancer());
-  expect(get(lgGame)?.composition).toEqual({ wolves: 2, specials: ['voyante', 'sorciere'] });
+  expect(get(lgGame)?.composition).toEqual({ wolves: 2, specials: ['voyante', 'sorciere'], mayor: false });
   expect(get(lgGame)?.players).toHaveLength(8);
   abandonLoupGarou();
 });
@@ -94,4 +94,50 @@ test('« Configurer les joueurs » ouvre la liste des joueurs, avec retour à la
   expect(path).toBe('/joueurs');
   expect(new URLSearchParams(qs).get('retour')).toBe('/loupgarou');
   location.hash = '';
+});
+
+test('les rôles sont rangés par camp, avec les places restantes', async () => {
+  setPlayers(8);
+  lgSpecials.set(['voyante']);
+  render(Setup, { onstart: () => {}, onback: () => {} });
+  const village = screen.getByRole('group', { name: 'Village' });
+  const wolves = screen.getByRole('group', { name: 'Loups et solitaires' });
+  const names = (el: HTMLElement) => within(el).getAllByRole('switch').map((x) => x.querySelector('.label')!.textContent);
+  expect(names(village)).toEqual(['Voyante', 'Sorcière', 'Chasseur', 'Cupidon', 'Petite fille', 'Salvateur', 'Ancien', 'Idiot du village', 'Corbeau']);
+  expect(names(wolves)).toEqual(['Chien-loup', 'Loup blanc']);
+  expect(screen.getByText('Il reste 5 places')).toBeInTheDocument();
+  for (const name of ['Salvateur', 'Ancien', 'Corbeau', 'Chasseur']) await fireEvent.click(screen.getByRole('switch', { name }));
+  expect(screen.getByText('Il reste 1 place')).toBeInTheDocument();
+  await fireEvent.click(screen.getByRole('switch', { name: 'Cupidon' }));
+  expect(screen.getByText('Toutes les places sont prises')).toBeInTheDocument();
+  await fireEvent.click(screen.getByRole('switch', { name: 'Sorcière' }));
+  expect(screen.getByText('1 rôle de trop')).toBeInTheDocument();
+  expect(lancer()).toBeDisabled();
+});
+
+test('le Loup blanc compte parmi les loups : le nombre de loups proposé s’ajuste', async () => {
+  setPlayers(6);
+  lgSpecials.set([]);
+  const onstart = vi.fn();
+  render(Setup, { onstart, onback: () => {} });
+  await fireEvent.click(screen.getByRole('button', { name: 'Un loup de plus' }));
+  await fireEvent.click(screen.getByRole('switch', { name: 'Loup blanc' }));
+  await fireEvent.click(lancer());
+  expect(onstart).toHaveBeenCalledWith(1);
+});
+
+test('option Maire : elle ne prend pas de place, et la partie la garde', async () => {
+  abandonLoupGarou();
+  setPlayers(8);
+  lgSpecials.set([]);
+  lgMayor.set(false);
+  render(LoupGarouApp, { onhome: () => {} });
+  expect(screen.getByText('Il reste 6 places')).toBeInTheDocument();
+  await fireEvent.click(screen.getByRole('switch', { name: 'Maire' }));
+  expect(screen.getByText('Il reste 6 places')).toBeInTheDocument();
+  expect(screen.getByText('2 loups · 6 villageois · avec un Maire')).toBeInTheDocument();
+  await fireEvent.click(lancer());
+  expect(get(lgGame)?.composition).toEqual({ wolves: 2, specials: [], mayor: true });
+  abandonLoupGarou();
+  lgMayor.set(false);
 });

@@ -4,13 +4,13 @@
   import Setup from './screens/Setup.svelte';
   import { createGame } from './logic/state';
   import { startLoupGarou } from './session';
-  import { lgSpecials } from './setup';
+  import { lgMayor, lgSpecials } from './setup';
 
   /** Lance une partie à partir des joueurs de la soirée. */
   let { onhome }: { onhome: () => void } = $props();
 
   const start = (wolves: number) =>
-    startLoupGarou(createGame(get(players), { wolves, specials: get(lgSpecials) }));
+    startLoupGarou(createGame(get(players), { wolves, specials: get(lgSpecials), mayor: get(lgMayor) }));
 </script>
 
 <Setup onstart={start} onback={onhome} />

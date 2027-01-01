@@ -15,11 +15,18 @@ const players = [
 test.each<[Winner, string]>([
   ['village', 'Le village a gagné !'],
   ['loups', 'Les loups-garous ont gagné !'],
+  ['loupblanc', 'Le Loup blanc a gagné !'],
   ['amoureux', 'Les amoureux ont gagné !'],
   ['personne', "Personne n'a gagné"],
 ])('%s', (winner, title) => {
   render(GameEnd, { winner, players, onreplay: () => {}, onhome: () => {} });
   expect(screen.getByRole('heading', { name: title })).toBeInTheDocument();
+});
+
+test('le camp choisi par le Chien-loup est révélé à la fin', () => {
+  const dog = { id: 'd', name: 'Zoé', role: 'chienloup' as const, chosenCamp: 'loups' as const, alive: true, lover: false };
+  render(GameEnd, { winner: 'loups', players: [dog], onreplay: () => {}, onhome: () => {} });
+  expect(screen.getByText('Chien-loup, côté loups')).toBeInTheDocument();
 });
 
 test('rôles de tous, couple marqué, Rejouer', async () => {

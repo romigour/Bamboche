@@ -6,7 +6,7 @@
   import type { LgEvent } from '../logic/state';
   import PickConfirm from './PickConfirm.svelte';
 
-  /** Conséquence d'une mort : chagrin d'amour, choix du Chasseur, puis son tir. */
+  /** Conséquence d'une mort : chagrin d'amour, choix du Chasseur, puis son tir, succession du Maire. */
   let {
     event,
     name,
@@ -15,6 +15,7 @@
     targets,
     onack,
     onshoot,
+    onsuccessor = () => {},
   }: {
     event: LgEvent;
     name: string;
@@ -23,6 +24,7 @@
     targets: { id: string; name: string }[];
     onack: () => void;
     onshoot: (id: string) => void;
+    onsuccessor?: (id: string) => void;
   } = $props();
 
   /** Temps mort de « Continuer » ; le choix de la cible a le sien, dans PickConfirm. */
@@ -40,9 +42,10 @@
   const title = $derived.by(() => {
     if (event.kind === 'chagrin') return `${name} meurt de chagrin`;
     if (event.kind === 'tir') return `Le Chasseur emporte ${name}`;
+    if (event.kind === 'succession') return `${name} était Maire`;
     return `${name} était le Chasseur`;
   });
-  const choosing = $derived(event.kind === 'chasseur' && targets.length > 0);
+  const choosing = $derived(event.kind === 'succession' || (event.kind === 'chasseur' && targets.length > 0));
 
   const ack = () =>
     guard(() => {
@@ -53,7 +56,15 @@
 </script>
 
 <Screen color="loupgarou" {title}>
-  {#if event.kind === 'chasseur'}
+  {#if event.kind === 'succession'}
+    {#key key}
+      <PickConfirm candidates={targets} question={(n) => `Nommer ${n} ?`} onpick={onsuccessor}>
+        {#snippet intro()}
+          <p class="text">Qui nommes-tu pour te remplacer ?</p>
+        {/snippet}
+      </PickConfirm>
+    {/key}
+  {:else if event.kind === 'chasseur'}
     {#if choosing}
       {#key key}
         <PickConfirm candidates={targets} question={(n) => `Emporter ${n} ?`} onpick={onshoot}>

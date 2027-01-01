@@ -82,3 +82,8 @@ test('« Retour » ignoré juste après l’ouverture', async () => {
   await click('Retour');
   expect(p.onback).not.toHaveBeenCalled();
 });
+
+test('les rappels du jour sont au-dessus des noms', () => {
+  render(Vote, { candidates, notes: ['Maire : Tom.'], onconfirm: () => {}, onnone: () => {}, onback: () => {}, onpause: () => {} });
+  expect(screen.getByText('Maire : Tom.')).toBeInTheDocument();
+});

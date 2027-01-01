@@ -9,8 +9,12 @@ export type PhraseId =
   | 'voyante-reveil' | 'voyante-dort'
   | 'loups-reveil-1' | 'loups-reveil' | 'loups-dort'
   | 'sorciere-reveil' | 'sorciere-dort'
+  | 'chienloup-reveil' | 'chienloup-dort'
+  | 'salvateur-reveil' | 'salvateur-dort'
+  | 'loupblanc-reveil' | 'loupblanc-dort'
+  | 'corbeau-reveil' | 'corbeau-dort'
   | 'jour'
-  | 'victoire-village' | 'victoire-loups' | 'victoire-amoureux' | 'victoire-personne';
+  | 'victoire-village' | 'victoire-loups' | 'victoire-loupblanc' | 'victoire-amoureux' | 'victoire-personne';
 
 export const PHRASES: Record<PhraseId, string> = {
   test: "Bonsoir ! Si vous m'entendez bien, tout est prêt.",
@@ -29,9 +33,18 @@ export const PHRASES: Record<PhraseId, string> = {
   'loups-dort': 'Loups-garous, rendormez-vous.',
   'sorciere-reveil': 'Sorcière, réveille-toi. Voici la victime de cette nuit.',
   'sorciere-dort': 'Sorcière, rendors-toi.',
+  'chienloup-reveil': 'Chien-loup, réveille-toi. Choisis ton camp : le village, ou les loups.',
+  'chienloup-dort': 'Chien-loup, rendors-toi.',
+  'salvateur-reveil': 'Salvateur, réveille-toi. Choisis le joueur que tu veux protéger cette nuit.',
+  'salvateur-dort': 'Salvateur, rendors-toi.',
+  'loupblanc-reveil': 'Loup blanc, réveille-toi. Tu peux dévorer un autre loup.',
+  'loupblanc-dort': 'Loup blanc, rendors-toi.',
+  'corbeau-reveil': 'Corbeau, réveille-toi. Tu peux accuser un joueur pour le prochain vote.',
+  'corbeau-dort': 'Corbeau, rendors-toi.',
   jour: 'Le jour se lève. Le village se réveille.',
   'victoire-village': 'Les loups-garous sont vaincus. Le village a gagné !',
   'victoire-loups': 'Les loups-garous ont dévoré le village. Ils ont gagné !',
+  'victoire-loupblanc': 'Plus personne ne peut arrêter le Loup blanc. Il a gagné !',
   'victoire-amoureux': "Seuls les amoureux ont survécu. L'amour a gagné !",
   'victoire-personne': "Il n'y a plus personne au village. Personne n'a gagné.",
 };

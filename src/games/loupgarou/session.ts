@@ -3,7 +3,7 @@ import { setActiveGame } from '../../lib/activeGame';
 import { navigate } from '../../lib/router';
 import { load, remove, save } from '../../lib/storage';
 import { ROLE_INFO } from './logic/roles';
-import { alive, type LgState, type NightStep, type Phase } from './logic/state';
+import { alive, EMPTY_NIGHT, type LgState, type NightStep, type Phase } from './logic/state';
 
 const KEY = 'loupgarou:game';
 
@@ -19,9 +19,14 @@ export function startLoupGarou(s: LgState): void {
   navigate('/loupgarou/partie');
 }
 
-const PHASES: Phase[] = ['deal', 'ready', 'night', 'dawn', 'event', 'debate', 'vote', 'reveal', 'end'];
+const PHASES: Phase[] = ['deal', 'ready', 'night', 'dawn', 'event', 'election', 'debate', 'vote', 'reveal', 'end'];
 
-const STEPS: NightStep[] = ['cupidon', 'amoureux', 'voyante', 'loups', 'sorciere'];
+const STEPS: NightStep[] = [
+  'cupidon', 'amoureux', 'chienloup', 'voyante', 'salvateur', 'loups', 'loupblanc', 'sorciere', 'corbeau',
+];
+
+/** Ce qu'une partie commencée avant le Maire et les nouveaux rôles n'a pas. */
+const ADDED = { dogWolf: null, elderHit: false, powersLost: false, idiotSpared: false, mayor: null } satisfies Partial<LgState>;
 
 const isRole = (r: unknown) => typeof r === 'string' && Object.hasOwn(ROLE_INFO, r);
 
@@ -44,10 +49,12 @@ export function loadSavedLoupGarou(): LgState | null {
   const isPlayer = (id: unknown) => players.some((p) => p.id === id);
   if (lovers !== null && !(Array.isArray(lovers) && lovers.length === 2 && lovers.every(isPlayer))) return null;
 
-  const { dealIndex } = s;
+  const { dealIndex, mayor = null, dogWolf = null } = s;
+  if (mayor !== null && !isPlayer(mayor)) return null;
+  if (dogWolf !== null && dogWolf !== 'village' && dogWolf !== 'loups') return null;
   if (s.phase === 'deal' && !(Number.isInteger(dealIndex) && dealIndex! >= 0 && dealIndex! < players.length)) return null;
   if (s.phase === 'night' && (night.index < 0 || night.index > night.steps.length)) return null;
-  return s as LgState;
+  return { ...ADDED, ...(s as LgState), night: { ...EMPTY_NIGHT, ...night } };
 }
 
 export function abandonLoupGarou(): void {
