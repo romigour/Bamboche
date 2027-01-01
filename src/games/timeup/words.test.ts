@@ -4,10 +4,14 @@ import words from './words.json';
 
 const CATEGORIES = ['Célébrité', 'Personnage', 'Objet', 'Lieu', 'Animal', 'Film & série'];
 
-test('au moins 200 mots', () => expect(words.length).toBeGreaterThanOrEqual(200));
+test('au moins 500 mots', () => expect(words.length).toBeGreaterThanOrEqual(500));
 
 test('aucun texte vide', () => {
   for (const w of words) expect(normalizeWord(w.text)).not.toBe('');
+});
+
+test('aucune espace parasite (tabulation, double espace, bord)', () => {
+  for (const w of words) expect(w.text).toBe(w.text.trim().split(/\s+/).join(' '));
 });
 
 test('aucun doublon (accents et majuscules ignorés)', () => {

@@ -160,6 +160,166 @@
   "category": "Célébrité"
  },
  {
+  "text": "Aya Nakamura",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Soprano",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Charles Aznavour",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Claude François",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Dalida",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Jean Reno",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Marion Cotillard",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Dany Boon",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Jamel Debbouze",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Florence Foresti",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Cyril Lignac",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Philippe Etchebest",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Nagui",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Denis Brogniart",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Alain Chabat",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Coluche",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Jean-Paul Belmondo",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Léon Marchand",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Antoine Dupont",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Rafael Nadal",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Lionel Messi",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Cristiano Ronaldo",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Pelé",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Taylor Swift",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Rihanna",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Lady Gaga",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Bob Marley",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Freddie Mercury",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Leonardo DiCaprio",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Tom Cruise",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Barack Obama",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Nelson Mandela",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Gandhi",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Vincent van Gogh",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Christophe Colomb",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Jean de La Fontaine",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Gustave Eiffel",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Louis Pasteur",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Jules Verne",
+  "category": "Célébrité"
+ },
+ {
+  "text": "Marie-Antoinette",
+  "category": "Célébrité"
+ },
+ {
   "text": "Astérix",
   "category": "Personnage"
  },
@@ -317,6 +477,166 @@
  },
  {
   "text": "Sonic",
+  "category": "Personnage"
+ },
+ {
+  "text": "Tarzan",
+  "category": "Personnage"
+ },
+ {
+  "text": "Robin des Bois",
+  "category": "Personnage"
+ },
+ {
+  "text": "Aladdin",
+  "category": "Personnage"
+ },
+ {
+  "text": "Mowgli",
+  "category": "Personnage"
+ },
+ {
+  "text": "Simba",
+  "category": "Personnage"
+ },
+ {
+  "text": "Bambi",
+  "category": "Personnage"
+ },
+ {
+  "text": "Dumbo",
+  "category": "Personnage"
+ },
+ {
+  "text": "Winnie l’ourson",
+  "category": "Personnage"
+ },
+ {
+  "text": "Donald Duck",
+  "category": "Personnage"
+ },
+ {
+  "text": "Picsou",
+  "category": "Personnage"
+ },
+ {
+  "text": "Bugs Bunny",
+  "category": "Personnage"
+ },
+ {
+  "text": "Scooby-Doo",
+  "category": "Personnage"
+ },
+ {
+  "text": "Popeye",
+  "category": "Personnage"
+ },
+ {
+  "text": "La Panthère rose",
+  "category": "Personnage"
+ },
+ {
+  "text": "Bart Simpson",
+  "category": "Personnage"
+ },
+ {
+  "text": "Hermione Granger",
+  "category": "Personnage"
+ },
+ {
+  "text": "Voldemort",
+  "category": "Personnage"
+ },
+ {
+  "text": "Gandalf",
+  "category": "Personnage"
+ },
+ {
+  "text": "Chewbacca",
+  "category": "Personnage"
+ },
+ {
+  "text": "R2-D2",
+  "category": "Personnage"
+ },
+ {
+  "text": "Iron Man",
+  "category": "Personnage"
+ },
+ {
+  "text": "Captain America",
+  "category": "Personnage"
+ },
+ {
+  "text": "Le Joker",
+  "category": "Personnage"
+ },
+ {
+  "text": "Luigi",
+  "category": "Personnage"
+ },
+ {
+  "text": "Pac-Man",
+  "category": "Personnage"
+ },
+ {
+  "text": "Lara Croft",
+  "category": "Personnage"
+ },
+ {
+  "text": "Sangoku",
+  "category": "Personnage"
+ },
+ {
+  "text": "Naruto",
+  "category": "Personnage"
+ },
+ {
+  "text": "Olaf",
+  "category": "Personnage"
+ },
+ {
+  "text": "La Petite Sirène",
+  "category": "Personnage"
+ },
+ {
+  "text": "Le Petit Chaperon rouge",
+  "category": "Personnage"
+ },
+ {
+  "text": "Raiponce",
+  "category": "Personnage"
+ },
+ {
+  "text": "La Fée Clochette",
+  "category": "Personnage"
+ },
+ {
+  "text": "Le Capitaine Haddock",
+  "category": "Personnage"
+ },
+ {
+  "text": "Idéfix",
+  "category": "Personnage"
+ },
+ {
+  "text": "Marsupilami",
+  "category": "Personnage"
+ },
+ {
+  "text": "Titeuf",
+  "category": "Personnage"
+ },
+ {
+  "text": "Le Père Fouras",
+  "category": "Personnage"
+ },
+ {
+  "text": "Jack Sparrow",
+  "category": "Personnage"
+ },
+ {
+  "text": "King Kong",
   "category": "Personnage"
  },
  {
@@ -480,6 +800,246 @@
   "category": "Objet"
  },
  {
+  "text": "Marteau",
+  "category": "Objet"
+ },
+ {
+  "text": "Perceuse",
+  "category": "Objet"
+ },
+ {
+  "text": "Lampe torche",
+  "category": "Objet"
+ },
+ {
+  "text": "Valise",
+  "category": "Objet"
+ },
+ {
+  "text": "Sac à dos",
+  "category": "Objet"
+ },
+ {
+  "text": "Agrafeuse",
+  "category": "Objet"
+ },
+ {
+  "text": "Calculatrice",
+  "category": "Objet"
+ },
+ {
+  "text": "Imprimante",
+  "category": "Objet"
+ },
+ {
+  "text": "Manette de jeu",
+  "category": "Objet"
+ },
+ {
+  "text": "Poêle à frire",
+  "category": "Objet"
+ },
+ {
+  "text": "Passoire",
+  "category": "Objet"
+ },
+ {
+  "text": "Rouleau à pâtisserie",
+  "category": "Objet"
+ },
+ {
+  "text": "Ouvre-boîte",
+  "category": "Objet"
+ },
+ {
+  "text": "Cafetière",
+  "category": "Objet"
+ },
+ {
+  "text": "Lave-vaisselle",
+  "category": "Objet"
+ },
+ {
+  "text": "Balai",
+  "category": "Objet"
+ },
+ {
+  "text": "Poubelle",
+  "category": "Objet"
+ },
+ {
+  "text": "Papier toilette",
+  "category": "Objet"
+ },
+ {
+  "text": "Dentifrice",
+  "category": "Objet"
+ },
+ {
+  "text": "Miroir",
+  "category": "Objet"
+ },
+ {
+  "text": "Rouge à lèvres",
+  "category": "Objet"
+ },
+ {
+  "text": "Vernis à ongles",
+  "category": "Objet"
+ },
+ {
+  "text": "Boucle d’oreille",
+  "category": "Objet"
+ },
+ {
+  "text": "Nœud papillon",
+  "category": "Objet"
+ },
+ {
+  "text": "Écharpe",
+  "category": "Objet"
+ },
+ {
+  "text": "Talons aiguilles",
+  "category": "Objet"
+ },
+ {
+  "text": "Tongs",
+  "category": "Objet"
+ },
+ {
+  "text": "Maillot de bain",
+  "category": "Objet"
+ },
+ {
+  "text": "Bretelles",
+  "category": "Objet"
+ },
+ {
+  "text": "Violon",
+  "category": "Objet"
+ },
+ {
+  "text": "Trompette",
+  "category": "Objet"
+ },
+ {
+  "text": "Accordéon",
+  "category": "Objet"
+ },
+ {
+  "text": "Vélo",
+  "category": "Objet"
+ },
+ {
+  "text": "Tracteur",
+  "category": "Objet"
+ },
+ {
+  "text": "Hélicoptère",
+  "category": "Objet"
+ },
+ {
+  "text": "Fusée",
+  "category": "Objet"
+ },
+ {
+  "text": "Sous-marin",
+  "category": "Objet"
+ },
+ {
+  "text": "Trampoline",
+  "category": "Objet"
+ },
+ {
+  "text": "Toboggan",
+  "category": "Objet"
+ },
+ {
+  "text": "Balançoire",
+  "category": "Objet"
+ },
+ {
+  "text": "Corde à sauter",
+  "category": "Objet"
+ },
+ {
+  "text": "Cerf-volant",
+  "category": "Objet"
+ },
+ {
+  "text": "Rubik’s Cube",
+  "category": "Objet"
+ },
+ {
+  "text": "Boules de pétanque",
+  "category": "Objet"
+ },
+ {
+  "text": "Canne à pêche",
+  "category": "Objet"
+ },
+ {
+  "text": "Tente",
+  "category": "Objet"
+ },
+ {
+  "text": "Barbecue",
+  "category": "Objet"
+ },
+ {
+  "text": "Transat",
+  "category": "Objet"
+ },
+ {
+  "text": "Luge",
+  "category": "Objet"
+ },
+ {
+  "text": "Patins à glace",
+  "category": "Objet"
+ },
+ {
+  "text": "Sifflet",
+  "category": "Objet"
+ },
+ {
+  "text": "Jumelles",
+  "category": "Objet"
+ },
+ {
+  "text": "Microscope",
+  "category": "Objet"
+ },
+ {
+  "text": "Loupe",
+  "category": "Objet"
+ },
+ {
+  "text": "Fauteuil roulant",
+  "category": "Objet"
+ },
+ {
+  "text": "Extincteur",
+  "category": "Objet"
+ },
+ {
+  "text": "Épouvantail",
+  "category": "Objet"
+ },
+ {
+  "text": "Coffre-fort",
+  "category": "Objet"
+ },
+ {
+  "text": "Poussette",
+  "category": "Objet"
+ },
+ {
+  "text": "Boomerang",
+  "category": "Objet"
+ },
+ {
   "text": "Tour Eiffel",
   "category": "Lieu"
  },
@@ -597,6 +1157,206 @@
  },
  {
   "text": "Pôle Nord",
+  "category": "Lieu"
+ },
+ {
+  "text": "Restaurant",
+  "category": "Lieu"
+ },
+ {
+  "text": "Pharmacie",
+  "category": "Lieu"
+ },
+ {
+  "text": "Salon de coiffure",
+  "category": "Lieu"
+ },
+ {
+  "text": "La Poste",
+  "category": "Lieu"
+ },
+ {
+  "text": "Mairie",
+  "category": "Lieu"
+ },
+ {
+  "text": "Tribunal",
+  "category": "Lieu"
+ },
+ {
+  "text": "Caserne de pompiers",
+  "category": "Lieu"
+ },
+ {
+  "text": "Gare",
+  "category": "Lieu"
+ },
+ {
+  "text": "Métro",
+  "category": "Lieu"
+ },
+ {
+  "text": "Station-service",
+  "category": "Lieu"
+ },
+ {
+  "text": "Péage",
+  "category": "Lieu"
+ },
+ {
+  "text": "Hôtel",
+  "category": "Lieu"
+ },
+ {
+  "text": "Boîte de nuit",
+  "category": "Lieu"
+ },
+ {
+  "text": "Bowling",
+  "category": "Lieu"
+ },
+ {
+  "text": "Casino",
+  "category": "Lieu"
+ },
+ {
+  "text": "Patinoire",
+  "category": "Lieu"
+ },
+ {
+  "text": "Salle de sport",
+  "category": "Lieu"
+ },
+ {
+  "text": "Théâtre",
+  "category": "Lieu"
+ },
+ {
+  "text": "Musée",
+  "category": "Lieu"
+ },
+ {
+  "text": "Église",
+  "category": "Lieu"
+ },
+ {
+  "text": "Cimetière",
+  "category": "Lieu"
+ },
+ {
+  "text": "Ferme",
+  "category": "Lieu"
+ },
+ {
+  "text": "Forêt",
+  "category": "Lieu"
+ },
+ {
+  "text": "Jungle",
+  "category": "Lieu"
+ },
+ {
+  "text": "Île déserte",
+  "category": "Lieu"
+ },
+ {
+  "text": "Volcan",
+  "category": "Lieu"
+ },
+ {
+  "text": "Grotte",
+  "category": "Lieu"
+ },
+ {
+  "text": "Station de ski",
+  "category": "Lieu"
+ },
+ {
+  "text": "Grenier",
+  "category": "Lieu"
+ },
+ {
+  "text": "Toilettes",
+  "category": "Lieu"
+ },
+ {
+  "text": "Salle de bains",
+  "category": "Lieu"
+ },
+ {
+  "text": "Cour de récré",
+  "category": "Lieu"
+ },
+ {
+  "text": "Salle d’attente",
+  "category": "Lieu"
+ },
+ {
+  "text": "Maison hantée",
+  "category": "Lieu"
+ },
+ {
+  "text": "Château fort",
+  "category": "Lieu"
+ },
+ {
+  "text": "Labyrinthe",
+  "category": "Lieu"
+ },
+ {
+  "text": "Londres",
+  "category": "Lieu"
+ },
+ {
+  "text": "New York",
+  "category": "Lieu"
+ },
+ {
+  "text": "Tour de Pise",
+  "category": "Lieu"
+ },
+ {
+  "text": "Las Vegas",
+  "category": "Lieu"
+ },
+ {
+  "text": "Hollywood",
+  "category": "Lieu"
+ },
+ {
+  "text": "Japon",
+  "category": "Lieu"
+ },
+ {
+  "text": "Mont Blanc",
+  "category": "Lieu"
+ },
+ {
+  "text": "Champs-Élysées",
+  "category": "Lieu"
+ },
+ {
+  "text": "Notre-Dame de Paris",
+  "category": "Lieu"
+ },
+ {
+  "text": "Moulin Rouge",
+  "category": "Lieu"
+ },
+ {
+  "text": "Roland-Garros",
+  "category": "Lieu"
+ },
+ {
+  "text": "La Lune",
+  "category": "Lieu"
+ },
+ {
+  "text": "Triangle des Bermudes",
+  "category": "Lieu"
+ },
+ {
+  "text": "Puy du Fou",
   "category": "Lieu"
  },
  {
@@ -740,6 +1500,146 @@
   "category": "Animal"
  },
  {
+  "text": "Chat",
+  "category": "Animal"
+ },
+ {
+  "text": "Chien",
+  "category": "Animal"
+ },
+ {
+  "text": "Cheval",
+  "category": "Animal"
+ },
+ {
+  "text": "Âne",
+  "category": "Animal"
+ },
+ {
+  "text": "Chèvre",
+  "category": "Animal"
+ },
+ {
+  "text": "Canard",
+  "category": "Animal"
+ },
+ {
+  "text": "Dindon",
+  "category": "Animal"
+ },
+ {
+  "text": "Paon",
+  "category": "Animal"
+ },
+ {
+  "text": "Coq",
+  "category": "Animal"
+ },
+ {
+  "text": "Souris",
+  "category": "Animal"
+ },
+ {
+  "text": "Hamster",
+  "category": "Animal"
+ },
+ {
+  "text": "Écureuil",
+  "category": "Animal"
+ },
+ {
+  "text": "Renard",
+  "category": "Animal"
+ },
+ {
+  "text": "Ours polaire",
+  "category": "Animal"
+ },
+ {
+  "text": "Cerf",
+  "category": "Animal"
+ },
+ {
+  "text": "Sanglier",
+  "category": "Animal"
+ },
+ {
+  "text": "Tigre",
+  "category": "Animal"
+ },
+ {
+  "text": "Rhinocéros",
+  "category": "Animal"
+ },
+ {
+  "text": "Hippopotame",
+  "category": "Animal"
+ },
+ {
+  "text": "Gorille",
+  "category": "Animal"
+ },
+ {
+  "text": "Autruche",
+  "category": "Animal"
+ },
+ {
+  "text": "Aigle",
+  "category": "Animal"
+ },
+ {
+  "text": "Pigeon",
+  "category": "Animal"
+ },
+ {
+  "text": "Cygne",
+  "category": "Animal"
+ },
+ {
+  "text": "Chauve-souris",
+  "category": "Animal"
+ },
+ {
+  "text": "Baleine",
+  "category": "Animal"
+ },
+ {
+  "text": "Phoque",
+  "category": "Animal"
+ },
+ {
+  "text": "Crabe",
+  "category": "Animal"
+ },
+ {
+  "text": "Hippocampe",
+  "category": "Animal"
+ },
+ {
+  "text": "Poisson rouge",
+  "category": "Animal"
+ },
+ {
+  "text": "Moustique",
+  "category": "Animal"
+ },
+ {
+  "text": "Fourmi",
+  "category": "Animal"
+ },
+ {
+  "text": "Coccinelle",
+  "category": "Animal"
+ },
+ {
+  "text": "Caméléon",
+  "category": "Animal"
+ },
+ {
+  "text": "Lama",
+  "category": "Animal"
+ },
+ {
   "text": "Titanic",
   "category": "Film & série"
  },
@@ -764,7 +1664,7 @@
   "category": "Film & série"
  },
  {
-  "text": "Bienvenue chez les Ch’\tis",
+  "text": "Bienvenue chez les Ch’tis",
   "category": "Film & série"
  },
  {
@@ -857,6 +1757,246 @@
  },
  {
   "text": "Le Monde de Nemo",
+  "category": "Film & série"
+ },
+ {
+  "text": "Avatar",
+  "category": "Film & série"
+ },
+ {
+  "text": "Matrix",
+  "category": "Film & série"
+ },
+ {
+  "text": "Forrest Gump",
+  "category": "Film & série"
+ },
+ {
+  "text": "Rocky",
+  "category": "Film & série"
+ },
+ {
+  "text": "Gladiator",
+  "category": "Film & série"
+ },
+ {
+  "text": "Les Dents de la mer",
+  "category": "Film & série"
+ },
+ {
+  "text": "Pirates des Caraïbes",
+  "category": "Film & série"
+ },
+ {
+  "text": "Mission impossible",
+  "category": "Film & série"
+ },
+ {
+  "text": "Fast and Furious",
+  "category": "Film & série"
+ },
+ {
+  "text": "Dirty Dancing",
+  "category": "Film & série"
+ },
+ {
+  "text": "Grease",
+  "category": "Film & série"
+ },
+ {
+  "text": "Pretty Woman",
+  "category": "Film & série"
+ },
+ {
+  "text": "La La Land",
+  "category": "Film & série"
+ },
+ {
+  "text": "Mamma Mia !",
+  "category": "Film & série"
+ },
+ {
+  "text": "S.O.S. Fantômes",
+  "category": "Film & série"
+ },
+ {
+  "text": "Terminator",
+  "category": "Film & série"
+ },
+ {
+  "text": "Top Gun",
+  "category": "Film & série"
+ },
+ {
+  "text": "Men in Black",
+  "category": "Film & série"
+ },
+ {
+  "text": "Maman, j’ai raté l’avion !",
+  "category": "Film & série"
+ },
+ {
+  "text": "Charlie et la Chocolaterie",
+  "category": "Film & série"
+ },
+ {
+  "text": "Jumanji",
+  "category": "Film & série"
+ },
+ {
+  "text": "Hunger Games",
+  "category": "Film & série"
+ },
+ {
+  "text": "Twilight",
+  "category": "Film & série"
+ },
+ {
+  "text": "Avengers",
+  "category": "Film & série"
+ },
+ {
+  "text": "Interstellar",
+  "category": "Film & série"
+ },
+ {
+  "text": "Kung Fu Panda",
+  "category": "Film & série"
+ },
+ {
+  "text": "Madagascar",
+  "category": "Film & série"
+ },
+ {
+  "text": "L’Âge de glace",
+  "category": "Film & série"
+ },
+ {
+  "text": "Moi, moche et méchant",
+  "category": "Film & série"
+ },
+ {
+  "text": "Là-haut",
+  "category": "Film & série"
+ },
+ {
+  "text": "Vice-versa",
+  "category": "Film & série"
+ },
+ {
+  "text": "Cars",
+  "category": "Film & série"
+ },
+ {
+  "text": "Monstres et Cie",
+  "category": "Film & série"
+ },
+ {
+  "text": "Vaiana",
+  "category": "Film & série"
+ },
+ {
+  "text": "Mulan",
+  "category": "Film & série"
+ },
+ {
+  "text": "Les Aristochats",
+  "category": "Film & série"
+ },
+ {
+  "text": "Les 101 Dalmatiens",
+  "category": "Film & série"
+ },
+ {
+  "text": "La Belle et la Bête",
+  "category": "Film & série"
+ },
+ {
+  "text": "Le Livre de la jungle",
+  "category": "Film & série"
+ },
+ {
+  "text": "Mon voisin Totoro",
+  "category": "Film & série"
+ },
+ {
+  "text": "Le Père Noël est une ordure",
+  "category": "Film & série"
+ },
+ {
+  "text": "Les Tontons flingueurs",
+  "category": "Film & série"
+ },
+ {
+  "text": "Les Aventures de Rabbi Jacob",
+  "category": "Film & série"
+ },
+ {
+  "text": "La Soupe aux choux",
+  "category": "Film & série"
+ },
+ {
+  "text": "La Boum",
+  "category": "Film & série"
+ },
+ {
+  "text": "Le Grand Bleu",
+  "category": "Film & série"
+ },
+ {
+  "text": "Les Tuche",
+  "category": "Film & série"
+ },
+ {
+  "text": "Brice de Nice",
+  "category": "Film & série"
+ },
+ {
+  "text": "Le Petit Nicolas",
+  "category": "Film & série"
+ },
+ {
+  "text": "Le Comte de Monte-Cristo",
+  "category": "Film & série"
+ },
+ {
+  "text": "Un p’tit truc en plus",
+  "category": "Film & série"
+ },
+ {
+  "text": "La Cité de la peur",
+  "category": "Film & série"
+ },
+ {
+  "text": "Plus belle la vie",
+  "category": "Film & série"
+ },
+ {
+  "text": "Caméra Café",
+  "category": "Film & série"
+ },
+ {
+  "text": "Un gars, une fille",
+  "category": "Film & série"
+ },
+ {
+  "text": "Scènes de ménages",
+  "category": "Film & série"
+ },
+ {
+  "text": "Squid Game",
+  "category": "Film & série"
+ },
+ {
+  "text": "Malcolm",
+  "category": "Film & série"
+ },
+ {
+  "text": "Mercredi",
+  "category": "Film & série"
+ },
+ {
+  "text": "Les Feux de l’amour",
   "category": "Film & série"
  }
 ]
