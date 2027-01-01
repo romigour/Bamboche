@@ -53,8 +53,14 @@
             {@const v = valueAt(r, i)}
             {#if isCursor(r, i)}
               <td class="cur" aria-current="true">{draft || '·'}</td>
-            {:else if v !== null && onselect}
-              <td><button type="button" onclick={() => onselect({ round: r, index: i })}>{v}</button></td>
+            {:else if onselect}
+              <td>
+                <button
+                  type="button"
+                  aria-label={v === null ? `Noter ${p.name}` : undefined}
+                  onclick={() => onselect({ round: r, index: i })}>{v ?? ''}</button
+                >
+              </td>
             {:else}
               <td>{v ?? ''}</td>
             {/if}
@@ -83,7 +89,9 @@
   .name, .total { position: sticky; background: var(--surface); z-index: 1; }
   .name { left: 0; text-align: left; font-weight: 700; max-width: 110px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .total { right: 0; font-weight: 700; }
+  /* vertical-align : sans texte, un bouton posé sur la ligne de base agrandirait sa ligne. */
   td button {
+    vertical-align: middle;
     min-width: 56px;
     height: 56px;
     border-radius: 12px;

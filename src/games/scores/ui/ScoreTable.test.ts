@@ -41,4 +41,14 @@ describe('ScoreTable', () => {
     render(ScoreTable, { participants, rounds: [[10, 20]] });
     expect(screen.queryAllByRole('button')).toHaveLength(0);
   });
+
+  it('une case vide de la manche en cours se touche, sauf celle du curseur', async () => {
+    const onselect = vi.fn();
+    render(ScoreTable, {
+      participants, rounds: [[10, 20]], pending: [null, null], cursor: { round: 1, index: 0 }, onselect,
+    });
+    expect(screen.queryByRole('button', { name: 'Noter Léa' })).not.toBeInTheDocument();
+    await fireEvent.click(screen.getByRole('button', { name: 'Noter Tom' }));
+    expect(onselect).toHaveBeenCalledWith({ round: 1, index: 1 });
+  });
 });

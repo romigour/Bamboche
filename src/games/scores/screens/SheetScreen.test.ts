@@ -32,6 +32,7 @@ const next = async () => {
   vi.advanceTimersByTime(1000);
 };
 const pending = () => get(currentSheet)!.pending;
+const noter = (nom: string) => fireEvent.click(screen.getByRole('button', { name: `Noter ${nom}` }));
 
 beforeEach(() => {
   vi.useFakeTimers({ toFake: ['Date'] });
@@ -232,5 +233,37 @@ describe('SheetScreen', () => {
     await fireEvent.click(screen.getByRole('button', { name: 'Oui, abandonner' }));
     expect(get(currentSheet)).toBeNull();
     expect(get(route).path).toBe('/scores');
+  });
+
+  it('noter Tom avant Léa, puis les autres avec Suivant', async () => {
+    currentSheet.set(skyjo());
+    render(SheetScreen);
+    await noter('Tom');
+    await type('8');
+    await next();
+    expect(pending()).toEqual([null, 8, null]);
+    await type('2', '0');
+    await next();
+    await type('1', '2');
+    await next();
+    expect(get(currentSheet)!.rounds).toEqual([[12, 8, 20]]);
+  });
+
+  it('toucher des cases vides sans rien taper ne note rien', async () => {
+    currentSheet.set(skyjo());
+    render(SheetScreen);
+    await noter('Tom');
+    await noter('Inès');
+    expect(pending()).toEqual([null, null, null]);
+  });
+
+  it('Belote : commencer par la deuxième équipe propose le complément à la première', async () => {
+    currentSheet.set(belote());
+    render(SheetScreen);
+    await noter('Inès & Max');
+    await type('6', '2');
+    await next();
+    await next();
+    expect(get(currentSheet)!.rounds[0]).toEqual([100, 62]);
   });
 });
