@@ -5,6 +5,7 @@
   import IconButton from '../../../lib/ui/IconButton.svelte';
   import TimerBar from '../../../lib/ui/TimerBar.svelte';
   import { currentCard, ROUND_RULES, timeLeft, type TimeUpState } from '../logic/game';
+  import { widestChunkEm } from '../logic/wordSize';
 
   /** Tour en cours : chrono, carte, Passer / Trouvé (boutons ou balayage). */
   let {
@@ -152,7 +153,7 @@
   >
     {#if card}
       {#if card.category}<span class="cat">{card.category}</span>{:else if author}<span class="cat">Mot des {author.replace(/^Les\s+/i, '')}</span>{/if}
-      <div class="word">{card.text}</div>
+      <div class="word" style:--em={widestChunkEm(card.text)}>{card.text}</div>
       <div class="hint">{HINT[s.round] ?? ''}</div>
     {/if}
   </div>
@@ -217,6 +218,7 @@
     text-align: center;
     touch-action: none;
     cursor: grab;
+    container-type: inline-size; /* 100cqw = largeur utile de la carte, pour la taille du mot */
   }
   .card.go-right { border-color: var(--ok); }
   .card.go-left { border-color: var(--ko); }
@@ -234,6 +236,10 @@
     align-items: center;
   }
   .word { font-family: var(--font-display); font-weight: 700; font-size: 44px; line-height: 1.05; overflow-wrap: anywhere; }
+  /* Mot long : la plus grande taille (44 px au plus) qui le garde entier. */
+  @supports (width: 1cqw) {
+    .word { font-size: clamp(24px, calc(100cqw / var(--em)), 44px); }
+  }
   .hint { font-size: 15px; color: var(--ligne); font-weight: 600; }
   .swipe { display: flex; justify-content: space-between; font-size: 13px; font-weight: 800; color: var(--texte-doux); margin-top: -6px; }
   .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }

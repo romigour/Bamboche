@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/svelte';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import { beginRound, createGame, startTurn } from '../logic/game';
+import { widestChunkEm } from '../logic/wordSize';
 import Turn from './Turn.svelte';
 
 const fb = vi.hoisted(() => ({ play: vi.fn(), vibrate: vi.fn(), tap: vi.fn() }));
@@ -118,4 +119,12 @@ test('balayer à gauche (plusieurs cartes) passe bien la carte', async () => {
   await swipe('pointermove', 50);
   await swipe('pointerup', 50);
   expect(onpass).toHaveBeenCalledOnce();
+});
+
+test('la carte transmet la largeur du mot au CSS, pour qu’un mot long ne soit pas coupé', () => {
+  const s = state();
+  const long = { ...s, cards: s.cards.map((c) => ({ ...c, text: 'Télécommande' })) };
+  render(Turn, { s: long, onfound: vi.fn(), onpass: vi.fn(), onexpire: vi.fn(), onpause: vi.fn() });
+  const em = Number(screen.getByText('Télécommande').style.getPropertyValue('--em'));
+  expect(em).toBeCloseTo(widestChunkEm('Télécommande'));
 });
