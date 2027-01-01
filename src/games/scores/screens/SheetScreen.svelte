@@ -8,7 +8,7 @@
   import Screen from '../../../lib/ui/Screen.svelte';
   import Stepper from '../../../lib/ui/Stepper.svelte';
   import { endLabel, scoreGameById } from '../defs';
-  import { applyKey, bufferValue, type Buffer, type Key } from '../logic/keypad';
+  import { applyKey, bufferValue, hasTyped, type Buffer, type Key } from '../logic/keypad';
   import {
     cursor,
     endMessage,
@@ -73,7 +73,14 @@
     const next = enter(s, bufferValue(buffer));
     apply(next);
     guard = deadTime();
-    if (next.rounds.length > s.rounds.length && endReached(def, next)) panel = 'end';
+    checkEnd(s, next);
+  }
+
+  /** Après une saisie : la manche vient d'être complétée et la fin est atteinte ⇒ message de fin. */
+  function checkEnd(before: Sheet, after: Sheet) {
+    if (!def || after.rounds.length === before.rounds.length || !endReached(def, after)) return;
+    panel = 'end';
+    guard = deadTime(); // ses boutons s'affichent sous le doigt
   }
 
   function onKey(k: Key) {
@@ -81,8 +88,13 @@
     guard = deadTime(0);
   }
 
+  /** Changer de case enregistre d'abord le nombre tapé dans celle que l'on quitte. */
   function onSelect(c: Cell) {
-    if ($currentSheet) apply(select($currentSheet, c));
+    const s = $currentSheet;
+    if (!s) return;
+    const saved = hasTyped(buffer) ? enter(s, bufferValue(buffer)) : s;
+    apply(select(saved, c));
+    checkEnd(s, saved);
   }
 
   function ask(what: 'finish' | 'abandon') {

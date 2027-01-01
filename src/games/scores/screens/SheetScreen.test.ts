@@ -266,4 +266,60 @@ describe('SheetScreen', () => {
     await next();
     expect(get(currentSheet)!.rounds[0]).toEqual([100, 62]);
   });
+
+  it('toucher une autre case enregistre le nombre tapé', async () => {
+    currentSheet.set(skyjo());
+    render(SheetScreen);
+    await type('1', '2');
+    await noter('Inès');
+    expect(pending()).toEqual([12, null, null]);
+    await type('5');
+    await next();
+    expect(pending()).toEqual([12, null, 5]);
+  });
+
+  it('un « - » seul n’est pas enregistré en changeant de case', async () => {
+    currentSheet.set(skyjo());
+    render(SheetScreen);
+    await type('Changer le signe');
+    await noter('Tom');
+    expect(pending()).toEqual([null, null, null]);
+  });
+
+  it.each([
+    ['tapée', ['7'], 7],
+    ['laissée telle quelle', [], 20],
+    ['effacée', ['Effacer'], 20],
+  ])('une correction %s, puis une autre case touchée', async (_cas, touches, attendu) => {
+    currentSheet.set({ ...skyjo(), rounds: [[10, 20, 30]] });
+    render(SheetScreen);
+    await fireEvent.click(screen.getByRole('button', { name: '20' }));
+    await type(...touches);
+    await noter('Tom');
+    expect(get(currentSheet)!.rounds).toEqual([[10, attendu, 30]]);
+    expect(pending()).toEqual([null, null, null]);
+  });
+
+  it('Belote : la proposition n’est pas notée si on touche une autre case', async () => {
+    currentSheet.set({ ...belote(), pending: [90, null] });
+    render(SheetScreen);
+    await fireEvent.click(screen.getByRole('button', { name: '90' }));
+    expect(pending()).toEqual([90, null]);
+  });
+
+  it('toucher une autre case peut finir la manche : message de fin, puis correction de la case touchée', async () => {
+    currentSheet.set({ ...skyjo(), pending: [null, 44, 100] });
+    render(SheetScreen);
+    await type('5');
+    await fireEvent.click(screen.getByRole('button', { name: '44' }));
+    expect(get(currentSheet)!.rounds).toEqual([[5, 44, 100]]);
+    // un double tap ne valide pas le message de fin
+    await fireEvent.click(screen.getByRole('button', { name: 'Voir le classement' }));
+    expect(screen.getByText('Inès a atteint 100 !')).toBeInTheDocument();
+    vi.advanceTimersByTime(1000);
+    await fireEvent.click(screen.getByRole('button', { name: 'Continuer la feuille' }));
+    await type('7');
+    await next();
+    expect(get(currentSheet)!.rounds).toEqual([[5, 7, 100]]);
+  });
 });

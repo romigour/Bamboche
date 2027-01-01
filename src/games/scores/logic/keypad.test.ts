@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { applyKey, bufferValue, type Buffer, type Key } from './keypad';
+import { applyKey, bufferValue, hasTyped, type Buffer, type Key } from './keypad';
 
 const tape = (keys: Key[], start: Buffer = { text: '', replace: false }) => keys.reduce(applyKey, start);
 
@@ -31,5 +31,16 @@ describe('applyKey', () => {
   it('garde un zéro seul et le signe avec les zéros de tête', () => {
     expect(tape(['0', '0']).text).toBe('0');
     expect(tape(['±', '0', '7']).text).toBe('-7');
+  });
+
+  it.each([
+    [{ text: '12', replace: false }, true],
+    [{ text: '-5', replace: false }, true],
+    [{ text: '0', replace: false }, true],
+    [{ text: '', replace: false }, false],
+    [{ text: '-', replace: false }, false],
+    [{ text: '62', replace: true }, false],
+  ])('hasTyped(%o) vaut %s', (b, attendu) => {
+    expect(hasTyped(b)).toBe(attendu);
   });
 });

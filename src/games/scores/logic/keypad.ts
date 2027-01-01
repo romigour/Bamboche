@@ -22,6 +22,11 @@ export function applyKey(b: Buffer, k: Key): Buffer {
   return { text: sign + trimmed, replace: false };
 }
 
+/** Vrai si un nombre a été tapé : ni vide, ni « - » seul, ni valeur proposée laissée telle quelle. */
+export function hasTyped(b: Buffer): boolean {
+  return !b.replace && /\d/.test(b.text);
+}
+
 export function bufferValue(b: Buffer): number {
   const n = Number(b.text);
   return Number.isFinite(n) ? n || 0 : 0; // « -0 » vaut 0
