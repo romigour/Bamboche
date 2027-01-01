@@ -56,6 +56,7 @@ Choix de l'utilisateur : **A**.
 - **Corriger une case déjà remplie** : après « Suivant », on revient à la case vide où l'on en était, pas à la première de la liste.
 - **Le nombre enregistré en touchant une autre case complète la manche** : elle est validée comme avec « Suivant », et le message de fin s'affiche si la fin est atteinte. La case touchée reste sélectionnée derrière.
 - **Un signe « - » seul, sans chiffre,** ne compte pas comme un nombre tapé.
+- **Effacer un score mis chez la mauvaise personne** : toucher sa case, ⌫, puis toucher une autre case la revide. Seulement dans la manche en cours ; dans une manche déjà validée, l'ancienne valeur reste *(ajouté après relecture)*.
 - **« Supprimer la dernière manche »** ramène en haut de la liste.
 
 ## Laissé au constructeur

@@ -10,6 +10,7 @@
   import { endLabel, scoreGameById } from '../defs';
   import { applyKey, bufferValue, hasTyped, type Buffer, type Key } from '../logic/keypad';
   import {
+    clear,
     cursor,
     endMessage,
     endReached,
@@ -88,11 +89,11 @@
     guard = deadTime(0);
   }
 
-  /** Changer de case enregistre d'abord le nombre tapé dans celle que l'on quitte. */
+  /** Changer de case enregistre d'abord le nombre tapé dans celle que l'on quitte, ou la revide si on l'a effacée. */
   function onSelect(c: Cell) {
     const s = $currentSheet;
     if (!s) return;
-    const saved = hasTyped(buffer) ? enter(s, bufferValue(buffer)) : s;
+    const saved = hasTyped(buffer) ? enter(s, bufferValue(buffer)) : buffer.replace ? s : clear(s);
     apply(select(saved, c));
     checkEnd(s, saved);
   }

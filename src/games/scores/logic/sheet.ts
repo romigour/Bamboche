@@ -81,6 +81,13 @@ export function select(s: Sheet, cell: Cell): Sheet {
   return { ...s, editing: { ...cell } };
 }
 
+/** Revide la case corrigée, si elle est dans la manche entamée : une manche complète n'a jamais de trou. */
+export function clear(s: Sheet): Sheet {
+  const cell = s.editing;
+  if (!cell || cell.round < s.rounds.length) return s;
+  return { ...s, pending: s.pending.map((v, i) => (i === cell.index ? null : v)), editing: null };
+}
+
 export function hasPending(s: Sheet): boolean {
   return s.pending.some((v) => v !== null);
 }

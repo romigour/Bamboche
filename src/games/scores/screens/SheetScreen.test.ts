@@ -322,4 +322,19 @@ describe('SheetScreen', () => {
     await next();
     expect(get(currentSheet)!.rounds).toEqual([[5, 7, 100]]);
   });
+
+  it.each([[['Effacer']], [['Effacer', 'Changer le signe']]])(
+    'un score mis chez la mauvaise personne s’efface : %s, puis la bonne case',
+    async (touches) => {
+      currentSheet.set({ ...skyjo(), pending: [null, 20, null] });
+      render(SheetScreen);
+      await fireEvent.click(screen.getByRole('button', { name: '20' }));
+      await type(...touches);
+      await noter('Inès');
+      expect(pending()).toEqual([null, null, null]);
+      await type('2', '0');
+      await next();
+      expect(pending()).toEqual([null, null, 20]);
+    },
+  );
 });

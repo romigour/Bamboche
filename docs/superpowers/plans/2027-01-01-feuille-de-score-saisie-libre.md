@@ -24,7 +24,7 @@
 - Le nombre enregistré en touchant une autre case complète la manche et atteint la fin : message de fin affiché, case touchée toujours sélectionnée ensuite (Task 3).
 - Double tap sur cette case : le deuxième tap ne doit pas valider un bouton du message de fin (Task 3).
 - Proposition de la Belote laissée telle quelle, puis autre case touchée : rien n'est noté (Task 3).
-- Correction entièrement effacée, ou « - » seul, puis autre case touchée : l'ancienne valeur reste (Task 3).
+- Correction entièrement effacée, ou « - » seul, puis autre case touchée : dans une manche complète, l'ancienne valeur reste ; dans la manche en cours, la case redevient vide (Task 3, corrigé après relecture).
 - Partie en cours au moment de la mise à jour de l'app, avec une manche entamée : la saisie reprend à la première case vide (Task 1).
 
 ---

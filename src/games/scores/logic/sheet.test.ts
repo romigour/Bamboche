@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { scoreGameById } from '../defs';
 import {
+  clear,
   createSheet,
   cursor,
   endMessage,
@@ -205,5 +206,23 @@ describe('feuille de score', () => {
     expect(suggestion(def('belote'), s)).toBeNull();
     expect(suggestion(def('belote'), enter(s, 62))).toBe(100);
     expect(suggestion(def('belote'), enter(s, 200))).toBeNull();
+  });
+
+  it('corriger avant la case en cours n’y ramène pas le curseur', () => {
+    let s = enter(nouvelle(), 5);
+    s = select(s, { round: 0, index: 2 }); // Tom reste vide, on en est à Inès
+    s = enter(select(s, { round: 0, index: 0 }), 6);
+    expect(cursor(s)).toEqual({ round: 0, index: 2 });
+  });
+
+  it('clear revide la case corrigée de la manche entamée', () => {
+    const s = clear(select(saisir(nouvelle(), 4, 5), { round: 0, index: 0 }));
+    expect(s.pending).toEqual([null, 5, null]);
+    expect(s.editing).toBeNull();
+  });
+
+  it('clear ne touche pas une manche complète', () => {
+    const s = clear(select(saisir(nouvelle(), 1, 2, 3), { round: 0, index: 0 }));
+    expect(s.rounds).toEqual([[1, 2, 3]]);
   });
 });
