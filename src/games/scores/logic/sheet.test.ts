@@ -157,4 +157,53 @@ describe('feuille de score', () => {
   it('les scores négatifs comptent', () => {
     expect(totals(saisir(nouvelle(), -10, 0, 4))).toEqual([-10, 0, 4]);
   });
+
+  it('noter le deuxième avant le premier, puis boucler sur les cases vides', () => {
+    let s = select(nouvelle(), { round: 0, index: 1 });
+    expect(s.editing).toBeNull();
+    expect(cursor(s)).toEqual({ round: 0, index: 1 });
+    s = enter(s, 8);
+    expect(s.pending).toEqual([null, 8, null]);
+    expect(cursor(s)).toEqual({ round: 0, index: 2 });
+    s = enter(s, 20);
+    expect(cursor(s)).toEqual({ round: 0, index: 0 });
+    s = enter(s, 12);
+    expect(s.rounds).toEqual([[12, 8, 20]]);
+  });
+
+  it('la manche suivante repart en haut, même finie au milieu de la liste', () => {
+    const s = saisir(select(nouvelle(), { round: 0, index: 2 }), 20, 12, 8);
+    expect(s.rounds).toEqual([[12, 8, 20]]);
+    expect(cursor(s)).toEqual({ round: 1, index: 0 });
+  });
+
+  it.each([
+    { round: 0, index: 0 },
+    { round: 1, index: 1 },
+  ])('corriger une case remplie ($round, $index) revient là où l’on en était', (cell) => {
+    let s = saisir(nouvelle(), 1, 2, 3);
+    s = enter(select(s, { round: 1, index: 1 }), 8);
+    s = enter(select(s, cell), 7);
+    expect(cursor(s)).toEqual({ round: 1, index: 2 });
+  });
+
+  it('removeLast ramène en haut de la liste', () => {
+    const s = enter(select(nouvelle(), { round: 0, index: 1 }), 8);
+    expect(cursor(removeLast(s))).toEqual({ round: 0, index: 0 });
+    const t = select(saisir(nouvelle(), 1, 2, 3), { round: 1, index: 1 });
+    expect(cursor(removeLast(t))).toEqual({ round: 0, index: 0 });
+  });
+
+  it('une feuille enregistrée avant la saisie libre reprend à la première case vide', () => {
+    const { turn: _turn, ...ancienne } = nouvelle();
+    expect(cursor({ ...ancienne, pending: [4, null, null] })).toEqual({ round: 0, index: 1 });
+  });
+
+  it('suggestion Belote : aussi en commençant par la deuxième équipe', () => {
+    const equipes = [solo('Nous'), solo('Eux')];
+    const s = select(nouvelle('belote', 1000, equipes), { round: 0, index: 1 });
+    expect(suggestion(def('belote'), s)).toBeNull();
+    expect(suggestion(def('belote'), enter(s, 62))).toBe(100);
+    expect(suggestion(def('belote'), enter(s, 200))).toBeNull();
+  });
 });

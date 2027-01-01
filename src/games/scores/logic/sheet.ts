@@ -22,7 +22,8 @@ export interface Sheet {
   participants: Participant[];
   rounds: number[][]; // manches complètes, rounds[r][i]
   pending: (number | null)[]; // manche entamée, une case par participant
-  editing: Cell | null; // cellule touchée pour correction
+  editing: Cell | null; // cellule remplie, touchée pour correction
+  turn?: number; // manche entamée : la saisie va à la première case vide à partir d'ici (absent : 0)
 }
 
 export function createSheet(
@@ -45,8 +46,10 @@ export function createSheet(
   };
 }
 
+/** Première case vide à partir de `turn`, en remontant en haut de la liste si besoin. */
 function naturalCursor(s: Sheet): Cell {
-  return { round: s.rounds.length, index: Math.max(0, s.pending.indexOf(null)) };
+  const after = s.pending.indexOf(null, s.turn ?? 0);
+  return { round: s.rounds.length, index: after >= 0 ? after : Math.max(0, s.pending.indexOf(null)) };
 }
 
 export function cursor(s: Sheet): Cell {
@@ -60,18 +63,21 @@ export function enter(s: Sheet, value: number): Sheet {
     return { ...s, rounds, editing: null };
   }
   const pending = s.pending.map((v, i) => (i === cell.index ? value : v));
-  if (pending.includes(null)) return { ...s, pending, editing: null };
+  if (pending.includes(null)) return { ...s, pending, editing: null, turn: s.editing ? s.turn : cell.index + 1 };
   return {
     ...s,
     rounds: [...s.rounds, pending as number[]],
     pending: s.participants.map(() => null),
     editing: null,
+    turn: 0,
   };
 }
 
+/** Case vide : la saisie continue à partir d'elle. Case remplie : correction, puis retour là où on en était. */
 export function select(s: Sheet, cell: Cell): Sheet {
-  const natural = naturalCursor(s);
-  if (cell.round === natural.round && cell.index === natural.index) return { ...s, editing: null };
+  if (cell.round === s.rounds.length && s.pending[cell.index] === null) {
+    return { ...s, editing: null, turn: cell.index };
+  }
   return { ...s, editing: { ...cell } };
 }
 
@@ -80,8 +86,8 @@ export function hasPending(s: Sheet): boolean {
 }
 
 export function removeLast(s: Sheet): Sheet {
-  if (hasPending(s)) return { ...s, pending: s.pending.map(() => null), editing: null };
-  return { ...s, rounds: s.rounds.slice(0, -1), editing: null };
+  if (hasPending(s)) return { ...s, pending: s.pending.map(() => null), editing: null, turn: 0 };
+  return { ...s, rounds: s.rounds.slice(0, -1), editing: null, turn: 0 };
 }
 
 export function totals(s: Pick<Sheet, 'rounds' | 'participants'>): number[] {
@@ -135,11 +141,12 @@ export function progressLine(def: ScoreGameDef, s: Sheet): string {
   return `${s.participants[best].name} est à ${fmt(tot[best])} / ${fmt(s.endValue)}`;
 }
 
+/** Belote : 162 moins le score de l'autre équipe, quelle que soit celle notée en premier. */
 export function suggestion(def: ScoreGameDef, s: Sheet): number | null {
   if (def.complement === undefined) return null;
   const c = cursor(s);
-  const first = s.pending[0];
-  if (c.round !== s.rounds.length || c.index !== 1 || first === null) return null;
-  if (first < 0 || first > def.complement) return null;
-  return def.complement - first;
+  if (c.round !== s.rounds.length || s.pending[c.index] !== null) return null;
+  const other = s.pending[1 - c.index];
+  if (other === null || other < 0 || other > def.complement) return null;
+  return def.complement - other;
 }
